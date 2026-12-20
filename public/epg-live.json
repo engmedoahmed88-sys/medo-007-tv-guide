@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-20T12:36:53.924014+00:00",
-  "channelsLiveCount": 21,
+  "lastUpdated": "2026-12-20T12:49:40.180139+00:00",
+  "channelsLiveCount": 20,
   "channelsLive": [
     "aljazeera-doc",
     "baraem",
@@ -20,7 +20,6 @@
     "osn-family",
     "osn-hollywood",
     "osn-premiere",
-    "spacetoon",
     "star-action",
     "star-movies"
   ],
@@ -5570,27 +5569,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-natgeo-ad-d0-0",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "عندما تهاجم القروش",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-20T10:30:00+00:00",
-      "endTime": "2026-12-20T11:15:00+00:00",
-      "synopsis": "سفر التجول في أنحاء العالم شرقاً وغرباً، شمالاً وجنوباً من أجل التعرف على الأسباب والعوامل الحقيقية التي أدت إلى زيادة هجمات أسماك القرش في الخمسين عاماً المنصرمة، خصوصاً أن هذه الكائنات المخيفة لا تهاجم ضحايا بلا سبب.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "elc-mbc2-2",
       "channelId": "mbc2",
       "category": "movies",
@@ -5822,48 +5800,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-0",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "دورايمون (حلقة40)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-20T11:00:00+00:00",
-      "endTime": "2026-12-20T11:45:00+00:00",
-      "synopsis": "عمل 2005 يصل دورايمون، القط الآلى المسافر عبر الزمن والمسلح بأدوات مستقبلية، إلى الماضي ليرشد الفتى نوبيتا نوبي التعيس نحو الثقة والشجاعة ومستقبل أكثر إشراقًا. واسابي ميزوتا, ميجومي أوهارا",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-0",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "ألغاز العلم الكبرى",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 120,
-      "startTime": "2026-12-20T11:00:00+00:00",
-      "endTime": "2026-12-20T13:00:00+00:00",
-      "synopsis": "العلوم رغم التطورات العلمية المتطردة في مجالات عديدة، يبقى العلم حائراً أمام ظواهر كونية صادمة وغير متوقعة كالعواصف الشمسية. يستمر البحث في العديد من الألغاز، ولكن على العلم أيضاً أن يكون على أهبة الاستعداد للتعامل مع ...",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-baraem-d0-39",
       "channelId": "baraem",
       "category": "kids",
@@ -5987,27 +5923,6 @@
       "posterAccent": "#E1062C",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-1",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "الكشف عن مدن ضائعة مع ألبرت لين",
-      "year": 2026,
-      "genre": [
-        "ثقافة"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-20T11:15:00+00:00",
-      "endTime": "2026-12-20T12:00:00+00:00",
-      "synopsis": "تاريخ 2019 يتعاون المستكشف ألبرت لين مع علماء الآثار مستخدمي التقنية العالية لاكتشاف عوالم تحت الأرض، مستعينين بأحدث التقنيات والمسح ثلاثي الأبعاد في مواقع مذهلة؛ لإعادة سرد قصص الماضي والكشف عن أسراره الغامضة. مايك سلي",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -6284,27 +6199,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-1",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "عيال الحالة (حلقة22)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T11:45:00+00:00",
-      "endTime": "2026-12-20T12:15:00+00:00",
-      "synopsis": "كوميديا 2025 يخوض ثلاثة أصدقاء مختلفين الشخصيات والطباع مغامرات ومواقف يومية طريفة داخل المدرسة، ومع كل يوم جديد تؤدي اختلافاتهم وتصرفاتهم إلى سلسلة من المواقف الكوميدية.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d0-54",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -6452,27 +6346,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-natgeo-ad-d0-2",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "رحلة تصوير",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-20T12:00:00+00:00",
-      "endTime": "2026-12-20T12:45:00+00:00",
-      "synopsis": "الحيوانات استمتع بمعرض الحياة البرية المذهل الذي صوره المصور الموهوب جويل سارتور. فعلى مدار 25 عامًا، تمكن من تصوير مجموعة متنوعة من الحيوانات النادرة والمختلفة حول العالم، والتي تصل إلى أكثر من 5000 نوع ، والتي نحتاج إلى معرفة ...",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d0-56",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -6575,27 +6448,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-2",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "عائلة المودة (حلقة13)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T12:15:00+00:00",
-      "endTime": "2026-12-20T12:30:00+00:00",
-      "synopsis": "مغامرة 2023 تعيش عائلة المودة في قرية صغيرة حيث يخوضوا مغامرات ورحلات يومية ويتعاون الأب والأم والأطفال الأذكياء مع جيرانهم وأصدقائهم لحل المشكلات الغريبة، وتعلم قيم المحبة والتعاون. هلا الحلواني, جمانة ثابت",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -6704,27 +6556,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-3",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "سحر جويلبت (حلقة24)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T12:30:00+00:00",
-      "endTime": "2026-12-20T13:00:00+00:00",
-      "synopsis": "الرسوم المتحركة 2009 يلتحق لونا وروبي وأصدقاؤهم في جويل لاند بمدرسة سحرية، ويواجهون تجارب ليصبحوا سحرة مكتملين، بينها إقتناء التعاويذ والدفاع عن عالمهم من قوى الظلام.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "elc-osn-family-1",
       "channelId": "osn-family",
       "category": "movies",
@@ -6827,27 +6658,6 @@
       "posterAccent": "#FFFFFF",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-3",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "دكتور أوكلي، طبيب بيطري في يوكون",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-20T12:45:00+00:00",
-      "endTime": "2026-12-20T13:30:00+00:00",
-      "synopsis": "الحيوانات الدكتورة أوكلي هي الطبيبة البيطرية الوحيدة في منطقة يوكون، حيث تعالج جميع أنواع الحيوانات الأليفة والماشية، من الحيوانات البرية والمهددة بالانقراض إلى الحيوانات البرية. توازن بين هذه المهنة الشاقة وكونها زوجة ...",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -6995,48 +6805,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-4",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "فراولة وصديقاتها (حلقة11)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T13:00:00+00:00",
-      "endTime": "2026-12-20T13:30:00+00:00",
-      "synopsis": "الكوميديا الموسيقية 2003 كل يوم مغامرة شيقة جديدة للفتاة ستروبري شورت كيك داخل مزرعة الفراولة بصحبة قطتها كوستارد وكلبها بوبكيك. راشيل وير, سامنثا تريبا",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-1",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "حماية كهف سون دونج",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T13:00:00+00:00",
-      "endTime": "2026-12-20T13:30:00+00:00",
-      "synopsis": "طبيعة رحلة إلى باطن كهف فونغ نها - كي بانغ الواقع في شمال فيتنام والمدرج على قائمة التراث العالمي لليونسكو. هذا الكهف الذي يعتبر أكبر في العالم يشكل معجزة استثنائية حيث يتميز باحتوائه على بحيرة وغابة وسحب ونظام بيئي نادر.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -7271,69 +7039,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-5",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "الحرفيين (حلقة25)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T13:30:00+00:00",
-      "endTime": "2026-12-20T13:45:00+00:00",
-      "synopsis": "كوميديا تقوم كائنات صغيرة جدًا لا يراها سوى الأطفال بإصلاح جميع الأجهزة والأدوات الكهربائية مع شرح كيفية عملها.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-2",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "خبايا جبل أوليمبوس",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T13:30:00+00:00",
-      "endTime": "2026-12-20T14:00:00+00:00",
-      "synopsis": "طبيعة مغامرة استكشافية مثيرة وممتعة في أحد أغرب المناطق في العالم وهو جبل أوليمبوس الذي كان يعد موطن للآلهة في الأساطير اليونانية. والآن، العلماء يعملون على قدم وساق لفهم ظواهره الغريبة.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-4",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "داخل مطار ملبورن",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-20T13:30:00+00:00",
-      "endTime": "2026-12-20T14:15:00+00:00",
-      "synopsis": "سفر نظرة سريعة على مدار 24 ساعة في عالم الطيران ذي المخاطر العالية من خلال متابعة الفريق الدؤوب في أكثر مطارات أستراليا ازدحاماً في أثناء إدارتهم للرحلات ومساعدة الركاب والتعامل مع التحديات غير المتوقعة على مدار الساعة.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "elc-mbc2-3",
       "channelId": "mbc2",
       "category": "movies",
@@ -7457,27 +7162,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-6",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "عائلة المودة (حلقة13)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T13:45:00+00:00",
-      "endTime": "2026-12-20T14:00:00+00:00",
-      "synopsis": "مغامرة 2023 تعيش عائلة المودة في قرية صغيرة حيث يخوضوا مغامرات ورحلات يومية ويتعاون الأب والأم والأطفال الأذكياء مع جيرانهم وأصدقائهم لحل المشكلات الغريبة، وتعلم قيم المحبة والتعاون. هلا الحلواني, جمانة ثابت",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -7628,48 +7312,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-7",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "كوكوتاما (حلقة143)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T14:00:00+00:00",
-      "endTime": "2026-12-20T14:30:00+00:00",
-      "synopsis": "مغامرة تشهد الطفلة كوكورو على ميلاد بيضة من مقلمتها فتحاول أن تحتفظ بالسر لنفسها وفي نفس الوقت أن ترعى الوليد الجديد. نوريو نيتا",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-3",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "شيفرة سانتوريني",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-20T14:00:00+00:00",
-      "endTime": "2026-12-20T15:00:00+00:00",
-      "synopsis": "طبيعة ينطلق مجموعة من العلماء من عدة دول في مهمة تحبس الأنفاس للتحقيق في لغز أحد أخطر البراكين في العالم؛ وهو جزيرة سانتوريني اليونانية. يغوص العلماء في أعماق البحر لاستخراج عينات صخرية والبحث عن إجابات لأسئلة حيرت ...",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d0-64",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -7730,27 +7372,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-5",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "سكان ألاسكا الأوائل",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-20T14:15:00+00:00",
-      "endTime": "2026-12-20T15:00:00+00:00",
-      "synopsis": "طبيعة يكافح سكان ألاسكا المتجمدة للحفاظ على نفس أسلوب حياتهم وسط المصاعب التي يتعرضون لها؛ حتى يضمنوا بقاء سلالتهم لآلاف السنوات القادمة.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -7898,27 +7519,6 @@
       "posterAccent": "#FFFFFF",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-8",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "عيال الحالة (حلقة22)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T14:30:00+00:00",
-      "endTime": "2026-12-20T15:00:00+00:00",
-      "synopsis": "كوميديا 2025 يخوض ثلاثة أصدقاء مختلفين الشخصيات والطباع مغامرات ومواقف يومية طريفة داخل المدرسة، ومع كل يوم جديد تؤدي اختلافاتهم وتصرفاتهم إلى سلسلة من المواقف الكوميدية.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -8258,69 +7858,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-9",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "دورايمون (حلقة40)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T15:00:00+00:00",
-      "endTime": "2026-12-20T15:30:00+00:00",
-      "synopsis": "عمل 2005 يصل دورايمون، القط الآلى المسافر عبر الزمن والمسلح بأدوات مستقبلية، إلى الماضي ليرشد الفتى نوبيتا نوبي التعيس نحو الثقة والشجاعة ومستقبل أكثر إشراقًا. واسابي ميزوتا, ميجومي أوهارا",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-4",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "بيوت سياسية",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-20T15:00:00+00:00",
-      "endTime": "2026-12-20T16:00:00+00:00",
-      "synopsis": "الناس يلقي الضوء على التأثير الكبير للعائلات اللبنانية العريقة على الحياة السياسية والاجتماعية في البلاد.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-6",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "الكلاب الشرسة",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-20T15:00:00+00:00",
-      "endTime": "2026-12-20T15:45:00+00:00",
-      "synopsis": "الناس انطلاقاً من إيمان الخبير في سلوك الكلاب مات بيسنر بأنه لا يوجد كلب سيئ، يتبع معايير عالية ومناسبة للتعامل مع الكلاب وتدريبهم وتوطيد علاقتهم بأصحابهم حتى تكون حياتهم سعيدة وفي إمكانهم الاستمتاع بصداقتهم دون الكثير ...",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-baraem-d0-69",
       "channelId": "baraem",
       "category": "kids",
@@ -8531,27 +8068,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-10",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "المحقق كونان (حلقة554)",
-      "year": 2026,
-      "genre": [
-        "مسلسل"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T15:30:00+00:00",
-      "endTime": "2026-12-20T16:00:00+00:00",
-      "synopsis": "قصة مثيرة 1996 يكشف المحقق الصغير كونان غموض القضايا الشائكة وينجح دائمًا فى الإيقاع بالجناة مستخدمًا ذكائه وحسن تصرفه. مينامي تاكاياما, واكانا يامازاكي",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d0-71",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -8720,27 +8236,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-natgeo-ad-d0-7",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "عندما تهاجم القروش",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-20T15:45:00+00:00",
-      "endTime": "2026-12-20T16:30:00+00:00",
-      "synopsis": "سفر التجول في أنحاء العالم شرقاً وغرباً، شمالاً وجنوباً من أجل التعرف على الأسباب والعوامل الحقيقية التي أدت إلى زيادة هجمات أسماك القرش في الخمسين عاماً المنصرمة، خصوصاً أن هذه الكائنات المخيفة لا تهاجم ضحايا بلا سبب.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d0-73",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -8888,48 +8383,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-11",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "عائلة المودة (حلقة13)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T16:00:00+00:00",
-      "endTime": "2026-12-20T16:15:00+00:00",
-      "synopsis": "مغامرة 2023 تعيش عائلة المودة في قرية صغيرة حيث يخوضوا مغامرات ورحلات يومية ويتعاون الأب والأم والأطفال الأذكياء مع جيرانهم وأصدقائهم لحل المشكلات الغريبة، وتعلم قيم المحبة والتعاون. هلا الحلواني, جمانة ثابت",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-5",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "حكاية مسجد",
-      "year": 2026,
-      "genre": [
-        "ثقافة"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-20T16:00:00+00:00",
-      "endTime": "2026-12-20T17:00:00+00:00",
-      "synopsis": "تاريخ نسافر عبر مساجد العالم لنتعرف على حكاياتها غير المروية، ونتأمل تصاميمها وزخرفاتها، ونستكشف من خلالها التحولات الثقافية والاجتماعية التي كانت شاهدةً عليها عبر الزمن.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-baraem-d0-75",
       "channelId": "baraem",
       "category": "kids",
@@ -9011,27 +8464,6 @@
       "posterAccent": "#FFFFFF",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-12",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "أبطال الكرة (حلقة29)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-20T16:15:00+00:00",
-      "endTime": "2026-12-20T17:00:00+00:00",
-      "synopsis": "الرسوم المتحركة فريق كرة قدم لا يعرف الخوف أو الهزيمة، فأفراده يسعون للفوز بكل المباريات حتى لو قابلتهم أشد الصعاب ويهدفون دائماً لتطوير أسلوب لعبهم وأدائهم.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -9137,27 +8569,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-8",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "الكشف عن مدن ضائعة مع ألبرت لين",
-      "year": 2026,
-      "genre": [
-        "ثقافة"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-20T16:30:00+00:00",
-      "endTime": "2026-12-20T17:15:00+00:00",
-      "synopsis": "تاريخ 2019 يتعاون المستكشف ألبرت لين مع علماء الآثار مستخدمي التقنية العالية لاكتشاف عوالم تحت الأرض، مستعينين بأحدث التقنيات والمسح ثلاثي الأبعاد في مواقع مذهلة؛ لإعادة سرد قصص الماضي والكشف عن أسراره الغامضة. مايك سلي",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -9476,48 +8887,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-13",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "العصر الجديد (حلقة16)",
-      "year": 2026,
-      "genre": [
-        "مسلسل"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-20T17:00:00+00:00",
-      "endTime": "2026-12-20T17:45:00+00:00",
-      "synopsis": "عمل 2024 حارس معبد ميريديل الحكيم يرشد أربعة شباب من سكان الأرض لإحباط خطط اللورد جرافن الشريرة والدفاع عن عالم جورم. بإتقان مواهبهم الأساسية، سيستدعون جورميتي، العتيق والقوي.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-6",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "هلال في وجه النازية",
-      "year": 2026,
-      "genre": [
-        "ثقافة"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-20T17:00:00+00:00",
-      "endTime": "2026-12-20T18:00:00+00:00",
-      "synopsis": "تاريخ في زمن الاجتياح النازي لفرنسا، وجد مئات اليهود الأمان في جامع باريس الكبير ومؤسسات إسلامية أخرى، حيث ضحى المسلمون بحياتهم وأخفوهم من خطر الاعتقال والموت.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "elc-osn-premiere-6",
       "channelId": "osn-premiere",
       "category": "movies",
@@ -9620,27 +8989,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-9",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "اكتشاف عالم المحيطات",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 50,
-      "startTime": "2026-12-20T17:15:00+00:00",
-      "endTime": "2026-12-20T18:05:00+00:00",
-      "synopsis": "تحقيق باستخدام أحدث التقنيات والبيانات العلمية والسونار، يحاول العلماء حل الكثير من الألغاز القابعة في أعماق المياه، حيث يجدون عدد كبير من السفن والطائرات الغارقة مع العديد من الذكريات والقصص التي تحتاج إلى اكتشافها ...",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -9938,27 +9286,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-14",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "الحرفيين (حلقة25)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T17:45:00+00:00",
-      "endTime": "2026-12-20T18:00:00+00:00",
-      "synopsis": "كوميديا تقوم كائنات صغيرة جدًا لا يراها سوى الأطفال بإصلاح جميع الأجهزة والأدوات الكهربائية مع شرح كيفية عملها.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d0-83",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -10127,48 +9454,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-15",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "أصحاب المليارات (حلقة20)",
-      "year": 2026,
-      "genre": [
-        "مسلسل"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T18:00:00+00:00",
-      "endTime": "2026-12-20T18:30:00+00:00",
-      "synopsis": "كوميديا 2018 يؤسس ماكس جراهام البالغ من العمر 12 عاماً والموهوب في الهندسة شركة ناشئة مع أصدقائه في مرآب منزله، ويعملون معاً على ابتكار منتج جديد قد يغير مجرى حياتهم. أدريانا دي لييلو, ريكاردو أورتيز",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-7",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "المجتمع الرقمي العربي",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-20T18:00:00+00:00",
-      "endTime": "2026-12-20T19:00:00+00:00",
-      "synopsis": "العلوم يستكشف تأثير المحتوى الرقمي على المجتمع العربي من خلال متابعة صناع المحتوى الأكثر تأثيراً وكيف يساهمون في تشكيل وعي الجمهور وأسئلته وقيمه.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "elc-osn-hollywood-6",
       "channelId": "osn-hollywood",
       "category": "movies",
@@ -10229,27 +9514,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-10",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "مملكة الدب القطبي",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 55,
-      "startTime": "2026-12-20T18:05:00+00:00",
-      "endTime": "2026-12-20T19:00:00+00:00",
-      "synopsis": "الحيوانات يقدم المرشد المخضرم في مجال الدببة القطبية، دينيس كومباير، نافذة فريدة على حياة أنثى الدب القطبي وصغارها حديثي الولادة وهم يخرجون من جحرهم ويواجهون التحديات البيئية للقطب الشمالي.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -10505,27 +9769,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-16",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "كوكوتاما (حلقة143)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T18:30:00+00:00",
-      "endTime": "2026-12-20T19:00:00+00:00",
-      "synopsis": "مغامرة تشهد الطفلة كوكورو على ميلاد بيضة من مقلمتها فتحاول أن تحتفظ بالسر لنفسها وفي نفس الوقت أن ترعى الوليد الجديد. نوريو نيتا",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "elc-osn-family-5",
       "channelId": "osn-family",
       "category": "movies",
@@ -10754,69 +9997,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-17",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "المحقق كونان (حلقة554)",
-      "year": 2026,
-      "genre": [
-        "مسلسل"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T19:00:00+00:00",
-      "endTime": "2026-12-20T19:30:00+00:00",
-      "synopsis": "قصة مثيرة 1996 يكشف المحقق الصغير كونان غموض القضايا الشائكة وينجح دائمًا فى الإيقاع بالجناة مستخدمًا ذكائه وحسن تصرفه. مينامي تاكاياما, واكانا يامازاكي",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-8",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "شاكلتون.. الرحلة المستحيلة",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-20T19:00:00+00:00",
-      "endTime": "2026-12-20T20:00:00+00:00",
-      "synopsis": "طبيعة يواجه ثمانية وعشرون مغامراً شجاعاً في قلب الجليد القاسي صراعاً مريراً من أجل البقاء على قيد الحياة بعد أن تقطعت بهم السبل. يستعرض الرحلة المستحيلة التي يعيد تيم جارفيس إحياءها في تحدي أسطوري.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-11",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "سكك حديد روكي ماونتن",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-20T19:00:00+00:00",
-      "endTime": "2026-12-20T20:00:00+00:00",
-      "synopsis": "طبيعة رغم التطورات الهندسية الحديثة، تعد مهمة العاملين في قطارات الشحن والركاب بكندا صعبة للغاية؛ حيث يواجهون مخاطر طبيعية متعددة مثل الانهيارات الجليدية والصخرية، بالإضافة إلى تهديدات الحيوانات البرية.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -11114,27 +10294,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-18",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "أبطال الكرة (حلقة29)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T19:30:00+00:00",
-      "endTime": "2026-12-20T20:00:00+00:00",
-      "synopsis": "الرسوم المتحركة فريق كرة قدم لا يعرف الخوف أو الهزيمة، فأفراده يسعون للفوز بكل المباريات حتى لو قابلتهم أشد الصعاب ويهدفون دائماً لتطوير أسلوب لعبهم وأدائهم.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-baraem-d0-99",
       "channelId": "baraem",
       "category": "kids",
@@ -11408,69 +10567,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-19",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "العصر الجديد (حلقة16)",
-      "year": 2026,
-      "genre": [
-        "مسلسل"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T20:00:00+00:00",
-      "endTime": "2026-12-20T20:30:00+00:00",
-      "synopsis": "عمل 2024 حارس معبد ميريديل الحكيم يرشد أربعة شباب من سكان الأرض لإحباط خطط اللورد جرافن الشريرة والدفاع عن عالم جورم. بإتقان مواهبهم الأساسية، سيستدعون جورميتي، العتيق والقوي.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-9",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "شاكلتون.. الرحلة المستحيلة",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T20:00:00+00:00",
-      "endTime": "2026-12-20T20:30:00+00:00",
-      "synopsis": "طبيعة يواجه ثمانية وعشرون مغامراً شجاعاً في قلب الجليد القاسي صراعاً مريراً من أجل البقاء على قيد الحياة بعد أن تقطعت بهم السبل. يستعرض الرحلة المستحيلة التي يعيد تيم جارفيس إحياءها في تحدي أسطوري.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-12",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "الدفاع عن أوروبا",
-      "year": 2026,
-      "genre": [
-        "ثقافة"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-20T20:00:00+00:00",
-      "endTime": "2026-12-20T21:00:00+00:00",
-      "synopsis": "تاريخ تكشف ألف عام من التاريخ عن الإستراتيجيات والدفاعات المنسية التي شكلت حدود أوروبا. وتلعب هذه القصص والهياكل، التي غالباً ما يتم تجاهلها، دوراً حاسماً في تشكيل الأمم وسعيها نحو الأمان.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "elc-osn-family-6",
       "channelId": "osn-family",
       "category": "movies",
@@ -11678,48 +10774,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-20",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "مغامرات فلونة (حلقة45)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-20T20:30:00+00:00",
-      "endTime": "2026-12-20T21:30:00+00:00",
-      "synopsis": "مغامرة 1981 بعد أن تحطمت سفينتهم في طريقها من سويسرا إلى أستراليا، تجأ فلونة وعائلتها إلى جزيرة نائية، حيث يحاولون التكيف مع حياتهم الجديد يوشيهيرو كورودا",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-10",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "الطهطشيون.. أبناء الغابة",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T20:30:00+00:00",
-      "endTime": "2026-12-20T21:00:00+00:00",
-      "synopsis": "طبيعة في غابات إيجه جنوبي تركيا، تمارس طائفة غريبة من الحطابين طقوسًا خاصة عند قطع الأشجار في موسمها، حيث يصلون ويقدمون القرابين لاعتقادهم أن لكل شجرة روحًا خاصة بها.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -11996,48 +11050,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-aljazeera-doc-d0-11",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "أسرار في عمق الجليد",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-20T21:00:00+00:00",
-      "endTime": "2026-12-20T22:00:00+00:00",
-      "synopsis": "طبيعة ينطلق العلماء في رحلة إلى أكثر الأماكن برودة وتجمداً، حيث يكشفون عن جثث محنطة وكنوز مفقودة وفيروسات غامضة تحت طبقات الجليد باستخدام أحدث الأدوات والتقنيات تمنحنا لمحات عن الماضي.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-13",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "القبض على المهربين",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-20T21:00:00+00:00",
-      "endTime": "2026-12-20T22:00:00+00:00",
-      "synopsis": "تكنولوجيا لا شيء يستطع أن يوقف موظفي الجمارك في مطار جون إف كينيدي الدولي وهم يسعون جاهدين لمنع تهريب البضائع والمخدرات والقبض على المتورطين.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-baraem-d0-109",
       "channelId": "baraem",
       "category": "kids",
@@ -12245,27 +11257,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-21",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "أبراج مالوري (حلقة14)",
-      "year": 2026,
-      "genre": [
-        "مسلسل"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T21:30:00+00:00",
-      "endTime": "2026-12-20T22:00:00+00:00",
-      "synopsis": "أسرة 2020 تلتحق داريل بمدرسة داخلية للفتيات في فترة ما بعد الحرب العالمية الثانية، وفي خضم ولائم منتصف الليل ومباريات اللاكروس، تكتشف الألغاز وتكتسب الأصدقاء وتواجه كياناً شبحياً؛ لتتكون معها أبعاد رحلة أيامها المدرسية التي ... إيلا برايت, ناتاشا رافاييل",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -12563,69 +11554,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-22",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "شعلة ريكا (حلقة17)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T22:00:00+00:00",
-      "endTime": "2026-12-20T22:30:00+00:00",
-      "synopsis": "عمل 1997 يكتشف الفتي ريكا أنه ينحدر من قبيلة نينجا، وأنه يمتلك قدرات خارقة تمكنه من التحكم في النيران. كوسوكي اوكانو, هيكارو ميدوريكاوا",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-12",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "هلال في وجه النازية",
-      "year": 2026,
-      "genre": [
-        "ثقافة"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 240,
-      "startTime": "2026-12-20T22:00:00+00:00",
-      "endTime": "2026-12-21T02:00:00+00:00",
-      "synopsis": "تاريخ في زمن الاجتياح النازي لفرنسا، وجد مئات اليهود الأمان في جامع باريس الكبير ومؤسسات إسلامية أخرى، حيث ضحى المسلمون بحياتهم وأخفوهم من خطر الاعتقال والموت.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-14",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "مملكة الدب القطبي",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-20T22:00:00+00:00",
-      "endTime": "2026-12-20T22:45:00+00:00",
-      "synopsis": "الحيوانات يقدم المرشد المخضرم في مجال الدببة القطبية، دينيس كومباير، نافذة فريدة على حياة أنثى الدب القطبي وصغارها حديثي الولادة وهم يخرجون من جحرهم ويواجهون التحديات البيئية للقطب الشمالي.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d0-116",
       "channelId": "cartoonito",
       "category": "kids",
@@ -12857,27 +11785,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-23",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "الملاذ الأخير (حلقة21)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T22:30:00+00:00",
-      "endTime": "2026-12-20T23:00:00+00:00",
-      "synopsis": "مغامرة 2003 رسولان جويّان يجدان نفسيهما في صراع مع منظمة ذات قوة وسلطة حين يقابلان فتاة غير عادية تغير مجرى الأحداث.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d0-104",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -12980,27 +11887,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-15",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "سكك حديد روكي ماونتن",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-20T22:45:00+00:00",
-      "endTime": "2026-12-20T23:30:00+00:00",
-      "synopsis": "طبيعة رغم التطورات الهندسية الحديثة، تعد مهمة العاملين في قطارات الشحن والركاب بكندا صعبة للغاية؛ حيث يواجهون مخاطر طبيعية متعددة مثل الانهيارات الجليدية والصخرية، بالإضافة إلى تهديدات الحيوانات البرية.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -13295,27 +12181,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-16",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "الدفاع عن أوروبا",
-      "year": 2026,
-      "genre": [
-        "ثقافة"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-20T23:30:00+00:00",
-      "endTime": "2026-12-21T00:15:00+00:00",
-      "synopsis": "تاريخ تكشف ألف عام من التاريخ عن الإستراتيجيات والدفاعات المنسية التي شكلت حدود أوروبا. وتلعب هذه القصص والهياكل، التي غالباً ما يتم تجاهلها، دوراً حاسماً في تشكيل الأمم وسعيها نحو الأمان.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
