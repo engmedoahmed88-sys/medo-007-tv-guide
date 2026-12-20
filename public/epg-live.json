@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T17:00:37.283054+00:00",
+  "lastUpdated": "2026-12-20T21:15:48.548048+00:00",
   "channelsLiveCount": 21,
   "channelsLive": [
     "aljazeera-doc",
@@ -1916,27 +1916,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-1",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "Fantasy Patrol: The Chronicles الموس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T05:00:00+00:00",
-      "endTime": "2026-12-20T05:09:00+00:00",
-      "synopsis": "S1 E16 تابعوا قصص الشخصيات الثانوية في فانتاسي باترول واكتشفوا جانبا منهم لم تروه من قبل!\\r\\r.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-bein-movies-1-d0-4",
       "channelId": "bein-movies-1",
       "category": "movies",
@@ -2063,27 +2042,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-2",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "Fantasy Patrol: The Chronicles الموس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T05:09:00+00:00",
-      "endTime": "2026-12-20T05:16:00+00:00",
-      "synopsis": "S1 E17 تابعوا قصص الشخصيات الثانوية في فانتاسي باترول واكتشفوا جانبا منهم لم تروه من قبل!\\r\\r.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d0-27",
       "channelId": "cartoonito",
       "category": "kids",
@@ -2168,27 +2126,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-3",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "Fantasy Patrol: The Chronicles الموس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T05:16:00+00:00",
-      "endTime": "2026-12-20T05:23:00+00:00",
-      "synopsis": "S1 E18 تابعوا قصص الشخصيات الثانوية في فانتاسي باترول واكتشفوا جانبا منهم لم تروه من قبل!\\r\\r.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d0-25",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -2228,48 +2165,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "xmltv-mbc3-4",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "Fantasy Patrol: The Chronicles الموس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T05:23:00+00:00",
-      "endTime": "2026-12-20T05:30:00+00:00",
-      "synopsis": "S1 E19 تابعوا قصص الشخصيات الثانوية في فانتاسي باترول واكتشفوا جانبا منهم لم تروه من قبل!\\r\\r.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "xmltv-mbc3-5",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "سلاحف النينجا",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T05:30:00+00:00",
-      "endTime": "2026-12-20T06:00:00+00:00",
-      "synopsis": "S1 E102 مع ظهور تهديدات جديدة والتعاون مع حلفاء قدامى، تواجه السلاحف تحديات غير مسبوقة، حيث ينطلق كل من ليو وراف ودوني ومايكي بمفردهم لأول مرة.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -2417,27 +2312,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "xmltv-mbc3-6",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "ايماجو",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T06:00:00+00:00",
-      "endTime": "2026-12-20T06:30:00+00:00",
-      "synopsis": "S1 E5 ينطلق أربعة أولاد في مهمة شيقة لهزيمة دامبالا الشريرة وإنقاذ مملكتهم بمساعدة مخلوقات إيماجو الغامضة.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -2672,27 +2546,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-7",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "Codename X الموس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T06:30:00+00:00",
-      "endTime": "2026-12-20T06:45:00+00:00",
-      "synopsis": "S1 E19 في العام ٢٠٢٢، يكتشف بلو، البالغ من العمر ١٢ عاما، أن أمه كانت عميلة سرية. عندما ينقل بطريقة غامضة إلى العام ١٩٩٢، يلتقي والدته في سن ال١١ عاما ويتورط عن غير قصد في مهماتها الجاسوسية.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d0-37",
       "channelId": "cartoonito",
       "category": "kids",
@@ -2819,27 +2672,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-8",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "Codename X الموس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T06:45:00+00:00",
-      "endTime": "2026-12-20T07:00:00+00:00",
-      "synopsis": "S1 E20 في العام ٢٠٢٢، يكتشف بلو، البالغ من العمر ١٢ عاما، أن أمه كانت عميلة سرية. عندما ينقل بطريقة غامضة إلى العام ١٩٩٢، يلتقي والدته في سن ال١١ عاما ويتورط عن غير قصد في مهماتها الجاسوسية.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d0-38",
       "channelId": "cartoonito",
       "category": "kids",
@@ -2945,27 +2777,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-9",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "الأرانب الشجاعة موس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T07:00:00+00:00",
-      "endTime": "2026-12-20T07:09:00+00:00",
-      "synopsis": "S1 E17 هوبر سنابرز!",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-bein-movies-4-d0-5",
       "channelId": "bein-movies-4",
       "category": "movies",
@@ -3047,27 +2858,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "xmltv-mbc3-10",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "الأرانب الشجاعة موس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T07:09:00+00:00",
-      "endTime": "2026-12-20T07:16:00+00:00",
-      "synopsis": "S1 E19 حفلة الأوريغامي.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -3155,27 +2945,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-11",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "الأرانب الشجاعة موس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T07:16:00+00:00",
-      "endTime": "2026-12-20T07:23:00+00:00",
-      "synopsis": "S1 E20 جنغل جام.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-baraem-d0-16",
       "channelId": "baraem",
       "category": "kids",
@@ -3215,27 +2984,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "xmltv-mbc3-12",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "الأرانب الشجاعة موس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T07:23:00+00:00",
-      "endTime": "2026-12-20T07:30:00+00:00",
-      "synopsis": "S1 E21 قصة التنين.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -3299,27 +3047,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "xmltv-mbc3-13",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "Pocoyo موس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T07:30:00+00:00",
-      "endTime": "2026-12-20T07:38:00+00:00",
-      "synopsis": "S2 E25 ادخلوا إلى العالم اللامحدود لبوكويو، وهو صبي صغير فضولي يرتدي ملابس زرقاء! مع أصدقائه باتو وإيلي ولولا وسليبي بيرد، كل يوم هو رحلة ممتعة.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -3428,27 +3155,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-14",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "Pocoyo موس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T07:38:00+00:00",
-      "endTime": "2026-12-20T07:46:00+00:00",
-      "synopsis": "S2 E26 ادخلوا إلى العالم اللامحدود لبوكويو، وهو صبي صغير فضولي يرتدي ملابس زرقاء! مع أصدقائه باتو وإيلي ولولا وسليبي بيرد، كل يوم هو رحلة ممتعة.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d0-36",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -3509,27 +3215,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "xmltv-mbc3-15",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "Pocoyo موس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T07:46:00+00:00",
-      "endTime": "2026-12-20T07:52:00+00:00",
-      "synopsis": "S2 E27 ادخلوا إلى العالم اللامحدود لبوكويو، وهو صبي صغير فضولي يرتدي ملابس زرقاء! مع أصدقائه باتو وإيلي ولولا وسليبي بيرد، كل يوم هو رحلة ممتعة.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -3596,27 +3281,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-16",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "Pocoyo موس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T07:52:00+00:00",
-      "endTime": "2026-12-20T08:00:00+00:00",
-      "synopsis": "S2 E28 ادخلوا إلى العالم اللامحدود لبوكويو، وهو صبي صغير فضولي يرتدي ملابس زرقاء! مع أصدقائه باتو وإيلي ولولا وسليبي بيرد، كل يوم هو رحلة ممتعة.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-baraem-d0-20",
       "channelId": "baraem",
       "category": "kids",
@@ -3635,27 +3299,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "xmltv-mbc3-17",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "ولد بنت كلب قطة جبنة موس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T08:00:00+00:00",
-      "endTime": "2026-12-20T08:12:00+00:00",
-      "synopsis": "S3 E20 ميلدريد ذات الرأس المتأرجح.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -3761,27 +3404,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "xmltv-mbc3-18",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "ولد بنت كلب قطة جبنة موس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 18,
-      "startTime": "2026-12-20T08:12:00+00:00",
-      "endTime": "2026-12-20T08:30:00+00:00",
-      "synopsis": "S3 E21 ضياع جنة الفردوس.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -3908,27 +3530,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "xmltv-mbc3-19",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "Messy Goes To OKIDO الموس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T08:30:00+00:00",
-      "endTime": "2026-12-20T09:00:00+00:00",
-      "synopsis": "S1 E15 الألوان - الموطن\\r\\n.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -4079,27 +3680,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-20",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "Coconut The Little Dragon موس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T09:00:00+00:00",
-      "endTime": "2026-12-20T09:14:00+00:00",
-      "synopsis": "S1 E19 انضموا إلى التنين الصغير كوكونت وأصدقائه الطريفين في مغامرات نارية! من توحيد التنانين إلى حل الألغاز الجنونية، يثبتون أن الحجم الصغير لا يتنافى مع امتلاك قلب كبير وخيال أكبر بكثير.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoon-network-d0-9",
       "channelId": "cartoon-network",
       "category": "kids",
@@ -4247,7 +3827,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-21",
+      "id": "xmltv-mbc3-1",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Coconut The Little Dragon موس",
@@ -4457,7 +4037,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-22",
+      "id": "xmltv-mbc3-2",
       "channelId": "mbc3",
       "category": "kids",
       "title": "كابتن أتوميك موس",
@@ -4604,7 +4184,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-23",
+      "id": "xmltv-mbc3-3",
       "channelId": "mbc3",
       "category": "kids",
       "title": "كابتن أتوميك موس",
@@ -4709,7 +4289,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-24",
+      "id": "xmltv-mbc3-4",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Fantasy Patrol: The Chronicles الموس",
@@ -4727,27 +4307,6 @@
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "MBC 3 Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-0",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Harry Potter and the Half-Blood Prince",
-      "year": 2009,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 150,
-      "startTime": "2026-12-20T10:00:00+02:00",
-      "endTime": "2026-12-20T12:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -4877,7 +4436,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-25",
+      "id": "xmltv-mbc3-5",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Fantasy Patrol: The Chronicles الموس",
@@ -4940,27 +4499,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-0",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Interstellar",
-      "year": 2014,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 165,
-      "startTime": "2026-12-20T10:15:00+02:00",
-      "endTime": "2026-12-20T13:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:15  AM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-bein-movies-2-d0-6",
       "channelId": "bein-movies-2",
       "category": "movies",
@@ -4982,7 +4520,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-26",
+      "id": "xmltv-mbc3-6",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Fantasy Patrol: The Chronicles الموس",
@@ -5045,7 +4583,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-27",
+      "id": "xmltv-mbc3-7",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Fantasy Patrol: The Chronicles الموس",
@@ -5108,7 +4646,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-28",
+      "id": "xmltv-mbc3-8",
       "channelId": "mbc3",
       "category": "kids",
       "title": "سلاحف النينجا",
@@ -5126,27 +4664,6 @@
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "MBC 3 Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-0",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "The Matrix Resurrections",
-      "year": 2021,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 150,
-      "startTime": "2026-12-20T10:30:00+02:00",
-      "endTime": "2026-12-20T13:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:30  AM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -5339,7 +4856,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-29",
+      "id": "xmltv-mbc3-9",
       "channelId": "mbc3",
       "category": "kids",
       "title": "الأرانب الشجاعة موس",
@@ -5423,7 +4940,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-30",
+      "id": "xmltv-mbc3-10",
       "channelId": "mbc3",
       "category": "kids",
       "title": "الأرانب الشجاعة موس",
@@ -5507,48 +5024,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-0",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "The Kitchen",
-      "year": 2019,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 105,
-      "startTime": "2026-12-20T11:15:00+02:00",
-      "endTime": "2026-12-20T13:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:15  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-action-0",
-      "channelId": "osn-action",
-      "category": "movies",
-      "title": "Day of Reckoning",
-      "year": 2025,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 105,
-      "startTime": "2026-12-20T11:15:00+02:00",
-      "endTime": "2026-12-20T13:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:15  AM).",
-      "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-star-movies-d0-6",
       "channelId": "star-movies",
       "category": "movies",
@@ -5570,7 +5045,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-31",
+      "id": "xmltv-mbc3-11",
       "channelId": "mbc3",
       "category": "kids",
       "title": "الأرانب الشجاعة موس",
@@ -5633,7 +5108,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-32",
+      "id": "xmltv-mbc3-12",
       "channelId": "mbc3",
       "category": "kids",
       "title": "الأرانب الشجاعة موس",
@@ -5717,7 +5192,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-33",
+      "id": "xmltv-mbc3-13",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Pocoyo موس",
@@ -5801,7 +5276,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-34",
+      "id": "xmltv-mbc3-14",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Pocoyo موس",
@@ -5885,7 +5360,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-35",
+      "id": "xmltv-mbc3-15",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Pocoyo موس",
@@ -5948,7 +5423,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-36",
+      "id": "xmltv-mbc3-16",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Pocoyo موس",
@@ -6032,7 +5507,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-37",
+      "id": "xmltv-mbc3-17",
       "channelId": "mbc3",
       "category": "kids",
       "title": "ولد بنت كلب قطة جبنة موس",
@@ -6179,7 +5654,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-38",
+      "id": "xmltv-mbc3-18",
       "channelId": "mbc3",
       "category": "kids",
       "title": "ولد بنت كلب قطة جبنة موس",
@@ -6305,7 +5780,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-39",
+      "id": "xmltv-mbc3-19",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Messy Goes To OKIDO الموس",
@@ -6323,27 +5798,6 @@
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "MBC 3 Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-1",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Over the Hedge",
-      "year": 2006,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 85,
-      "startTime": "2026-12-20T12:30:00+02:00",
-      "endTime": "2026-12-20T13:55:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:30  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -6536,7 +5990,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-40",
+      "id": "xmltv-mbc3-20",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Coconut The Little Dragon موس",
@@ -6554,69 +6008,6 @@
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "MBC 3 Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-1",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Retribution",
-      "year": 2023,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-20T13:00:00+02:00",
-      "endTime": "2026-12-20T14:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-action-1",
-      "channelId": "osn-action",
-      "category": "movies",
-      "title": "John Wick",
-      "year": 2014,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 100,
-      "startTime": "2026-12-20T13:00:00+02:00",
-      "endTime": "2026-12-20T14:40:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
-      "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-1",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "The Rebound",
-      "year": 2009,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-20T13:00:00+02:00",
-      "endTime": "2026-12-20T14:35:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -6767,6 +6158,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "xmltv-mbc3-21",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "Coconut The Little Dragon موس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 17,
+      "startTime": "2026-12-20T13:13:00+00:00",
+      "endTime": "2026-12-20T13:30:00+00:00",
+      "synopsis": "S1 E20 انضموا إلى التنين الصغير كوكونت وأصدقائه الطريفين في مغامرات نارية! من توحيد التنانين إلى حل الألغاز الجنونية، يثبتون أن الحجم الصغير لا يتنافى مع امتلاك قلب كبير وخيال أكبر بكثير.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-baraem-d0-56",
       "channelId": "baraem",
       "category": "kids",
@@ -6830,7 +6242,28 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-1",
+      "id": "xmltv-mbc3-22",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "كابتن أتوميك موس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 15,
+      "startTime": "2026-12-20T13:30:00+00:00",
+      "endTime": "2026-12-20T13:42:00+00:00",
+      "synopsis": "S1 E29 يتوجب على الكابتن أتوميك، وهو بطل خارق تحول إلى دمية، العمل جنبا إلى جنب مع أكبر معجبيه ويدعى جوي ليصبحا بذلك أعظم ثنائي خارق في المدينة.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-0",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Interstellar",
@@ -6932,6 +6365,27 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "xmltv-mbc3-23",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "كابتن أتوميك موس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 19,
+      "startTime": "2026-12-20T13:42:00+00:00",
+      "endTime": "2026-12-20T14:01:00+00:00",
+      "synopsis": "S1 E30 يتوجب على الكابتن أتوميك، وهو بطل خارق تحول إلى دمية، العمل جنبا إلى جنب مع أكبر معجبيه ويدعى جوي ليصبحا بذلك أعظم ثنائي خارق في المدينة.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -7040,27 +6494,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-2",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Penguins of Madagascar",
-      "year": 2014,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-20T13:55:00+02:00",
-      "endTime": "2026-12-20T15:25:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:55  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-baraem-d0-60",
       "channelId": "baraem",
       "category": "kids",
@@ -7124,6 +6557,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "xmltv-mbc3-24",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "Fantasy Patrol: The Chronicles الموس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 15,
+      "startTime": "2026-12-20T14:01:00+00:00",
+      "endTime": "2026-12-20T14:09:00+00:00",
+      "synopsis": "S1 E20 تابعوا قصص الشخصيات الثانوية في فانتاسي باترول واكتشفوا جانبا منهم لم تروه من قبل!\\r\\r.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-jeem-tv-d0-64",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -7166,6 +6620,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "xmltv-mbc3-25",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "Fantasy Patrol: The Chronicles الموس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 15,
+      "startTime": "2026-12-20T14:09:00+00:00",
+      "endTime": "2026-12-20T14:16:00+00:00",
+      "synopsis": "S1 E21 تابعوا قصص الشخصيات الثانوية في فانتاسي باترول واكتشفوا جانبا منهم لم تروه من قبل!\\r\\r.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-baraem-d0-62",
       "channelId": "baraem",
       "category": "kids",
@@ -7184,6 +6659,48 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "xmltv-mbc3-26",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "Fantasy Patrol: The Chronicles الموس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 15,
+      "startTime": "2026-12-20T14:16:00+00:00",
+      "endTime": "2026-12-20T14:23:00+00:00",
+      "synopsis": "S1 E22 تابعوا قصص الشخصيات الثانوية في فانتاسي باترول واكتشفوا جانبا منهم لم تروه من قبل!\\r\\r.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "xmltv-mbc3-27",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "Fantasy Patrol: The Chronicles الموس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 15,
+      "startTime": "2026-12-20T14:23:00+00:00",
+      "endTime": "2026-12-20T14:30:00+00:00",
+      "synopsis": "S1 E23 تابعوا قصص الشخصيات الثانوية في فانتاسي باترول واكتشفوا جانبا منهم لم تروه من قبل!\\r\\r.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -7271,7 +6788,28 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-2",
+      "id": "xmltv-mbc3-28",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "سلاحف النينجا",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 30,
+      "startTime": "2026-12-20T14:30:00+00:00",
+      "endTime": "2026-12-20T15:00:00+00:00",
+      "synopsis": "S1 E103 مع ظهور تهديدات جديدة والتعاون مع حلفاء قدامى، تواجه السلاحف تحديات غير مسبوقة، حيث ينطلق كل من ليو وراف ودوني ومايكي بمفردهم لأول مرة.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-0",
       "channelId": "osn-premiere",
       "category": "movies",
       "title": "Wonder Woman 1984",
@@ -7287,27 +6825,6 @@
       "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:30  PM).",
       "posterColor": "#450A0A",
       "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-comedy-0",
-      "channelId": "osn-comedy",
-      "category": "movies",
-      "title": "Yvonne Orji: A Whole Me",
-      "year": 2022,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 65,
-      "startTime": "2026-12-20T14:30:00+02:00",
-      "endTime": "2026-12-20T15:35:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:30  PM).",
-      "posterColor": "#3B0A1A",
-      "posterAccent": "#F43F5E",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -7397,7 +6914,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-2",
+      "id": "elc-osn-hollywood-0",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "The Hangover Part III",
@@ -7460,7 +6977,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-2",
+      "id": "elc-osn-action-0",
       "channelId": "osn-action",
       "category": "movies",
       "title": "John Wick: Chapter 2",
@@ -7625,6 +7142,27 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "xmltv-mbc3-29",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "ايماجو",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 30,
+      "startTime": "2026-12-20T15:00:00+00:00",
+      "endTime": "2026-12-20T15:30:00+00:00",
+      "synopsis": "S1 E5 ينطلق أربعة أولاد في مهمة شيقة لهزيمة دامبالا الشريرة وإنقاذ مملكتهم بمساعدة مخلوقات إيماجو الغامضة.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -7796,7 +7334,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-3",
+      "id": "elc-osn-family-0",
       "channelId": "osn-family",
       "category": "movies",
       "title": "Mr. Peabody & Sherman",
@@ -7835,6 +7373,27 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "xmltv-mbc3-30",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "Codename X الموس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 15,
+      "startTime": "2026-12-20T15:30:00+00:00",
+      "endTime": "2026-12-20T15:45:00+00:00",
+      "synopsis": "S1 E19 في العام ٢٠٢٢، يكتشف بلو، البالغ من العمر ١٢ عاما، أن أمه كانت عميلة سرية. عندما ينقل بطريقة غامضة إلى العام ١٩٩٢، يلتقي والدته في سن ال١١ عاما ويتورط عن غير قصد في مهماتها الجاسوسية.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -7982,6 +7541,27 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "xmltv-mbc3-31",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "Codename X الموس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 16,
+      "startTime": "2026-12-20T15:45:00+00:00",
+      "endTime": "2026-12-20T16:01:00+00:00",
+      "synopsis": "S1 E20 في العام ٢٠٢٢، يكتشف بلو، البالغ من العمر ١٢ عاما، أن أمه كانت عميلة سرية. عندما ينقل بطريقة غامضة إلى العام ١٩٩٢، يلتقي والدته في سن ال١١ عاما ويتورط عن غير قصد في مهماتها الجاسوسية.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -8195,6 +7775,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "xmltv-mbc3-32",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "الأرانب الشجاعة موس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 15,
+      "startTime": "2026-12-20T16:01:00+00:00",
+      "endTime": "2026-12-20T16:09:00+00:00",
+      "synopsis": "S1 E17 هوبر سنابرز!",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-baraem-d0-75",
       "channelId": "baraem",
       "category": "kids",
@@ -8213,6 +7814,27 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "xmltv-mbc3-33",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "الأرانب الشجاعة موس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 15,
+      "startTime": "2026-12-20T16:09:00+00:00",
+      "endTime": "2026-12-20T16:16:00+00:00",
+      "synopsis": "S1 E19 حفلة الأوريغامي.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -8237,7 +7859,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-3",
+      "id": "elc-osn-hollywood-1",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "A Late Quartet",
@@ -8300,6 +7922,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "xmltv-mbc3-34",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "الأرانب الشجاعة موس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 15,
+      "startTime": "2026-12-20T16:16:00+00:00",
+      "endTime": "2026-12-20T16:23:00+00:00",
+      "synopsis": "S1 E20 جنغل جام.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-baraem-d0-76",
       "channelId": "baraem",
       "category": "kids",
@@ -8318,6 +7961,27 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "xmltv-mbc3-35",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "الأرانب الشجاعة موس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 15,
+      "startTime": "2026-12-20T16:23:00+00:00",
+      "endTime": "2026-12-20T16:30:00+00:00",
+      "synopsis": "S1 E21 قصة التنين.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -8363,28 +8027,28 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-natgeo-ad-d0-0",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "الكشف عن مدن ضائعة مع ألبرت لين",
+      "id": "xmltv-mbc3-36",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "Pocoyo موس",
       "year": 2026,
       "genre": [
-        "ثقافة"
+        "أطفال"
       ],
-      "rating": 8.0,
+      "rating": 7.9,
       "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-20T16:30:00+02:00",
-      "endTime": "2026-12-20T17:15:00+02:00",
-      "synopsis": "تاريخ 2019 يتعاون المستكشف ألبرت لين مع علماء الآثار مستخدمي التقنية العالية لاكتشاف عوالم تحت الأرض، مستعينين بأحدث التقنيات والمسح ثلاثي الأبعاد في مواقع مذهلة؛ لإعادة سرد قصص الماضي والكشف عن أسراره الغامضة. مايك سلي",
-      "posterColor": "#422006",
+      "durationMinutes": 15,
+      "startTime": "2026-12-20T16:30:00+00:00",
+      "endTime": "2026-12-20T16:39:00+00:00",
+      "synopsis": "S2 E25 ادخلوا إلى العالم اللامحدود لبوكويو، وهو صبي صغير فضولي يرتدي ملابس زرقاء! مع أصدقائه باتو وإيلي ولولا وسليبي بيرد، كل يوم هو رحلة ممتعة.",
+      "posterColor": "#9A3412",
       "posterAccent": "#FACC15",
       "cast": [],
-      "director": "sat.tv Nilesat Guide",
+      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-2",
+      "id": "elc-mbc2-1",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Contagion",
@@ -8447,7 +8111,28 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-3",
+      "id": "xmltv-mbc3-37",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "Pocoyo موس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 15,
+      "startTime": "2026-12-20T16:39:00+00:00",
+      "endTime": "2026-12-20T16:46:00+00:00",
+      "synopsis": "S2 E26 ادخلوا إلى العالم اللامحدود لبوكويو، وهو صبي صغير فضولي يرتدي ملابس زرقاء! مع أصدقائه باتو وإيلي ولولا وسليبي بيرد، كل يوم هو رحلة ممتعة.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-action-1",
       "channelId": "osn-action",
       "category": "movies",
       "title": "It",
@@ -8552,6 +8237,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "xmltv-mbc3-38",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "Pocoyo موس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 15,
+      "startTime": "2026-12-20T16:46:00+00:00",
+      "endTime": "2026-12-20T16:53:00+00:00",
+      "synopsis": "S2 E27 ادخلوا إلى العالم اللامحدود لبوكويو، وهو صبي صغير فضولي يرتدي ملابس زرقاء! مع أصدقائه باتو وإيلي ولولا وسليبي بيرد، كل يوم هو رحلة ممتعة.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-discovery-osn-d0-22",
       "channelId": "discovery-osn",
       "category": "documentaries",
@@ -8570,6 +8276,27 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "xmltv-mbc3-39",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "Pocoyo موس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 15,
+      "startTime": "2026-12-20T16:53:00+00:00",
+      "endTime": "2026-12-20T17:00:00+00:00",
+      "synopsis": "S2 E28 ادخلوا إلى العالم اللامحدود لبوكويو، وهو صبي صغير فضولي يرتدي ملابس زرقاء! مع أصدقائه باتو وإيلي ولولا وسليبي بيرد، كل يوم هو رحلة ممتعة.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -8615,7 +8342,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-4",
+      "id": "elc-osn-family-1",
       "channelId": "osn-family",
       "category": "movies",
       "title": "Rise of the Guardians",
@@ -8657,49 +8384,28 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-0",
-      "channelId": "spacetoon",
+      "id": "xmltv-mbc3-40",
+      "channelId": "mbc3",
       "category": "kids",
-      "title": "العصر الجديد (حلقة16)",
+      "title": "ولد بنت كلب قطة جبنة موس",
       "year": 2026,
       "genre": [
-        "مسلسل"
+        "أطفال"
       ],
-      "rating": 8.0,
+      "rating": 7.9,
       "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-20T17:00:00+02:00",
-      "endTime": "2026-12-20T17:45:00+02:00",
-      "synopsis": "عمل 2024 حارس معبد ميريديل الحكيم يرشد أربعة شباب من سكان الأرض لإحباط خطط اللورد جرافن الشريرة والدفاع عن عالم جورم. بإتقان مواهبهم الأساسية، سيستدعون جورميتي، العتيق والقوي.",
-      "posterColor": "#1E3A8A",
+      "durationMinutes": 15,
+      "startTime": "2026-12-20T17:00:00+00:00",
+      "endTime": "2026-12-20T17:12:00+00:00",
+      "synopsis": "S3 E20 ميلدريد ذات الرأس المتأرجح.",
+      "posterColor": "#9A3412",
       "posterAccent": "#FACC15",
       "cast": [],
-      "director": "sat.tv Nilesat Guide",
+      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-aljazeera-doc-d0-0",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "هلال في وجه النازية",
-      "year": 2026,
-      "genre": [
-        "ثقافة"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-20T17:00:00+02:00",
-      "endTime": "2026-12-20T18:00:00+02:00",
-      "synopsis": "تاريخ في زمن الاجتياح النازي لفرنسا، وجد مئات اليهود الأمان في جامع باريس الكبير ومؤسسات إسلامية أخرى، حيث ضحى المسلمون بحياتهم وأخفوهم من خطر الاعتقال والموت.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-3",
+      "id": "elc-osn-premiere-1",
       "channelId": "osn-premiere",
       "category": "movies",
       "title": "Sinners",
@@ -8864,27 +8570,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-1",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "اكتشاف عالم المحيطات",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 50,
-      "startTime": "2026-12-20T17:15:00+02:00",
-      "endTime": "2026-12-20T18:05:00+02:00",
-      "synopsis": "تحقيق باستخدام أحدث التقنيات والبيانات العلمية والسونار، يحاول العلماء حل الكثير من الألغاز القابعة في أعماق المياه، حيث يجدون عدد كبير من السفن والطائرات الغارقة مع العديد من الذكريات والقصص التي تحتاج إلى اكتشافها ...",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -9140,27 +8825,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-1",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "الحرفيين (حلقة25)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T17:45:00+02:00",
-      "endTime": "2026-12-20T18:00:00+02:00",
-      "synopsis": "كوميديا تقوم كائنات صغيرة جدًا لا يراها سوى الأطفال بإصلاح جميع الأجهزة والأدوات الكهربائية مع شرح كيفية عملها.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-bein-movies-1-d0-11",
       "channelId": "bein-movies-1",
       "category": "movies",
@@ -9203,7 +8867,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-comedy-1",
+      "id": "elc-osn-comedy-0",
       "channelId": "osn-comedy",
       "category": "movies",
       "title": "Yvonne Orji: A Whole Me",
@@ -9308,49 +8972,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-2",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "أصحاب المليارات (حلقة20)",
-      "year": 2026,
-      "genre": [
-        "مسلسل"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T18:00:00+02:00",
-      "endTime": "2026-12-20T18:30:00+02:00",
-      "synopsis": "كوميديا 2018 يؤسس ماكس جراهام البالغ من العمر 12 عاماً والموهوب في الهندسة شركة ناشئة مع أصدقائه في مرآب منزله، ويعملون معاً على ابتكار منتج جديد قد يغير مجرى حياتهم. أدريانا دي لييلو, ريكاردو أورتيز",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-1",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "المجتمع الرقمي العربي",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-20T18:00:00+02:00",
-      "endTime": "2026-12-20T19:00:00+02:00",
-      "synopsis": "العلوم يستكشف تأثير المحتوى الرقمي على المجتمع العربي من خلال متابعة صناع المحتوى الأكثر تأثيراً وكيف يساهمون في تشكيل وعي الجمهور وأسئلته وقيمه.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-4",
+      "id": "elc-osn-hollywood-2",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "The Rebound",
@@ -9452,27 +9074,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-2",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "مملكة الدب القطبي",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 55,
-      "startTime": "2026-12-20T18:05:00+02:00",
-      "endTime": "2026-12-20T19:00:00+02:00",
-      "synopsis": "الحيوانات يقدم المرشد المخضرم في مجال الدببة القطبية، دينيس كومباير، نافذة فريدة على حياة أنثى الدب القطبي وصغارها حديثي الولادة وهم يخرجون من جحرهم ويواجهون التحديات البيئية للقطب الشمالي.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -9707,28 +9308,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-3",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "كوكوتاما (حلقة143)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T18:30:00+02:00",
-      "endTime": "2026-12-20T19:00:00+02:00",
-      "synopsis": "مغامرة تشهد الطفلة كوكورو على ميلاد بيضة من مقلمتها فتحاول أن تحتفظ بالسر لنفسها وفي نفس الوقت أن ترعى الوليد الجديد. نوريو نيتا",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-3",
+      "id": "elc-mbc2-2",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Final Destination 5",
@@ -9749,7 +9329,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-5",
+      "id": "elc-osn-family-2",
       "channelId": "osn-family",
       "category": "movies",
       "title": "Wallace & Gromit: The Curse of the Were-Rabbit",
@@ -9938,70 +9518,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-4",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "المحقق كونان (حلقة554)",
-      "year": 2026,
-      "genre": [
-        "مسلسل"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T19:00:00+02:00",
-      "endTime": "2026-12-20T19:30:00+02:00",
-      "synopsis": "قصة مثيرة 1996 يكشف المحقق الصغير كونان غموض القضايا الشائكة وينجح دائمًا فى الإيقاع بالجناة مستخدمًا ذكائه وحسن تصرفه. مينامي تاكاياما, واكانا يامازاكي",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-2",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "شاكلتون.. الرحلة المستحيلة",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-20T19:00:00+02:00",
-      "endTime": "2026-12-20T20:00:00+02:00",
-      "synopsis": "طبيعة يواجه ثمانية وعشرون مغامراً شجاعاً في قلب الجليد القاسي صراعاً مريراً من أجل البقاء على قيد الحياة بعد أن تقطعت بهم السبل. يستعرض الرحلة المستحيلة التي يعيد تيم جارفيس إحياءها في تحدي أسطوري.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-3",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "سكك حديد روكي ماونتن",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-20T19:00:00+02:00",
-      "endTime": "2026-12-20T20:00:00+02:00",
-      "synopsis": "طبيعة رغم التطورات الهندسية الحديثة، تعد مهمة العاملين في قطارات الشحن والركاب بكندا صعبة للغاية؛ حيث يواجهون مخاطر طبيعية متعددة مثل الانهيارات الجليدية والصخرية، بالإضافة إلى تهديدات الحيوانات البرية.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-action-4",
+      "id": "elc-osn-action-2",
       "channelId": "osn-action",
       "category": "movies",
       "title": "Batman Begins",
@@ -10211,7 +9728,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-4",
+      "id": "elc-osn-premiere-2",
       "channelId": "osn-premiere",
       "category": "movies",
       "title": "Retribution",
@@ -10358,27 +9875,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-5",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "أبطال الكرة (حلقة29)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-20T19:30:00+02:00",
-      "endTime": "2026-12-20T20:00:00+02:00",
-      "synopsis": "الرسوم المتحركة فريق كرة قدم لا يعرف الخوف أو الهزيمة، فأفراده يسعون للفوز بكل المباريات حتى لو قابلتهم أشد الصعاب ويهدفون دائماً لتطوير أسلوب لعبهم وأدائهم.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d0-104",
       "channelId": "cartoonito",
       "category": "kids",
@@ -10421,7 +9917,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-5",
+      "id": "elc-osn-hollywood-3",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "VMax: No Straight Line",
@@ -10589,7 +10085,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-6",
+      "id": "sattv-spacetoon-d0-0",
       "channelId": "spacetoon",
       "category": "kids",
       "title": "العصر الجديد (حلقة16)",
@@ -10610,7 +10106,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-aljazeera-doc-d0-3",
+      "id": "sattv-aljazeera-doc-d0-0",
       "channelId": "aljazeera-doc",
       "category": "documentaries",
       "title": "شاكلتون.. الرحلة المستحيلة",
@@ -10631,7 +10127,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-natgeo-ad-d0-4",
+      "id": "sattv-natgeo-ad-d0-0",
       "channelId": "natgeo-ad",
       "category": "documentaries",
       "title": "الدفاع عن أوروبا",
@@ -10652,7 +10148,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-6",
+      "id": "elc-osn-family-3",
       "channelId": "osn-family",
       "category": "movies",
       "title": "Harry Potter and the Deathly Hallows: Part 2",
@@ -10757,7 +10253,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-4",
+      "id": "elc-mbc2-3",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Crazy Rich Asians",
@@ -10925,7 +10421,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-7",
+      "id": "sattv-spacetoon-d0-1",
       "channelId": "spacetoon",
       "category": "kids",
       "title": "مغامرات فلونة (حلقة45)",
@@ -10946,7 +10442,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-aljazeera-doc-d0-4",
+      "id": "sattv-aljazeera-doc-d0-1",
       "channelId": "aljazeera-doc",
       "category": "documentaries",
       "title": "الطهطشيون.. أبناء الغابة",
@@ -11009,7 +10505,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-6",
+      "id": "elc-osn-hollywood-4",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "The Winning Season",
@@ -11114,7 +10610,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-5",
+      "id": "elc-osn-premiere-3",
       "channelId": "osn-premiere",
       "category": "movies",
       "title": "Judas and the Black Messiah",
@@ -11177,7 +10673,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-aljazeera-doc-d0-5",
+      "id": "sattv-aljazeera-doc-d0-2",
       "channelId": "aljazeera-doc",
       "category": "documentaries",
       "title": "أسرار في عمق الجليد",
@@ -11198,7 +10694,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-natgeo-ad-d0-5",
+      "id": "sattv-natgeo-ad-d0-1",
       "channelId": "natgeo-ad",
       "category": "documentaries",
       "title": "القبض على المهربين",
@@ -11513,7 +11009,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-8",
+      "id": "sattv-spacetoon-d0-2",
       "channelId": "spacetoon",
       "category": "kids",
       "title": "أبراج مالوري (حلقة14)",
@@ -11555,7 +11051,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-5",
+      "id": "elc-osn-action-3",
       "channelId": "osn-action",
       "category": "movies",
       "title": "Batman v Superman: Dawn of Justice",
@@ -11765,7 +11261,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-9",
+      "id": "sattv-spacetoon-d0-3",
       "channelId": "spacetoon",
       "category": "kids",
       "title": "شعلة ريكا (حلقة17)",
@@ -11786,7 +11282,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-aljazeera-doc-d0-6",
+      "id": "sattv-aljazeera-doc-d0-3",
       "channelId": "aljazeera-doc",
       "category": "documentaries",
       "title": "هلال في وجه النازية",
@@ -11807,7 +11303,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-natgeo-ad-d0-6",
+      "id": "sattv-natgeo-ad-d0-2",
       "channelId": "natgeo-ad",
       "category": "documentaries",
       "title": "مملكة الدب القطبي",
@@ -11828,7 +11324,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-5",
+      "id": "elc-mbc2-4",
       "channelId": "mbc2",
       "category": "movies",
       "title": "The Matrix Resurrections",
@@ -11996,7 +11492,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-7",
+      "id": "elc-osn-family-4",
       "channelId": "osn-family",
       "category": "movies",
       "title": "Over the Hedge",
@@ -12080,7 +11576,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-7",
+      "id": "elc-osn-hollywood-5",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "The Prestige",
@@ -12143,7 +11639,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-10",
+      "id": "sattv-spacetoon-d0-4",
       "channelId": "spacetoon",
       "category": "kids",
       "title": "الملاذ الأخير (حلقة21)",
@@ -12290,7 +11786,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-natgeo-ad-d0-7",
+      "id": "sattv-natgeo-ad-d0-3",
       "channelId": "natgeo-ad",
       "category": "documentaries",
       "title": "سكك حديد روكي ماونتن",
@@ -12374,7 +11870,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-6",
+      "id": "elc-osn-premiere-4",
       "channelId": "osn-premiere",
       "category": "movies",
       "title": "Wonder Woman 1984",
@@ -12416,7 +11912,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-11",
+      "id": "sattv-spacetoon-d0-5",
       "channelId": "spacetoon",
       "category": "kids",
       "title": "المقاتلين الصغار (حلقة9)",
@@ -12605,7 +12101,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-12",
+      "id": "sattv-spacetoon-d0-6",
       "channelId": "spacetoon",
       "category": "kids",
       "title": "أبطال الكرة (حلقة29)",
@@ -12626,7 +12122,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-natgeo-ad-d0-8",
+      "id": "sattv-natgeo-ad-d0-4",
       "channelId": "natgeo-ad",
       "category": "documentaries",
       "title": "الدفاع عن أوروبا",
@@ -12689,7 +12185,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-8",
+      "id": "elc-osn-family-5",
       "channelId": "osn-family",
       "category": "movies",
       "title": "Penguins of Madagascar",
@@ -13067,7 +12563,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-8",
+      "id": "elc-osn-hollywood-6",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "Ghosts of Girlfriends Past",
@@ -13130,7 +12626,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-6",
+      "id": "elc-osn-action-4",
       "channelId": "osn-action",
       "category": "movies",
       "title": "The Lord of the Rings: The Two Towers",
@@ -13466,7 +12962,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-7",
+      "id": "elc-osn-premiere-5",
       "channelId": "osn-premiere",
       "category": "movies",
       "title": "In the Heights",
@@ -13844,7 +13340,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-9",
+      "id": "elc-osn-hollywood-7",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "Interstellar",
@@ -13970,7 +13466,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-6",
+      "id": "elc-mbc2-5",
       "channelId": "mbc2",
       "category": "movies",
       "title": "The Matrix Revolutions",
@@ -14621,7 +14117,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-8",
+      "id": "elc-osn-premiere-6",
       "channelId": "osn-premiere",
       "category": "movies",
       "title": "Priscilla",
@@ -14873,7 +14369,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-7",
+      "id": "elc-osn-action-5",
       "channelId": "osn-action",
       "category": "movies",
       "title": "Day of Reckoning",
@@ -15188,7 +14684,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-7",
+      "id": "elc-mbc2-6",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Interstellar",
@@ -15209,7 +14705,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-10",
+      "id": "elc-osn-hollywood-8",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "Grudge Match",
@@ -15566,7 +15062,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-9",
+      "id": "elc-osn-premiere-7",
       "channelId": "osn-premiere",
       "category": "movies",
       "title": "To Philly with Love",
@@ -15860,7 +15356,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-8",
+      "id": "elc-osn-action-6",
       "channelId": "osn-action",
       "category": "movies",
       "title": "John Wick",
@@ -16238,7 +15734,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-11",
+      "id": "elc-osn-hollywood-9",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "King Richard",
@@ -16427,7 +15923,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-10",
+      "id": "elc-osn-premiere-8",
       "channelId": "osn-premiere",
       "category": "movies",
       "title": "Mothers' Instinct",
@@ -16952,7 +16448,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-9",
+      "id": "elc-osn-action-7",
       "channelId": "osn-action",
       "category": "movies",
       "title": "John Wick: Chapter 2",
@@ -17246,7 +16742,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-8",
+      "id": "elc-mbc2-7",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Catwoman",
@@ -17372,7 +16868,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-11",
+      "id": "elc-osn-premiere-9",
       "channelId": "osn-premiere",
       "category": "movies",
       "title": "Aftersun",
@@ -17813,7 +17309,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-12",
+      "id": "elc-osn-hollywood-10",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "Judas and the Black Messiah",
@@ -18128,7 +17624,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-10",
+      "id": "elc-osn-action-8",
       "channelId": "osn-action",
       "category": "movies",
       "title": "The Grudge",
@@ -18233,7 +17729,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-9",
+      "id": "elc-osn-family-6",
       "channelId": "osn-family",
       "category": "movies",
       "title": "Harry Potter and the Deathly Hallows: Part 1",
@@ -18506,7 +18002,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-9",
+      "id": "elc-mbc2-8",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Green Lantern",
@@ -18527,7 +18023,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-12",
+      "id": "elc-osn-premiere-10",
       "channelId": "osn-premiere",
       "category": "movies",
       "title": "Wonder Woman 1984",
@@ -18968,7 +18464,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-11",
+      "id": "elc-osn-action-9",
       "channelId": "osn-action",
       "category": "movies",
       "title": "The Grudge 2",
@@ -19031,7 +18527,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-13",
+      "id": "elc-osn-hollywood-11",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "Chéri",
@@ -19619,7 +19115,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-10",
+      "id": "elc-osn-family-7",
       "channelId": "osn-family",
       "category": "movies",
       "title": "Shark Tale",
@@ -19703,7 +19199,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-10",
+      "id": "elc-mbc2-9",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Spider-Man: No Way Home",
@@ -19976,7 +19472,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-13",
+      "id": "elc-osn-premiere-11",
       "channelId": "osn-premiere",
       "category": "movies",
       "title": "Wuthering Heights",
@@ -19997,7 +19493,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-12",
+      "id": "elc-osn-action-10",
       "channelId": "osn-action",
       "category": "movies",
       "title": "The Grudge 3",
@@ -20018,7 +19514,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-14",
+      "id": "elc-osn-hollywood-12",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "Almost Christmas",
@@ -20459,7 +19955,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-11",
+      "id": "elc-osn-family-8",
       "channelId": "osn-family",
       "category": "movies",
       "title": "Trolls",
@@ -20774,7 +20270,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-13",
+      "id": "elc-osn-action-11",
       "channelId": "osn-action",
       "category": "movies",
       "title": "Daybreak",
@@ -20921,7 +20417,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-15",
+      "id": "elc-osn-hollywood-13",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "The Rebound",
@@ -21131,7 +20627,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-11",
+      "id": "elc-mbc2-10",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Subservience",
@@ -21299,7 +20795,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-14",
+      "id": "elc-osn-premiere-12",
       "channelId": "osn-premiere",
       "category": "movies",
       "title": "Retribution",
@@ -21362,7 +20858,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-12",
+      "id": "elc-osn-family-9",
       "channelId": "osn-family",
       "category": "movies",
       "title": "Storks",
@@ -21803,7 +21299,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-14",
+      "id": "elc-osn-action-12",
       "channelId": "osn-action",
       "category": "movies",
       "title": "It: Chapter Two",
@@ -21950,7 +21446,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-16",
+      "id": "elc-osn-hollywood-14",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "Room",
@@ -22139,7 +21635,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-15",
+      "id": "elc-osn-premiere-13",
       "channelId": "osn-premiere",
       "category": "movies",
       "title": "Miller's Girl",
@@ -22244,7 +21740,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-13",
+      "id": "elc-osn-family-10",
       "channelId": "osn-family",
       "category": "movies",
       "title": "The Nut Job 2: Nutty by Nature",
@@ -22370,7 +21866,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-12",
+      "id": "elc-mbc2-11",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Looper",
@@ -23546,7 +23042,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-13",
+      "id": "elc-mbc2-12",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Jason X",
@@ -24470,7 +23966,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-14",
+      "id": "elc-mbc2-13",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Interstellar",
@@ -26003,7 +25499,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-15",
+      "id": "elc-mbc2-14",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Contagion",
@@ -26213,7 +25709,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-16",
+      "id": "elc-mbc2-15",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Austin Powers in Goldmember",
@@ -26234,7 +25730,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-17",
+      "id": "elc-mbc2-16",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Green Lantern",
@@ -26255,7 +25751,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-18",
+      "id": "elc-mbc2-17",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Catwoman",
@@ -26276,7 +25772,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-19",
+      "id": "elc-mbc2-18",
       "channelId": "mbc2",
       "category": "movies",
       "title": "The Wedding Singer",
@@ -26297,7 +25793,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-20",
+      "id": "elc-mbc2-19",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Charlie's Angels: Full Throttle",
@@ -26318,7 +25814,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-21",
+      "id": "elc-mbc2-20",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Fast Five",
@@ -26339,7 +25835,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-22",
+      "id": "elc-mbc2-21",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Fast & Furious 6",
@@ -26360,7 +25856,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-23",
+      "id": "elc-mbc2-22",
       "channelId": "mbc2",
       "category": "movies",
       "title": "The Equalizer",
@@ -26381,7 +25877,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-24",
+      "id": "elc-mbc2-23",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Mile 22",
@@ -26395,6 +25891,48 @@
       "startTime": "2026-12-22T17:20:00+02:00",
       "endTime": "2026-12-22T19:00:00+02:00",
       "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:20  PM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-24",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Looper",
+      "year": 2012,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-22T21:30:00+02:00",
+      "endTime": "2026-12-22T23:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:30  PM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-25",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Catwoman",
+      "year": 2004,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-22T23:30:00+02:00",
+      "endTime": "2026-12-23T01:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:30  PM).",
       "posterColor": "#1E293B",
       "posterAccent": "#F59E0B",
       "cast": [],
