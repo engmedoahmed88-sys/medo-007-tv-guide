@@ -15,7 +15,11 @@ import {
   TouchableOpacity,
   View,
 } from 'react-native';
-import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
+import {
+  SafeAreaProvider,
+  SafeAreaView,
+  useSafeAreaInsets,
+} from 'react-native-safe-area-context';
 import { BrandLogo } from './src/components/BrandLogo';
 import { CategoryPickerModal } from './src/components/CategoryPickerModal';
 import { ChannelNowNextRow } from './src/components/ChannelNowNextRow';
@@ -62,6 +66,7 @@ import {
 type ActiveTab = 'now' | 'timeline' | 'categories' | 'reminders';
 
 function MoviesGuideApp() {
+  const insets = useSafeAreaInsets();
   const {
     lang,
     isRTL,
@@ -1468,7 +1473,7 @@ function MoviesGuideApp() {
           />
         )}
 
-        {/* Bottom Tab Bar */}
+        {/* Bottom Tab Bar (Safe-Area Solid above Android Back/Home bar) */}
         <View
           style={[
             styles.tabBar,
@@ -1476,6 +1481,7 @@ function MoviesGuideApp() {
               flexDirection: rowDir,
               backgroundColor: surfaceBg,
               borderTopColor: borderCol,
+              paddingBottom: Math.max(insets.bottom, 12),
             },
           ]}
         >
@@ -1736,53 +1742,63 @@ const styles = StyleSheet.create({
     fontSize: 13,
   },
   pillsScroll: {
+    height: 52,
     flexGrow: 0,
+    flexShrink: 0,
     marginTop: 10,
   },
   pillsRow: {
     paddingHorizontal: 16,
-    paddingVertical: 4,
+    paddingVertical: 6,
     gap: 8,
     alignItems: 'center',
   },
   networkPill: {
     alignItems: 'center',
-    paddingHorizontal: 14,
-    paddingVertical: 7,
+    justifyContent: 'center',
+    paddingHorizontal: 15,
+    paddingVertical: 8,
+    minHeight: 38,
     borderRadius: 999,
     borderWidth: 1.2,
-    gap: 6,
+    gap: 7,
   },
   networkDot: {
-    width: 7,
-    height: 7,
+    width: 8,
+    height: 8,
     borderRadius: 4,
   },
   networkPillText: {
-    fontSize: 12,
-    fontWeight: '700',
+    fontSize: 13,
+    fontWeight: '800',
+    includeFontPadding: false,
   },
   channelsScroll: {
+    height: 46,
     flexGrow: 0,
-    marginTop: 6,
+    flexShrink: 0,
+    marginTop: 4,
   },
   channelsRow: {
     paddingHorizontal: 16,
-    paddingVertical: 4,
-    gap: 6,
+    paddingVertical: 5,
+    gap: 8,
     alignItems: 'center',
   },
   channelChip: {
     alignItems: 'center',
-    paddingHorizontal: 11,
-    paddingVertical: 5,
+    justifyContent: 'center',
+    paddingHorizontal: 13,
+    paddingVertical: 7,
+    minHeight: 34,
     borderRadius: 10,
     borderWidth: 1,
-    gap: 5,
+    gap: 6,
   },
   channelChipText: {
-    fontSize: 11,
+    fontSize: 12,
     fontWeight: '700',
+    includeFontPadding: false,
   },
   dayRow: {
     marginHorizontal: 16,
@@ -1984,8 +2000,8 @@ const styles = StyleSheet.create({
   },
   tabBar: {
     borderTopWidth: 1,
-    paddingVertical: 8,
-    paddingBottom: 10,
+    paddingTop: 10,
+    elevation: 12,
   },
   tabItem: {
     flex: 1,
