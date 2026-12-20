@@ -30,6 +30,12 @@ import time
 import urllib.parse
 import urllib.request
 
+try:
+    from zoneinfo import ZoneInfo
+    CAIRO_TZ = ZoneInfo("Africa/Cairo")
+except Exception:
+    CAIRO_TZ = datetime.timezone(datetime.timedelta(hours=2))
+
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
 }
@@ -125,9 +131,9 @@ def fetch_bein_epg() -> list:
                 if not title:
                     continue
 
-                # bein.com offset=0 timestamps are UTC (+00:00)
-                start_iso = ds_m.group(1).replace(" ", "T") + "+00:00"
-                end_iso = de_m.group(1).replace(" ", "T") + "+00:00"
+                # bein.com offset=0 timestamps are Doha/Mecca time (+03:00)
+                start_iso = ds_m.group(1).replace(" ", "T") + "+03:00"
+                end_iso = de_m.group(1).replace(" ", "T") + "+03:00"
                 dedup = f"{cid}|{start_iso}|{title}"
                 if dedup in seen_keys:
                     continue
@@ -179,7 +185,7 @@ def fetch_bein_epg() -> list:
 def fetch_sattv_epg() -> list:
     results = []
     seen_keys = set()
-    local_now = datetime.datetime.now().astimezone()
+    local_now = datetime.datetime.now(CAIRO_TZ)
     tz_offset = local_now.strftime("%z")
     tz_iso = f"{tz_offset[:3]}:{tz_offset[3:]}" if len(tz_offset) == 5 else "+02:00"
     year = local_now.year
@@ -322,7 +328,7 @@ def fetch_elcinema_channel(ch: dict) -> list:
     if not blocks:
         blocks = raw_html.split("boxed-category-1")[1:]
 
-    local_now = datetime.datetime.now().astimezone()
+    local_now = datetime.datetime.now(CAIRO_TZ)
     today_midnight = local_now.replace(hour=0, minute=0, second=0, microsecond=0)
 
     items = []
