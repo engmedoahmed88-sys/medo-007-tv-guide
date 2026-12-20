@@ -245,7 +245,7 @@ export const TRANSLATIONS: Record<AppLanguage, Translations> = {
     tabNow: 'Now & Next',
     tabTimeline: 'Timeline',
     tabCategories: 'Categories',
-    tabReminders: 'My Guide',
+    tabReminders: 'My Watchlist',
 
     hours24: '24 Hours',
     jumpToNow: 'Jump to Now',
