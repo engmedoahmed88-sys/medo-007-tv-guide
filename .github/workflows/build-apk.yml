@@ -1,0 +1,55 @@
+name: Build Android APK
+
+on:
+  push:
+    branches: [ main, master ]
+    paths-ignore:
+      - 'public/epg-live.json'
+      - '**.md'
+  workflow_dispatch:
+
+jobs:
+  build-android-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Setup Java 17 (for Android Gradle)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: TypeScript Verification
+        run: npx tsc --noEmit
+
+      - name: Expo Prebuild (Android)
+        env:
+          EXPO_PUBLIC_EPG_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/public/epg-live.json
+        run: npx expo prebuild --platform android --non-interactive
+
+      - name: Build Release APK
+        env:
+          EXPO_PUBLIC_EPG_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}/public/epg-live.json
+        working-directory: android
+        run: ./gradlew assembleRelease
+
+      - name: Upload MEDO-007-TV-Guide.apk Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: MEDO-007-TV-Guide-APK
+          path: android/app/build/outputs/apk/release/app-release.apk
+          retention-days: 30
