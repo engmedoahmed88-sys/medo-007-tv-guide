@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T11:38:12.790912+00:00",
+  "lastUpdated": "2026-12-20T12:36:53.924014+00:00",
   "channelsLiveCount": 21,
   "channelsLive": [
     "aljazeera-doc",
@@ -131,48 +131,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-1",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "كابتن أتوميك موس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-19T23:30:00+00:00",
-      "endTime": "2026-12-19T23:42:00+00:00",
-      "synopsis": "S1 E27 يتوجب على الكابتن أتوميك، وهو بطل خارق تحول إلى دمية، العمل جنبا إلى جنب مع أكبر معجبيه ويدعى جوي ليصبحا بذلك أعظم ثنائي خارق في المدينة.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "xmltv-mbc3-2",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "كابتن أتوميك موس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 18,
-      "startTime": "2026-12-19T23:42:00+00:00",
-      "endTime": "2026-12-20T00:00:00+00:00",
-      "synopsis": "S1 E28 يتوجب على الكابتن أتوميك، وهو بطل خارق تحول إلى دمية، العمل جنبا إلى جنب مع أكبر معجبيه ويدعى جوي ليصبحا بذلك أعظم ثنائي خارق في المدينة.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-bein-movies-2-d0-0",
       "channelId": "bein-movies-2",
       "category": "movies",
@@ -299,27 +257,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-3",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "Fantasy Patrol: The Chronicles الموس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T00:00:00+00:00",
-      "endTime": "2026-12-20T00:08:00+00:00",
-      "synopsis": "S1 E16 تابعوا قصص الشخصيات الثانوية في فانتاسي باترول واكتشفوا جانبا منهم لم تروه من قبل!\\r\\r.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d0-1",
       "channelId": "cartoonito",
       "category": "kids",
@@ -338,27 +275,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "xmltv-mbc3-4",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "Fantasy Patrol: The Chronicles الموس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T00:08:00+00:00",
-      "endTime": "2026-12-20T00:16:00+00:00",
-      "synopsis": "S1 E17 تابعوا قصص الشخصيات الثانوية في فانتاسي باترول واكتشفوا جانبا منهم لم تروه من قبل!\\r\\r.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -425,27 +341,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-5",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "Fantasy Patrol: The Chronicles الموس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T00:16:00+00:00",
-      "endTime": "2026-12-20T00:23:00+00:00",
-      "synopsis": "S1 E18 تابعوا قصص الشخصيات الثانوية في فانتاسي باترول واكتشفوا جانبا منهم لم تروه من قبل!\\r\\r.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d0-2",
       "channelId": "cartoonito",
       "category": "kids",
@@ -485,27 +380,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "xmltv-mbc3-6",
-      "channelId": "mbc3",
-      "category": "kids",
-      "title": "Fantasy Patrol: The Chronicles الموس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-20T00:23:00+00:00",
-      "endTime": "2026-12-20T00:30:00+00:00",
-      "synopsis": "S1 E19 تابعوا قصص الشخصيات الثانوية في فانتاسي باترول واكتشفوا جانبا منهم لم تروه من قبل!\\r\\r.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -551,7 +425,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-7",
+      "id": "xmltv-mbc3-1",
       "channelId": "mbc3",
       "category": "kids",
       "title": "سلاحف النينجا",
@@ -782,7 +656,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-8",
+      "id": "xmltv-mbc3-2",
       "channelId": "mbc3",
       "category": "kids",
       "title": "ايماجو",
@@ -929,7 +803,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-9",
+      "id": "xmltv-mbc3-3",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Codename X الموس",
@@ -1055,7 +929,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-10",
+      "id": "xmltv-mbc3-4",
       "channelId": "mbc3",
       "category": "kids",
       "title": "كودني",
@@ -1160,7 +1034,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-11",
+      "id": "xmltv-mbc3-5",
       "channelId": "mbc3",
       "category": "kids",
       "title": "الأرانب الشجاعة موس",
@@ -1202,7 +1076,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-12",
+      "id": "xmltv-mbc3-6",
       "channelId": "mbc3",
       "category": "kids",
       "title": "الأرانب الشجاعة موس",
@@ -1244,7 +1118,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-13",
+      "id": "xmltv-mbc3-7",
       "channelId": "mbc3",
       "category": "kids",
       "title": "الأرانب الشجاعة موس",
@@ -1307,7 +1181,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-14",
+      "id": "xmltv-mbc3-8",
       "channelId": "mbc3",
       "category": "kids",
       "title": "الأرانب الشجاعة موس",
@@ -1370,7 +1244,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-15",
+      "id": "xmltv-mbc3-9",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Pocoyo موس",
@@ -1412,7 +1286,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-16",
+      "id": "xmltv-mbc3-10",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Pocoyo موس",
@@ -1496,7 +1370,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-17",
+      "id": "xmltv-mbc3-11",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Pocoyo موس",
@@ -1559,7 +1433,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-18",
+      "id": "xmltv-mbc3-12",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Pocoyo موس",
@@ -1685,7 +1559,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-19",
+      "id": "xmltv-mbc3-13",
       "channelId": "mbc3",
       "category": "kids",
       "title": "ولد بنت كلب قطة جبنة موس",
@@ -1727,7 +1601,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-20",
+      "id": "xmltv-mbc3-14",
       "channelId": "mbc3",
       "category": "kids",
       "title": "ولد بنت كلب قطة جبنة موس",
@@ -1895,7 +1769,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-21",
+      "id": "xmltv-mbc3-15",
       "channelId": "mbc3",
       "category": "kids",
       "title": "ميسي جوز تو أوكايدو موس",
@@ -2084,7 +1958,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-22",
+      "id": "xmltv-mbc3-16",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Coconut The Little Dragon موس",
@@ -2147,7 +2021,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-23",
+      "id": "xmltv-mbc3-17",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Coconut The Little Dragon موس",
@@ -2315,7 +2189,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-24",
+      "id": "xmltv-mbc3-18",
       "channelId": "mbc3",
       "category": "kids",
       "title": "كابتن أتوميك موس",
@@ -2357,7 +2231,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-25",
+      "id": "xmltv-mbc3-19",
       "channelId": "mbc3",
       "category": "kids",
       "title": "كابتن أتوميك موس",
@@ -2525,7 +2399,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-26",
+      "id": "xmltv-mbc3-20",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Fantasy Patrol: The Chronicles الموس",
@@ -2588,7 +2462,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-27",
+      "id": "xmltv-mbc3-21",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Fantasy Patrol: The Chronicles الموس",
@@ -2693,7 +2567,28 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-28",
+      "id": "elc-osn-premiere-0",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "In the Heights",
+      "year": 2021,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 145,
+      "startTime": "2026-12-20T05:15:00+00:00",
+      "endTime": "2026-12-20T07:40:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:15  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "xmltv-mbc3-22",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Fantasy Patrol: The Chronicles الموس",
@@ -2756,7 +2651,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-29",
+      "id": "xmltv-mbc3-23",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Fantasy Patrol: The Chronicles الموس",
@@ -2819,7 +2714,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-30",
+      "id": "xmltv-mbc3-24",
       "channelId": "mbc3",
       "category": "kids",
       "title": "سلاحف النينجا",
@@ -2879,6 +2774,27 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-action-0",
+      "channelId": "osn-action",
+      "category": "movies",
+      "title": "Annabelle Comes Home",
+      "year": 2019,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 105,
+      "startTime": "2026-12-20T05:40:00+00:00",
+      "endTime": "2026-12-20T07:25:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:40  AM).",
+      "posterColor": "#7F1D1D",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -2942,6 +2858,27 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-0",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Words and Pictures",
+      "year": 2013,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 115,
+      "startTime": "2026-12-20T05:55:00+00:00",
+      "endTime": "2026-12-20T07:50:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:55  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -3029,7 +2966,28 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-31",
+      "id": "elc-mbc2-0",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Couples Retreat",
+      "year": 2009,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-20T06:00:00+00:00",
+      "endTime": "2026-12-20T07:30:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:00  AM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "xmltv-mbc3-25",
       "channelId": "mbc3",
       "category": "kids",
       "title": "ايماجو",
@@ -3218,7 +3176,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-32",
+      "id": "xmltv-mbc3-26",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Codename X الموس",
@@ -3365,7 +3323,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-33",
+      "id": "xmltv-mbc3-27",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Codename X الموس",
@@ -3512,7 +3470,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-34",
+      "id": "xmltv-mbc3-28",
       "channelId": "mbc3",
       "category": "kids",
       "title": "الأرانب الشجاعة موس",
@@ -3575,7 +3533,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-35",
+      "id": "xmltv-mbc3-29",
       "channelId": "mbc3",
       "category": "kids",
       "title": "الأرانب الشجاعة موس",
@@ -3680,7 +3638,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-36",
+      "id": "xmltv-mbc3-30",
       "channelId": "mbc3",
       "category": "kids",
       "title": "الأرانب الشجاعة موس",
@@ -3743,7 +3701,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-37",
+      "id": "xmltv-mbc3-31",
       "channelId": "mbc3",
       "category": "kids",
       "title": "الأرانب الشجاعة موس",
@@ -3803,6 +3761,27 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-action-1",
+      "channelId": "osn-action",
+      "category": "movies",
+      "title": "The Lord of the Rings: The Two Towers",
+      "year": 2002,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 230,
+      "startTime": "2026-12-20T07:25:00+00:00",
+      "endTime": "2026-12-20T11:15:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:25  AM).",
+      "posterColor": "#7F1D1D",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -3869,7 +3848,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-38",
+      "id": "xmltv-mbc3-32",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Pocoyo موس",
@@ -3953,7 +3932,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-39",
+      "id": "xmltv-mbc3-33",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Pocoyo موس",
@@ -3971,6 +3950,27 @@
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "MBC 3 Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-1",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Judas and the Black Messiah",
+      "year": 2021,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 125,
+      "startTime": "2026-12-20T07:40:00+00:00",
+      "endTime": "2026-12-20T09:45:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:40  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -4037,7 +4037,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-40",
+      "id": "xmltv-mbc3-34",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Pocoyo موس",
@@ -4100,6 +4100,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-hollywood-1",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "King Richard",
+      "year": 2021,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 145,
+      "startTime": "2026-12-20T07:50:00+00:00",
+      "endTime": "2026-12-20T10:15:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:50  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-jeem-tv-d0-37",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -4118,6 +4139,27 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "xmltv-mbc3-35",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "Pocoyo موس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 15,
+      "startTime": "2026-12-20T07:52:00+00:00",
+      "endTime": "2026-12-20T08:00:00+00:00",
+      "synopsis": "S2 E28 ادخلوا إلى العالم اللامحدود لبوكويو، وهو صبي صغير فضولي يرتدي ملابس زرقاء! مع أصدقائه باتو وإيلي ولولا وسليبي بيرد، كل يوم هو رحلة ممتعة.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -4184,6 +4226,48 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-mbc2-1",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "The Matrix Revolutions",
+      "year": 2003,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 150,
+      "startTime": "2026-12-20T08:00:00+00:00",
+      "endTime": "2026-12-20T10:30:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  AM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "xmltv-mbc3-36",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "ولد بنت كلب قطة جبنة موس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 15,
+      "startTime": "2026-12-20T08:00:00+00:00",
+      "endTime": "2026-12-20T08:12:00+00:00",
+      "synopsis": "S3 E20 ميلدريد ذات الرأس المتأرجح.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-baraem-d0-21",
       "channelId": "baraem",
       "category": "kids",
@@ -4244,6 +4328,27 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "xmltv-mbc3-37",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "ولد بنت كلب قطة جبنة موس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 18,
+      "startTime": "2026-12-20T08:12:00+00:00",
+      "endTime": "2026-12-20T08:30:00+00:00",
+      "synopsis": "S3 E21 ضياع جنة الفردوس.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -4391,6 +4496,27 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "xmltv-mbc3-38",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "Messy Goes To OKIDO الموس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 30,
+      "startTime": "2026-12-20T08:30:00+00:00",
+      "endTime": "2026-12-20T09:00:00+00:00",
+      "synopsis": "S1 E15 الألوان - الموطن\\r\\n.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -4562,6 +4688,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "xmltv-mbc3-39",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "Coconut The Little Dragon موس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 15,
+      "startTime": "2026-12-20T09:00:00+00:00",
+      "endTime": "2026-12-20T09:14:00+00:00",
+      "synopsis": "S1 E19 انضموا إلى التنين الصغير كوكونت وأصدقائه الطريفين في مغامرات نارية! من توحيد التنانين إلى حل الألغاز الجنونية، يثبتون أن الحجم الصغير لا يتنافى مع امتلاك قلب كبير وخيال أكبر بكثير.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-jeem-tv-d0-41",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -4685,6 +4832,27 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "xmltv-mbc3-40",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "Coconut The Little Dragon موس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 16,
+      "startTime": "2026-12-20T09:14:00+00:00",
+      "endTime": "2026-12-20T09:30:00+00:00",
+      "synopsis": "S1 E20 انضموا إلى التنين الصغير كوكونت وأصدقائه الطريفين في مغامرات نارية! من توحيد التنانين إلى حل الألغاز الجنونية، يثبتون أن الحجم الصغير لا يتنافى مع امتلاك قلب كبير وخيال أكبر بكثير.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -4982,6 +5150,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-premiere-2",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Romance Me in the Wilderness",
+      "year": 2026,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-20T09:45:00+00:00",
+      "endTime": "2026-12-20T11:15:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:45  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-discovery-osn-d0-13",
       "channelId": "discovery-osn",
       "category": "documentaries",
@@ -5129,6 +5318,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-family-0",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "Harry Potter and the Half-Blood Prince",
+      "year": 2009,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 150,
+      "startTime": "2026-12-20T10:00:00+00:00",
+      "endTime": "2026-12-20T12:30:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-jeem-tv-d0-47",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -5255,6 +5465,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-hollywood-2",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Interstellar",
+      "year": 2014,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 165,
+      "startTime": "2026-12-20T10:15:00+00:00",
+      "endTime": "2026-12-20T13:00:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:15  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-jeem-tv-d0-48",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -5350,13 +5581,34 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-20T10:30:00+02:00",
-      "endTime": "2026-12-20T11:15:00+02:00",
+      "startTime": "2026-12-20T10:30:00+00:00",
+      "endTime": "2026-12-20T11:15:00+00:00",
       "synopsis": "سفر التجول في أنحاء العالم شرقاً وغرباً، شمالاً وجنوباً من أجل التعرف على الأسباب والعوامل الحقيقية التي أدت إلى زيادة هجمات أسماك القرش في الخمسين عاماً المنصرمة، خصوصاً أن هذه الكائنات المخيفة لا تهاجم ضحايا بلا سبب.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-2",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "The Matrix Resurrections",
+      "year": 2021,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 150,
+      "startTime": "2026-12-20T10:30:00+00:00",
+      "endTime": "2026-12-20T13:00:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:30  AM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -5581,8 +5833,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-20T11:00:00+02:00",
-      "endTime": "2026-12-20T11:45:00+02:00",
+      "startTime": "2026-12-20T11:00:00+00:00",
+      "endTime": "2026-12-20T11:45:00+00:00",
       "synopsis": "عمل 2005 يصل دورايمون، القط الآلى المسافر عبر الزمن والمسلح بأدوات مستقبلية، إلى الماضي ليرشد الفتى نوبيتا نوبي التعيس نحو الثقة والشجاعة ومستقبل أكثر إشراقًا. واسابي ميزوتا, ميجومي أوهارا",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
@@ -5602,8 +5854,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 120,
-      "startTime": "2026-12-20T11:00:00+02:00",
-      "endTime": "2026-12-20T13:00:00+02:00",
+      "startTime": "2026-12-20T11:00:00+00:00",
+      "endTime": "2026-12-20T13:00:00+00:00",
       "synopsis": "العلوم رغم التطورات العلمية المتطردة في مجالات عديدة، يبقى العلم حائراً أمام ظواهر كونية صادمة وغير متوقعة كالعواصف الشمسية. يستمر البحث في العديد من الألغاز، ولكن على العلم أيضاً أن يكون على أهبة الاستعداد للتعامل مع ...",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -5749,13 +6001,55 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-20T11:15:00+02:00",
-      "endTime": "2026-12-20T12:00:00+02:00",
+      "startTime": "2026-12-20T11:15:00+00:00",
+      "endTime": "2026-12-20T12:00:00+00:00",
       "synopsis": "تاريخ 2019 يتعاون المستكشف ألبرت لين مع علماء الآثار مستخدمي التقنية العالية لاكتشاف عوالم تحت الأرض، مستعينين بأحدث التقنيات والمسح ثلاثي الأبعاد في مواقع مذهلة؛ لإعادة سرد قصص الماضي والكشف عن أسراره الغامضة. مايك سلي",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-3",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "The Kitchen",
+      "year": 2019,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 105,
+      "startTime": "2026-12-20T11:15:00+00:00",
+      "endTime": "2026-12-20T13:00:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:15  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-action-2",
+      "channelId": "osn-action",
+      "category": "movies",
+      "title": "Day of Reckoning",
+      "year": 2025,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 105,
+      "startTime": "2026-12-20T11:15:00+00:00",
+      "endTime": "2026-12-20T13:00:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:15  AM).",
+      "posterColor": "#7F1D1D",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -5861,27 +6155,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-0",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "My Big Fat Greek Wedding 3",
-      "year": 2023,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-20T11:30:00+02:00",
-      "endTime": "2026-12-20T13:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:30  AM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -6022,8 +6295,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-20T11:45:00+02:00",
-      "endTime": "2026-12-20T12:15:00+02:00",
+      "startTime": "2026-12-20T11:45:00+00:00",
+      "endTime": "2026-12-20T12:15:00+00:00",
       "synopsis": "كوميديا 2025 يخوض ثلاثة أصدقاء مختلفين الشخصيات والطباع مغامرات ومواقف يومية طريفة داخل المدرسة، ومع كل يوم جديد تؤدي اختلافاتهم وتصرفاتهم إلى سلسلة من المواقف الكوميدية.",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
@@ -6190,8 +6463,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-20T12:00:00+02:00",
-      "endTime": "2026-12-20T12:45:00+02:00",
+      "startTime": "2026-12-20T12:00:00+00:00",
+      "endTime": "2026-12-20T12:45:00+00:00",
       "synopsis": "الحيوانات استمتع بمعرض الحياة البرية المذهل الذي صوره المصور الموهوب جويل سارتور. فعلى مدار 25 عامًا، تمكن من تصوير مجموعة متنوعة من الحيوانات النادرة والمختلفة حول العالم، والتي تصل إلى أكثر من 5000 نوع ، والتي نحتاج إلى معرفة ...",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -6316,34 +6589,13 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 15,
-      "startTime": "2026-12-20T12:15:00+02:00",
-      "endTime": "2026-12-20T12:30:00+02:00",
+      "startTime": "2026-12-20T12:15:00+00:00",
+      "endTime": "2026-12-20T12:30:00+00:00",
       "synopsis": "مغامرة 2023 تعيش عائلة المودة في قرية صغيرة حيث يخوضوا مغامرات ورحلات يومية ويتعاون الأب والأم والأطفال الأذكياء مع جيرانهم وأصدقائهم لحل المشكلات الغريبة، وتعلم قيم المحبة والتعاون. هلا الحلواني, جمانة ثابت",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-0",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "In the Heights",
-      "year": 2021,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 145,
-      "startTime": "2026-12-20T12:15:00+02:00",
-      "endTime": "2026-12-20T14:40:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:15  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -6463,13 +6715,34 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-20T12:30:00+02:00",
-      "endTime": "2026-12-20T13:00:00+02:00",
+      "startTime": "2026-12-20T12:30:00+00:00",
+      "endTime": "2026-12-20T13:00:00+00:00",
       "synopsis": "الرسوم المتحركة 2009 يلتحق لونا وروبي وأصدقاؤهم في جويل لاند بمدرسة سحرية، ويواجهون تجارب ليصبحوا سحرة مكتملين، بينها إقتناء التعاويذ والدفاع عن عالمهم من قوى الظلام.",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-family-1",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "Over the Hedge",
+      "year": 2006,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 85,
+      "startTime": "2026-12-20T12:30:00+00:00",
+      "endTime": "2026-12-20T13:55:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:30  PM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -6512,27 +6785,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-action-0",
-      "channelId": "osn-action",
-      "category": "movies",
-      "title": "Annabelle Comes Home",
-      "year": 2019,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 105,
-      "startTime": "2026-12-20T12:40:00+02:00",
-      "endTime": "2026-12-20T14:25:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:40  PM).",
-      "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -6589,8 +6841,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-20T12:45:00+02:00",
-      "endTime": "2026-12-20T13:30:00+02:00",
+      "startTime": "2026-12-20T12:45:00+00:00",
+      "endTime": "2026-12-20T13:30:00+00:00",
       "synopsis": "الحيوانات الدكتورة أوكلي هي الطبيبة البيطرية الوحيدة في منطقة يوكون، حيث تعالج جميع أنواع الحيوانات الأليفة والماشية، من الحيوانات البرية والمهددة بالانقراض إلى الحيوانات البرية. توازن بين هذه المهنة الشاقة وكونها زوجة ...",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -6638,27 +6890,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-0",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Words and Pictures",
-      "year": 2013,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 115,
-      "startTime": "2026-12-20T12:55:00+02:00",
-      "endTime": "2026-12-20T14:50:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:55  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -6778,8 +7009,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-20T13:00:00+02:00",
-      "endTime": "2026-12-20T13:30:00+02:00",
+      "startTime": "2026-12-20T13:00:00+00:00",
+      "endTime": "2026-12-20T13:30:00+00:00",
       "synopsis": "الكوميديا الموسيقية 2003 كل يوم مغامرة شيقة جديدة للفتاة ستروبري شورت كيك داخل مزرعة الفراولة بصحبة قطتها كوستارد وكلبها بوبكيك. راشيل وير, سامنثا تريبا",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
@@ -6799,8 +7030,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-20T13:00:00+02:00",
-      "endTime": "2026-12-20T13:30:00+02:00",
+      "startTime": "2026-12-20T13:00:00+00:00",
+      "endTime": "2026-12-20T13:30:00+00:00",
       "synopsis": "طبيعة رحلة إلى باطن كهف فونغ نها - كي بانغ الواقع في شمال فيتنام والمدرج على قائمة التراث العالمي لليونسكو. هذا الكهف الذي يعتبر أكبر في العالم يشكل معجزة استثنائية حيث يتميز باحتوائه على بحيرة وغابة وسحب ونظام بيئي نادر.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -6809,22 +7040,64 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-1",
-      "channelId": "mbc2",
+      "id": "elc-osn-premiere-4",
+      "channelId": "osn-premiere",
       "category": "movies",
-      "title": "Couples Retreat",
-      "year": 2009,
+      "title": "Retribution",
+      "year": 2023,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
       "durationMinutes": 90,
-      "startTime": "2026-12-20T13:00:00+02:00",
-      "endTime": "2026-12-20T14:30:00+02:00",
+      "startTime": "2026-12-20T13:00:00+00:00",
+      "endTime": "2026-12-20T14:30:00+00:00",
       "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-action-3",
+      "channelId": "osn-action",
+      "category": "movies",
+      "title": "John Wick",
+      "year": 2014,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 100,
+      "startTime": "2026-12-20T13:00:00+00:00",
+      "endTime": "2026-12-20T14:40:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
+      "posterColor": "#7F1D1D",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-3",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "The Rebound",
+      "year": 2009,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 95,
+      "startTime": "2026-12-20T13:00:00+00:00",
+      "endTime": "2026-12-20T14:35:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -7009,8 +7282,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 15,
-      "startTime": "2026-12-20T13:30:00+02:00",
-      "endTime": "2026-12-20T13:45:00+02:00",
+      "startTime": "2026-12-20T13:30:00+00:00",
+      "endTime": "2026-12-20T13:45:00+00:00",
       "synopsis": "كوميديا تقوم كائنات صغيرة جدًا لا يراها سوى الأطفال بإصلاح جميع الأجهزة والأدوات الكهربائية مع شرح كيفية عملها.",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
@@ -7030,8 +7303,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-20T13:30:00+02:00",
-      "endTime": "2026-12-20T14:00:00+02:00",
+      "startTime": "2026-12-20T13:30:00+00:00",
+      "endTime": "2026-12-20T14:00:00+00:00",
       "synopsis": "طبيعة مغامرة استكشافية مثيرة وممتعة في أحد أغرب المناطق في العالم وهو جبل أوليمبوس الذي كان يعد موطن للآلهة في الأساطير اليونانية. والآن، العلماء يعملون على قدم وساق لفهم ظواهره الغريبة.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -7051,13 +7324,34 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-20T13:30:00+02:00",
-      "endTime": "2026-12-20T14:15:00+02:00",
+      "startTime": "2026-12-20T13:30:00+00:00",
+      "endTime": "2026-12-20T14:15:00+00:00",
       "synopsis": "سفر نظرة سريعة على مدار 24 ساعة في عالم الطيران ذي المخاطر العالية من خلال متابعة الفريق الدؤوب في أكثر مطارات أستراليا ازدحاماً في أثناء إدارتهم للرحلات ومساعدة الركاب والتعامل مع التحديات غير المتوقعة على مدار الساعة.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-3",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Interstellar",
+      "year": 2014,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 165,
+      "startTime": "2026-12-20T13:30:00+00:00",
+      "endTime": "2026-12-20T16:15:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:30  PM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -7177,8 +7471,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 15,
-      "startTime": "2026-12-20T13:45:00+02:00",
-      "endTime": "2026-12-20T14:00:00+02:00",
+      "startTime": "2026-12-20T13:45:00+00:00",
+      "endTime": "2026-12-20T14:00:00+00:00",
       "synopsis": "مغامرة 2023 تعيش عائلة المودة في قرية صغيرة حيث يخوضوا مغامرات ورحلات يومية ويتعاون الأب والأم والأطفال الأذكياء مع جيرانهم وأصدقائهم لحل المشكلات الغريبة، وتعلم قيم المحبة والتعاون. هلا الحلواني, جمانة ثابت",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
@@ -7247,6 +7541,27 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-family-2",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "Penguins of Madagascar",
+      "year": 2014,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-20T13:55:00+00:00",
+      "endTime": "2026-12-20T15:25:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:55  PM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -7324,8 +7639,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-20T14:00:00+02:00",
-      "endTime": "2026-12-20T14:30:00+02:00",
+      "startTime": "2026-12-20T14:00:00+00:00",
+      "endTime": "2026-12-20T14:30:00+00:00",
       "synopsis": "مغامرة تشهد الطفلة كوكورو على ميلاد بيضة من مقلمتها فتحاول أن تحتفظ بالسر لنفسها وفي نفس الوقت أن ترعى الوليد الجديد. نوريو نيتا",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
@@ -7345,8 +7660,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-20T14:00:00+02:00",
-      "endTime": "2026-12-20T15:00:00+02:00",
+      "startTime": "2026-12-20T14:00:00+00:00",
+      "endTime": "2026-12-20T15:00:00+00:00",
       "synopsis": "طبيعة ينطلق مجموعة من العلماء من عدة دول في مهمة تحبس الأنفاس للتحقيق في لغز أحد أخطر البراكين في العالم؛ وهو جزيرة سانتوريني اليونانية. يغوص العلماء في أعماق البحر لاستخراج عينات صخرية والبحث عن إجابات لأسئلة حيرت ...",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -7429,8 +7744,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-20T14:15:00+02:00",
-      "endTime": "2026-12-20T15:00:00+02:00",
+      "startTime": "2026-12-20T14:15:00+00:00",
+      "endTime": "2026-12-20T15:00:00+00:00",
       "synopsis": "طبيعة يكافح سكان ألاسكا المتجمدة للحفاظ على نفس أسلوب حياتهم وسط المصاعب التي يتعرضون لها؛ حتى يضمنوا بقاء سلالتهم لآلاف السنوات القادمة.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -7478,27 +7793,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-action-1",
-      "channelId": "osn-action",
-      "category": "movies",
-      "title": "The Lord of the Rings: The Two Towers",
-      "year": 2002,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 230,
-      "startTime": "2026-12-20T14:25:00+02:00",
-      "endTime": "2026-12-20T18:15:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:25  PM).",
-      "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -7618,13 +7912,55 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-20T14:30:00+02:00",
-      "endTime": "2026-12-20T15:00:00+02:00",
+      "startTime": "2026-12-20T14:30:00+00:00",
+      "endTime": "2026-12-20T15:00:00+00:00",
       "synopsis": "كوميديا 2025 يخوض ثلاثة أصدقاء مختلفين الشخصيات والطباع مغامرات ومواقف يومية طريفة داخل المدرسة، ومع كل يوم جديد تؤدي اختلافاتهم وتصرفاتهم إلى سلسلة من المواقف الكوميدية.",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-5",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Wonder Woman 1984",
+      "year": 2020,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 150,
+      "startTime": "2026-12-20T14:30:00+00:00",
+      "endTime": "2026-12-20T17:00:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:30  PM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-comedy-0",
+      "channelId": "osn-comedy",
+      "category": "movies",
+      "title": "Yvonne Orji: A Whole Me",
+      "year": 2022,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 65,
+      "startTime": "2026-12-20T14:30:00+00:00",
+      "endTime": "2026-12-20T15:35:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:30  PM).",
+      "posterColor": "#3B0A1A",
+      "posterAccent": "#F43F5E",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -7670,6 +8006,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-hollywood-4",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "The Hangover Part III",
+      "year": 2013,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 100,
+      "startTime": "2026-12-20T14:35:00+00:00",
+      "endTime": "2026-12-20T16:15:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:35  PM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-baraem-d0-65",
       "channelId": "baraem",
       "category": "kids",
@@ -7712,21 +8069,21 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-1",
-      "channelId": "osn-premiere",
+      "id": "elc-osn-action-4",
+      "channelId": "osn-action",
       "category": "movies",
-      "title": "Judas and the Black Messiah",
-      "year": 2021,
+      "title": "John Wick: Chapter 2",
+      "year": 2017,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 125,
-      "startTime": "2026-12-20T14:40:00+02:00",
-      "endTime": "2026-12-20T16:45:00+02:00",
+      "durationMinutes": 120,
+      "startTime": "2026-12-20T14:40:00+00:00",
+      "endTime": "2026-12-20T16:40:00+00:00",
       "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:40  PM).",
-      "posterColor": "#450A0A",
+      "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
       "director": "elCinema Live Guide",
@@ -7793,27 +8150,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-1",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "King Richard",
-      "year": 2021,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 145,
-      "startTime": "2026-12-20T14:50:00+02:00",
-      "endTime": "2026-12-20T17:15:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:50  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -7933,8 +8269,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-20T15:00:00+02:00",
-      "endTime": "2026-12-20T15:30:00+02:00",
+      "startTime": "2026-12-20T15:00:00+00:00",
+      "endTime": "2026-12-20T15:30:00+00:00",
       "synopsis": "عمل 2005 يصل دورايمون، القط الآلى المسافر عبر الزمن والمسلح بأدوات مستقبلية، إلى الماضي ليرشد الفتى نوبيتا نوبي التعيس نحو الثقة والشجاعة ومستقبل أكثر إشراقًا. واسابي ميزوتا, ميجومي أوهارا",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
@@ -7954,8 +8290,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-20T15:00:00+02:00",
-      "endTime": "2026-12-20T16:00:00+02:00",
+      "startTime": "2026-12-20T15:00:00+00:00",
+      "endTime": "2026-12-20T16:00:00+00:00",
       "synopsis": "الناس يلقي الضوء على التأثير الكبير للعائلات اللبنانية العريقة على الحياة السياسية والاجتماعية في البلاد.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -7975,34 +8311,13 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-20T15:00:00+02:00",
-      "endTime": "2026-12-20T15:45:00+02:00",
+      "startTime": "2026-12-20T15:00:00+00:00",
+      "endTime": "2026-12-20T15:45:00+00:00",
       "synopsis": "الناس انطلاقاً من إيمان الخبير في سلوك الكلاب مات بيسنر بأنه لا يوجد كلب سيئ، يتبع معايير عالية ومناسبة للتعامل مع الكلاب وتدريبهم وتوطيد علاقتهم بأصحابهم حتى تكون حياتهم سعيدة وفي إمكانهم الاستمتاع بصداقتهم دون الكثير ...",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-2",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "The Matrix Revolutions",
-      "year": 2003,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 150,
-      "startTime": "2026-12-20T15:00:00+02:00",
-      "endTime": "2026-12-20T17:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  PM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -8153,6 +8468,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-family-3",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "Mr. Peabody & Sherman",
+      "year": 2014,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-20T15:25:00+00:00",
+      "endTime": "2026-12-20T16:55:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:25  PM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-star-action-d0-9",
       "channelId": "star-action",
       "category": "movies",
@@ -8206,8 +8542,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-20T15:30:00+02:00",
-      "endTime": "2026-12-20T16:00:00+02:00",
+      "startTime": "2026-12-20T15:30:00+00:00",
+      "endTime": "2026-12-20T16:00:00+00:00",
       "synopsis": "قصة مثيرة 1996 يكشف المحقق الصغير كونان غموض القضايا الشائكة وينجح دائمًا فى الإيقاع بالجناة مستخدمًا ذكائه وحسن تصرفه. مينامي تاكاياما, واكانا يامازاكي",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
@@ -8395,8 +8731,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-20T15:45:00+02:00",
-      "endTime": "2026-12-20T16:30:00+02:00",
+      "startTime": "2026-12-20T15:45:00+00:00",
+      "endTime": "2026-12-20T16:30:00+00:00",
       "synopsis": "سفر التجول في أنحاء العالم شرقاً وغرباً، شمالاً وجنوباً من أجل التعرف على الأسباب والعوامل الحقيقية التي أدت إلى زيادة هجمات أسماك القرش في الخمسين عاماً المنصرمة، خصوصاً أن هذه الكائنات المخيفة لا تهاجم ضحايا بلا سبب.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -8563,8 +8899,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 15,
-      "startTime": "2026-12-20T16:00:00+02:00",
-      "endTime": "2026-12-20T16:15:00+02:00",
+      "startTime": "2026-12-20T16:00:00+00:00",
+      "endTime": "2026-12-20T16:15:00+00:00",
       "synopsis": "مغامرة 2023 تعيش عائلة المودة في قرية صغيرة حيث يخوضوا مغامرات ورحلات يومية ويتعاون الأب والأم والأطفال الأذكياء مع جيرانهم وأصدقائهم لحل المشكلات الغريبة، وتعلم قيم المحبة والتعاون. هلا الحلواني, جمانة ثابت",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
@@ -8584,8 +8920,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-20T16:00:00+02:00",
-      "endTime": "2026-12-20T17:00:00+02:00",
+      "startTime": "2026-12-20T16:00:00+00:00",
+      "endTime": "2026-12-20T17:00:00+00:00",
       "synopsis": "تاريخ نسافر عبر مساجد العالم لنتعرف على حكاياتها غير المروية، ونتأمل تصاميمها وزخرفاتها، ونستكشف من خلالها التحولات الثقافية والاجتماعية التي كانت شاهدةً عليها عبر الزمن.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -8689,13 +9025,34 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-20T16:15:00+02:00",
-      "endTime": "2026-12-20T17:00:00+02:00",
+      "startTime": "2026-12-20T16:15:00+00:00",
+      "endTime": "2026-12-20T17:00:00+00:00",
       "synopsis": "الرسوم المتحركة فريق كرة قدم لا يعرف الخوف أو الهزيمة، فأفراده يسعون للفوز بكل المباريات حتى لو قابلتهم أشد الصعاب ويهدفون دائماً لتطوير أسلوب لعبهم وأدائهم.",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-5",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "A Late Quartet",
+      "year": 2012,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 105,
+      "startTime": "2026-12-20T16:15:00+00:00",
+      "endTime": "2026-12-20T18:00:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:15  PM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -8794,13 +9151,34 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-20T16:30:00+02:00",
-      "endTime": "2026-12-20T17:15:00+02:00",
+      "startTime": "2026-12-20T16:30:00+00:00",
+      "endTime": "2026-12-20T17:15:00+00:00",
       "synopsis": "تاريخ 2019 يتعاون المستكشف ألبرت لين مع علماء الآثار مستخدمي التقنية العالية لاكتشاف عوالم تحت الأرض، مستعينين بأحدث التقنيات والمسح ثلاثي الأبعاد في مواقع مذهلة؛ لإعادة سرد قصص الماضي والكشف عن أسراره الغامضة. مايك سلي",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-4",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Contagion",
+      "year": 2011,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-20T16:30:00+00:00",
+      "endTime": "2026-12-20T18:30:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:30  PM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -8888,6 +9266,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-action-5",
+      "channelId": "osn-action",
+      "category": "movies",
+      "title": "It",
+      "year": 2017,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 140,
+      "startTime": "2026-12-20T16:40:00+00:00",
+      "endTime": "2026-12-20T19:00:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:40  PM).",
+      "posterColor": "#7F1D1D",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-baraem-d0-79",
       "channelId": "baraem",
       "category": "kids",
@@ -8906,27 +9305,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-2",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Romance Me in the Wilderness",
-      "year": 2026,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-20T16:45:00+02:00",
-      "endTime": "2026-12-20T18:15:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:45  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -8990,6 +9368,27 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-family-4",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "Rise of the Guardians",
+      "year": 2012,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 95,
+      "startTime": "2026-12-20T16:55:00+00:00",
+      "endTime": "2026-12-20T18:30:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:55  PM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -9088,8 +9487,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-20T17:00:00+02:00",
-      "endTime": "2026-12-20T17:45:00+02:00",
+      "startTime": "2026-12-20T17:00:00+00:00",
+      "endTime": "2026-12-20T17:45:00+00:00",
       "synopsis": "عمل 2024 حارس معبد ميريديل الحكيم يرشد أربعة شباب من سكان الأرض لإحباط خطط اللورد جرافن الشريرة والدفاع عن عالم جورم. بإتقان مواهبهم الأساسية، سيستدعون جورميتي، العتيق والقوي.",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
@@ -9109,8 +9508,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-20T17:00:00+02:00",
-      "endTime": "2026-12-20T18:00:00+02:00",
+      "startTime": "2026-12-20T17:00:00+00:00",
+      "endTime": "2026-12-20T18:00:00+00:00",
       "synopsis": "تاريخ في زمن الاجتياح النازي لفرنسا، وجد مئات اليهود الأمان في جامع باريس الكبير ومؤسسات إسلامية أخرى، حيث ضحى المسلمون بحياتهم وأخفوهم من خطر الاعتقال والموت.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -9119,22 +9518,22 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-0",
-      "channelId": "osn-family",
+      "id": "elc-osn-premiere-6",
+      "channelId": "osn-premiere",
       "category": "movies",
-      "title": "Harry Potter and the Half-Blood Prince",
-      "year": 2009,
+      "title": "Sinners",
+      "year": 2025,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 150,
-      "startTime": "2026-12-20T17:00:00+02:00",
-      "endTime": "2026-12-20T19:30:00+02:00",
+      "durationMinutes": 135,
+      "startTime": "2026-12-20T17:00:00+00:00",
+      "endTime": "2026-12-20T19:15:00+00:00",
       "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -9235,34 +9634,13 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 50,
-      "startTime": "2026-12-20T17:15:00+02:00",
-      "endTime": "2026-12-20T18:05:00+02:00",
+      "startTime": "2026-12-20T17:15:00+00:00",
+      "endTime": "2026-12-20T18:05:00+00:00",
       "synopsis": "تحقيق باستخدام أحدث التقنيات والبيانات العلمية والسونار، يحاول العلماء حل الكثير من الألغاز القابعة في أعماق المياه، حيث يجدون عدد كبير من السفن والطائرات الغارقة مع العديد من الذكريات والقصص التي تحتاج إلى اكتشافها ...",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-2",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Interstellar",
-      "year": 2014,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 165,
-      "startTime": "2026-12-20T17:15:00+02:00",
-      "endTime": "2026-12-20T20:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:15  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -9368,27 +9746,6 @@
       "posterAccent": "#FFFFFF",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-3",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "The Matrix Resurrections",
-      "year": 2021,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 150,
-      "startTime": "2026-12-20T17:30:00+02:00",
-      "endTime": "2026-12-20T20:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:30  PM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -9592,8 +9949,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 15,
-      "startTime": "2026-12-20T17:45:00+02:00",
-      "endTime": "2026-12-20T18:00:00+02:00",
+      "startTime": "2026-12-20T17:45:00+00:00",
+      "endTime": "2026-12-20T18:00:00+00:00",
       "synopsis": "كوميديا تقوم كائنات صغيرة جدًا لا يراها سوى الأطفال بإصلاح جميع الأجهزة والأدوات الكهربائية مع شرح كيفية عملها.",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
@@ -9641,6 +9998,27 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-comedy-1",
+      "channelId": "osn-comedy",
+      "category": "movies",
+      "title": "Yvonne Orji: A Whole Me",
+      "year": 2022,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 70,
+      "startTime": "2026-12-20T17:50:00+00:00",
+      "endTime": "2026-12-20T19:00:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:50  PM).",
+      "posterColor": "#3B0A1A",
+      "posterAccent": "#F43F5E",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -9760,8 +10138,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-20T18:00:00+02:00",
-      "endTime": "2026-12-20T18:30:00+02:00",
+      "startTime": "2026-12-20T18:00:00+00:00",
+      "endTime": "2026-12-20T18:30:00+00:00",
       "synopsis": "كوميديا 2018 يؤسس ماكس جراهام البالغ من العمر 12 عاماً والموهوب في الهندسة شركة ناشئة مع أصدقائه في مرآب منزله، ويعملون معاً على ابتكار منتج جديد قد يغير مجرى حياتهم. أدريانا دي لييلو, ريكاردو أورتيز",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
@@ -9781,13 +10159,34 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-20T18:00:00+02:00",
-      "endTime": "2026-12-20T19:00:00+02:00",
+      "startTime": "2026-12-20T18:00:00+00:00",
+      "endTime": "2026-12-20T19:00:00+00:00",
       "synopsis": "العلوم يستكشف تأثير المحتوى الرقمي على المجتمع العربي من خلال متابعة صناع المحتوى الأكثر تأثيراً وكيف يساهمون في تشكيل وعي الجمهور وأسئلته وقيمه.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-6",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "The Rebound",
+      "year": 2009,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 95,
+      "startTime": "2026-12-20T18:00:00+00:00",
+      "endTime": "2026-12-20T19:35:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:00  PM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -9844,8 +10243,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 55,
-      "startTime": "2026-12-20T18:05:00+02:00",
-      "endTime": "2026-12-20T19:00:00+02:00",
+      "startTime": "2026-12-20T18:05:00+00:00",
+      "endTime": "2026-12-20T19:00:00+00:00",
       "synopsis": "الحيوانات يقدم المرشد المخضرم في مجال الدببة القطبية، دينيس كومباير، نافذة فريدة على حياة أنثى الدب القطبي وصغارها حديثي الولادة وهم يخرجون من جحرهم ويواجهون التحديات البيئية للقطب الشمالي.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -9977,48 +10376,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-3",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "The Kitchen",
-      "year": 2019,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 105,
-      "startTime": "2026-12-20T18:15:00+02:00",
-      "endTime": "2026-12-20T20:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:15  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-action-2",
-      "channelId": "osn-action",
-      "category": "movies",
-      "title": "Day of Reckoning",
-      "year": 2025,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 105,
-      "startTime": "2026-12-20T18:15:00+02:00",
-      "endTime": "2026-12-20T20:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:15  PM).",
-      "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -10159,13 +10516,34 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-20T18:30:00+02:00",
-      "endTime": "2026-12-20T19:00:00+02:00",
+      "startTime": "2026-12-20T18:30:00+00:00",
+      "endTime": "2026-12-20T19:00:00+00:00",
       "synopsis": "مغامرة تشهد الطفلة كوكورو على ميلاد بيضة من مقلمتها فتحاول أن تحتفظ بالسر لنفسها وفي نفس الوقت أن ترعى الوليد الجديد. نوريو نيتا",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-family-5",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "Wallace & Gromit: The Curse of the Were-Rabbit",
+      "year": 2005,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-20T18:30:00+00:00",
+      "endTime": "2026-12-20T20:00:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:30  PM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -10390,8 +10768,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-20T19:00:00+02:00",
-      "endTime": "2026-12-20T19:30:00+02:00",
+      "startTime": "2026-12-20T19:00:00+00:00",
+      "endTime": "2026-12-20T19:30:00+00:00",
       "synopsis": "قصة مثيرة 1996 يكشف المحقق الصغير كونان غموض القضايا الشائكة وينجح دائمًا فى الإيقاع بالجناة مستخدمًا ذكائه وحسن تصرفه. مينامي تاكاياما, واكانا يامازاكي",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
@@ -10411,8 +10789,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-20T19:00:00+02:00",
-      "endTime": "2026-12-20T20:00:00+02:00",
+      "startTime": "2026-12-20T19:00:00+00:00",
+      "endTime": "2026-12-20T20:00:00+00:00",
       "synopsis": "طبيعة يواجه ثمانية وعشرون مغامراً شجاعاً في قلب الجليد القاسي صراعاً مريراً من أجل البقاء على قيد الحياة بعد أن تقطعت بهم السبل. يستعرض الرحلة المستحيلة التي يعيد تيم جارفيس إحياءها في تحدي أسطوري.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -10432,13 +10810,34 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-20T19:00:00+02:00",
-      "endTime": "2026-12-20T20:00:00+02:00",
+      "startTime": "2026-12-20T19:00:00+00:00",
+      "endTime": "2026-12-20T20:00:00+00:00",
       "synopsis": "طبيعة رغم التطورات الهندسية الحديثة، تعد مهمة العاملين في قطارات الشحن والركاب بكندا صعبة للغاية؛ حيث يواجهون مخاطر طبيعية متعددة مثل الانهيارات الجليدية والصخرية، بالإضافة إلى تهديدات الحيوانات البرية.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-action-6",
+      "channelId": "osn-action",
+      "category": "movies",
+      "title": "Batman Begins",
+      "year": 2005,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 155,
+      "startTime": "2026-12-20T19:00:00+00:00",
+      "endTime": "2026-12-20T21:35:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:00  PM).",
+      "posterColor": "#7F1D1D",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -10544,6 +10943,27 @@
       "posterAccent": "#FFFFFF",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-7",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Retribution",
+      "year": 2023,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 95,
+      "startTime": "2026-12-20T19:15:00+00:00",
+      "endTime": "2026-12-20T20:50:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:15  PM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -10705,34 +11125,13 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-20T19:30:00+02:00",
-      "endTime": "2026-12-20T20:00:00+02:00",
+      "startTime": "2026-12-20T19:30:00+00:00",
+      "endTime": "2026-12-20T20:00:00+00:00",
       "synopsis": "الرسوم المتحركة فريق كرة قدم لا يعرف الخوف أو الهزيمة، فأفراده يسعون للفوز بكل المباريات حتى لو قابلتهم أشد الصعاب ويهدفون دائماً لتطوير أسلوب لعبهم وأدائهم.",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-1",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Over the Hedge",
-      "year": 2006,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 85,
-      "startTime": "2026-12-20T19:30:00+02:00",
-      "endTime": "2026-12-20T20:55:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:30  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -10775,6 +11174,27 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-7",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "VMax: No Straight Line",
+      "year": 2017,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 60,
+      "startTime": "2026-12-20T19:35:00+00:00",
+      "endTime": "2026-12-20T20:35:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:35  PM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -10999,8 +11419,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-20T20:00:00+02:00",
-      "endTime": "2026-12-20T20:30:00+02:00",
+      "startTime": "2026-12-20T20:00:00+00:00",
+      "endTime": "2026-12-20T20:30:00+00:00",
       "synopsis": "عمل 2024 حارس معبد ميريديل الحكيم يرشد أربعة شباب من سكان الأرض لإحباط خطط اللورد جرافن الشريرة والدفاع عن عالم جورم. بإتقان مواهبهم الأساسية، سيستدعون جورميتي، العتيق والقوي.",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
@@ -11020,8 +11440,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-20T20:00:00+02:00",
-      "endTime": "2026-12-20T20:30:00+02:00",
+      "startTime": "2026-12-20T20:00:00+00:00",
+      "endTime": "2026-12-20T20:30:00+00:00",
       "synopsis": "طبيعة يواجه ثمانية وعشرون مغامراً شجاعاً في قلب الجليد القاسي صراعاً مريراً من أجل البقاء على قيد الحياة بعد أن تقطعت بهم السبل. يستعرض الرحلة المستحيلة التي يعيد تيم جارفيس إحياءها في تحدي أسطوري.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -11041,8 +11461,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-20T20:00:00+02:00",
-      "endTime": "2026-12-20T21:00:00+02:00",
+      "startTime": "2026-12-20T20:00:00+00:00",
+      "endTime": "2026-12-20T21:00:00+00:00",
       "synopsis": "تاريخ تكشف ألف عام من التاريخ عن الإستراتيجيات والدفاعات المنسية التي شكلت حدود أوروبا. وتلعب هذه القصص والهياكل، التي غالباً ما يتم تجاهلها، دوراً حاسماً في تشكيل الأمم وسعيها نحو الأمان.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -11051,64 +11471,22 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-4",
-      "channelId": "osn-premiere",
+      "id": "elc-osn-family-6",
+      "channelId": "osn-family",
       "category": "movies",
-      "title": "Retribution",
-      "year": 2023,
+      "title": "Harry Potter and the Deathly Hallows: Part 2",
+      "year": 2011,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-20T20:00:00+02:00",
-      "endTime": "2026-12-20T21:30:00+02:00",
+      "durationMinutes": 130,
+      "startTime": "2026-12-20T20:00:00+00:00",
+      "endTime": "2026-12-20T22:10:00+00:00",
       "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-action-3",
-      "channelId": "osn-action",
-      "category": "movies",
-      "title": "John Wick",
-      "year": 2014,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 100,
-      "startTime": "2026-12-20T20:00:00+02:00",
-      "endTime": "2026-12-20T21:40:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
-      "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-3",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "The Rebound",
-      "year": 2009,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-20T20:00:00+02:00",
-      "endTime": "2026-12-20T21:35:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -11314,8 +11692,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-20T20:30:00+02:00",
-      "endTime": "2026-12-20T21:30:00+02:00",
+      "startTime": "2026-12-20T20:30:00+00:00",
+      "endTime": "2026-12-20T21:30:00+00:00",
       "synopsis": "مغامرة 1981 بعد أن تحطمت سفينتهم في طريقها من سويسرا إلى أستراليا، تجأ فلونة وعائلتها إلى جزيرة نائية، حيث يحاولون التكيف مع حياتهم الجديد يوشيهيرو كورودا",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
@@ -11335,34 +11713,13 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-20T20:30:00+02:00",
-      "endTime": "2026-12-20T21:00:00+02:00",
+      "startTime": "2026-12-20T20:30:00+00:00",
+      "endTime": "2026-12-20T21:00:00+00:00",
       "synopsis": "طبيعة في غابات إيجه جنوبي تركيا، تمارس طائفة غريبة من الحطابين طقوسًا خاصة عند قطع الأشجار في موسمها، حيث يصلون ويقدمون القرابين لاعتقادهم أن لكل شجرة روحًا خاصة بها.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-4",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "Interstellar",
-      "year": 2014,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 165,
-      "startTime": "2026-12-20T20:30:00+02:00",
-      "endTime": "2026-12-20T23:15:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:30  PM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -11408,6 +11765,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-hollywood-8",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "The Winning Season",
+      "year": 2009,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 105,
+      "startTime": "2026-12-20T20:35:00+00:00",
+      "endTime": "2026-12-20T22:20:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:35  PM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-jeem-tv-d0-95",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -11450,6 +11828,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-premiere-8",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Judas and the Black Messiah",
+      "year": 2021,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 125,
+      "startTime": "2026-12-20T20:50:00+00:00",
+      "endTime": "2026-12-20T22:55:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:50  PM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-jeem-tv-d0-96",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -11489,27 +11888,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-2",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Penguins of Madagascar",
-      "year": 2014,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-20T20:55:00+02:00",
-      "endTime": "2026-12-20T22:25:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:55  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -11629,8 +12007,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-20T21:00:00+02:00",
-      "endTime": "2026-12-20T22:00:00+02:00",
+      "startTime": "2026-12-20T21:00:00+00:00",
+      "endTime": "2026-12-20T22:00:00+00:00",
       "synopsis": "طبيعة ينطلق العلماء في رحلة إلى أكثر الأماكن برودة وتجمداً، حيث يكشفون عن جثث محنطة وكنوز مفقودة وفيروسات غامضة تحت طبقات الجليد باستخدام أحدث الأدوات والتقنيات تمنحنا لمحات عن الماضي.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -11650,8 +12028,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-20T21:00:00+02:00",
-      "endTime": "2026-12-20T22:00:00+02:00",
+      "startTime": "2026-12-20T21:00:00+00:00",
+      "endTime": "2026-12-20T22:00:00+00:00",
       "synopsis": "تكنولوجيا لا شيء يستطع أن يوقف موظفي الجمارك في مطار جون إف كينيدي الدولي وهم يسعون جاهدين لمنع تهريب البضائع والمخدرات والقبض على المتورطين.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -11881,8 +12259,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-20T21:30:00+02:00",
-      "endTime": "2026-12-20T22:00:00+02:00",
+      "startTime": "2026-12-20T21:30:00+00:00",
+      "endTime": "2026-12-20T22:00:00+00:00",
       "synopsis": "أسرة 2020 تلتحق داريل بمدرسة داخلية للفتيات في فترة ما بعد الحرب العالمية الثانية، وفي خضم ولائم منتصف الليل ومباريات اللاكروس، تكتشف الألغاز وتكتسب الأصدقاء وتواجه كياناً شبحياً؛ لتتكون معها أبعاد رحلة أيامها المدرسية التي ... إيلا برايت, ناتاشا رافاييل",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
@@ -11891,64 +12269,22 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-5",
-      "channelId": "osn-premiere",
+      "id": "elc-osn-action-7",
+      "channelId": "osn-action",
       "category": "movies",
-      "title": "Wonder Woman 1984",
-      "year": 2020,
+      "title": "Batman v Superman: Dawn of Justice",
+      "year": 2016,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 150,
-      "startTime": "2026-12-20T21:30:00+02:00",
-      "endTime": "2026-12-21T00:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:30  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-comedy-0",
-      "channelId": "osn-comedy",
-      "category": "movies",
-      "title": "Yvonne Orji: A Whole Me",
-      "year": 2022,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 65,
-      "startTime": "2026-12-20T21:30:00+02:00",
-      "endTime": "2026-12-20T22:35:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:30  PM).",
-      "posterColor": "#3B0A1A",
-      "posterAccent": "#F43F5E",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-4",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "The Hangover Part III",
-      "year": 2013,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 100,
-      "startTime": "2026-12-20T21:35:00+02:00",
-      "endTime": "2026-12-20T23:15:00+02:00",
+      "durationMinutes": 180,
+      "startTime": "2026-12-20T21:35:00+00:00",
+      "endTime": "2026-12-21T00:35:00+00:00",
       "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:35  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
+      "posterColor": "#7F1D1D",
+      "posterAccent": "#FF1744",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -12014,27 +12350,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-action-4",
-      "channelId": "osn-action",
-      "category": "movies",
-      "title": "John Wick: Chapter 2",
-      "year": 2017,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-20T21:40:00+02:00",
-      "endTime": "2026-12-20T23:40:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:40  PM).",
-      "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -12259,8 +12574,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-20T22:00:00+02:00",
-      "endTime": "2026-12-20T22:30:00+02:00",
+      "startTime": "2026-12-20T22:00:00+00:00",
+      "endTime": "2026-12-20T22:30:00+00:00",
       "synopsis": "عمل 1997 يكتشف الفتي ريكا أنه ينحدر من قبيلة نينجا، وأنه يمتلك قدرات خارقة تمكنه من التحكم في النيران. كوسوكي اوكانو, هيكارو ميدوريكاوا",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
@@ -12280,8 +12595,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 240,
-      "startTime": "2026-12-20T22:00:00+02:00",
-      "endTime": "2026-12-21T02:00:00+02:00",
+      "startTime": "2026-12-20T22:00:00+00:00",
+      "endTime": "2026-12-21T02:00:00+00:00",
       "synopsis": "تاريخ في زمن الاجتياح النازي لفرنسا، وجد مئات اليهود الأمان في جامع باريس الكبير ومؤسسات إسلامية أخرى، حيث ضحى المسلمون بحياتهم وأخفوهم من خطر الاعتقال والموت.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -12301,8 +12616,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-20T22:00:00+02:00",
-      "endTime": "2026-12-20T22:45:00+02:00",
+      "startTime": "2026-12-20T22:00:00+00:00",
+      "endTime": "2026-12-20T22:45:00+00:00",
       "synopsis": "الحيوانات يقدم المرشد المخضرم في مجال الدببة القطبية، دينيس كومباير، نافذة فريدة على حياة أنثى الدب القطبي وصغارها حديثي الولادة وهم يخرجون من جحرهم ويواجهون التحديات البيئية للقطب الشمالي.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -12374,6 +12689,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-family-7",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "Over the Hedge",
+      "year": 2006,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 85,
+      "startTime": "2026-12-20T22:10:00+00:00",
+      "endTime": "2026-12-20T23:35:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:10  PM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-baraem-d0-116",
       "channelId": "baraem",
       "category": "kids",
@@ -12437,6 +12773,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-hollywood-9",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "The Prestige",
+      "year": 2006,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 130,
+      "startTime": "2026-12-20T22:20:00+00:00",
+      "endTime": "2026-12-21T00:30:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:20  PM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-cartoonito-d0-118",
       "channelId": "cartoonito",
       "category": "kids",
@@ -12455,27 +12812,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-3",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Mr. Peabody & Sherman",
-      "year": 2014,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-20T22:25:00+02:00",
-      "endTime": "2026-12-20T23:55:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:25  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -12532,8 +12868,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-20T22:30:00+02:00",
-      "endTime": "2026-12-20T23:00:00+02:00",
+      "startTime": "2026-12-20T22:30:00+00:00",
+      "endTime": "2026-12-20T23:00:00+00:00",
       "synopsis": "مغامرة 2003 رسولان جويّان يجدان نفسيهما في صراع مع منظمة ذات قوة وسلطة حين يقابلان فتاة غير عادية تغير مجرى الأحداث.",
       "posterColor": "#1E3A8A",
       "posterAccent": "#FACC15",
@@ -12658,8 +12994,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-20T22:45:00+02:00",
-      "endTime": "2026-12-20T23:30:00+02:00",
+      "startTime": "2026-12-20T22:45:00+00:00",
+      "endTime": "2026-12-20T23:30:00+00:00",
       "synopsis": "طبيعة رغم التطورات الهندسية الحديثة، تعد مهمة العاملين في قطارات الشحن والركاب بكندا صعبة للغاية؛ حيث يواجهون مخاطر طبيعية متعددة مثل الانهيارات الجليدية والصخرية، بالإضافة إلى تهديدات الحيوانات البرية.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -12728,6 +13064,27 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-9",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Wonder Woman 1984",
+      "year": 2020,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 150,
+      "startTime": "2026-12-20T22:55:00+00:00",
+      "endTime": "2026-12-21T01:25:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:55  PM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -12878,27 +13235,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-5",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "A Late Quartet",
-      "year": 2012,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 105,
-      "startTime": "2026-12-20T23:15:00+02:00",
-      "endTime": "2026-12-21T01:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:15  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d0-123",
       "channelId": "cartoonito",
       "category": "kids",
@@ -12973,34 +13309,13 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-20T23:30:00+02:00",
-      "endTime": "2026-12-21T00:15:00+02:00",
+      "startTime": "2026-12-20T23:30:00+00:00",
+      "endTime": "2026-12-21T00:15:00+00:00",
       "synopsis": "تاريخ تكشف ألف عام من التاريخ عن الإستراتيجيات والدفاعات المنسية التي شكلت حدود أوروبا. وتلعب هذه القصص والهياكل، التي غالباً ما يتم تجاهلها، دوراً حاسماً في تشكيل الأمم وسعيها نحو الأمان.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-5",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "Contagion",
-      "year": 2011,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-20T23:30:00+02:00",
-      "endTime": "2026-12-21T01:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:30  PM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -13025,22 +13340,22 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-5",
-      "channelId": "osn-action",
+      "id": "elc-osn-family-8",
+      "channelId": "osn-family",
       "category": "movies",
-      "title": "It",
-      "year": 2017,
+      "title": "Penguins of Madagascar",
+      "year": 2014,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 140,
-      "startTime": "2026-12-20T23:40:00+02:00",
-      "endTime": "2026-12-21T02:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:40  PM).",
-      "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
+      "durationMinutes": 90,
+      "startTime": "2026-12-20T23:35:00+00:00",
+      "endTime": "2026-12-21T01:05:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:35  PM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -13127,27 +13442,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-4",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Rise of the Guardians",
-      "year": 2012,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-20T23:55:00+02:00",
-      "endTime": "2026-12-21T01:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:55  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -13256,27 +13550,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-6",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Sinners",
-      "year": 2025,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 135,
-      "startTime": "2026-12-21T00:00:00+02:00",
-      "endTime": "2026-12-21T02:15:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:00  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d1-1",
       "channelId": "cartoonito",
       "category": "kids",
@@ -13330,8 +13603,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-21T00:15:00+02:00",
-      "endTime": "2026-12-21T01:00:00+02:00",
+      "startTime": "2026-12-21T00:15:00+00:00",
+      "endTime": "2026-12-21T01:00:00+00:00",
       "synopsis": "تكنولوجيا لا شيء يستطع أن يوقف موظفي الجمارك في مطار جون إف كينيدي الدولي وهم يسعون جاهدين لمنع تهريب البضائع والمخدرات والقبض على المتورطين.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -13424,6 +13697,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-hollywood-10",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Ghosts of Girlfriends Past",
+      "year": 2009,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 100,
+      "startTime": "2026-12-21T00:30:00+00:00",
+      "endTime": "2026-12-21T02:10:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:30  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-jeem-tv-d1-3",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -13463,6 +13757,27 @@
       "posterAccent": "#FFFFFF",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-action-8",
+      "channelId": "osn-action",
+      "category": "movies",
+      "title": "The Lord of the Rings: The Two Towers",
+      "year": 2002,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 230,
+      "startTime": "2026-12-21T00:35:00+00:00",
+      "endTime": "2026-12-21T04:25:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:35  AM).",
+      "posterColor": "#7F1D1D",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -13526,27 +13841,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-comedy-1",
-      "channelId": "osn-comedy",
-      "category": "movies",
-      "title": "Yvonne Orji: A Whole Me",
-      "year": 2022,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 70,
-      "startTime": "2026-12-21T00:50:00+02:00",
-      "endTime": "2026-12-21T02:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:50  AM).",
-      "posterColor": "#3B0A1A",
-      "posterAccent": "#F43F5E",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -13645,34 +13939,13 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-21T01:00:00+02:00",
-      "endTime": "2026-12-21T01:45:00+02:00",
+      "startTime": "2026-12-21T01:00:00+00:00",
+      "endTime": "2026-12-21T01:45:00+00:00",
       "synopsis": "تكنولوجيا قصة جيل جديد من الطيارين الطلاب في البحرية الأمريكية ومشاة البحرية الذين يتنقلون في المرحلة النهائية الشاقة من تدريب النخبة، حيث يخوضون تدريبات جوية وحشية للحصول على شارة الأجنحة الذهبية.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-6",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "The Rebound",
-      "year": 2009,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-21T01:00:00+02:00",
-      "endTime": "2026-12-21T02:35:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  AM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -13781,6 +14054,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-premiere-10",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "In the Heights",
+      "year": 2021,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 145,
+      "startTime": "2026-12-21T01:25:00+00:00",
+      "endTime": "2026-12-21T03:50:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:25  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-discovery-osn-d1-2",
       "channelId": "discovery-osn",
       "category": "documentaries",
@@ -13841,27 +14135,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-5",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Wallace & Gromit: The Curse of the Were-Rabbit",
-      "year": 2005,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-21T01:30:00+02:00",
-      "endTime": "2026-12-21T03:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:30  AM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -13960,8 +14233,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 46,
-      "startTime": "2026-12-21T01:45:00+02:00",
-      "endTime": "2026-12-21T02:31:00+02:00",
+      "startTime": "2026-12-21T01:45:00+00:00",
+      "endTime": "2026-12-21T02:31:00+00:00",
       "synopsis": "الحيوانات سرد القصص القوية للعديد من الحيوانات على الأرض، مع التركيز على هجراتهم المذهلة، والتي تكشف عن الدور الحيوي الذي يلعبه كل نوع في الحفاظ على التوازن البيئي.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -14086,34 +14359,13 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-21T02:00:00+02:00",
-      "endTime": "2026-12-21T03:00:00+02:00",
+      "startTime": "2026-12-21T02:00:00+00:00",
+      "endTime": "2026-12-21T03:00:00+00:00",
       "synopsis": "الناس في مطاحن الجوت قرب كولكاتا، حيث تسود ظروف العمل القاسية، يتبع رحلة صناعة الجوت المهددة وتأثيرها على البيئة، وتطرح تساؤلاً حول ما إذا كان سيظهر فرصة للتغيير من رحم المعاناة.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-action-6",
-      "channelId": "osn-action",
-      "category": "movies",
-      "title": "Batman Begins",
-      "year": 2005,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 155,
-      "startTime": "2026-12-21T02:00:00+02:00",
-      "endTime": "2026-12-21T04:35:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:00  AM).",
-      "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -14138,6 +14390,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-hollywood-11",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Interstellar",
+      "year": 2014,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 170,
+      "startTime": "2026-12-21T02:10:00+00:00",
+      "endTime": "2026-12-21T05:00:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:10  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-cartoonito-d1-12",
       "channelId": "cartoonito",
       "category": "kids",
@@ -14156,27 +14429,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-7",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Retribution",
-      "year": 2023,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-21T02:15:00+02:00",
-      "endTime": "2026-12-21T03:50:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:15  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -14254,8 +14506,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 44,
-      "startTime": "2026-12-21T02:31:00+02:00",
-      "endTime": "2026-12-21T03:15:00+02:00",
+      "startTime": "2026-12-21T02:31:00+00:00",
+      "endTime": "2026-12-21T03:15:00+00:00",
       "synopsis": "طبيعة رحلة مذهلة في أمريكا الجنوبية لمعرفة المزيد عن الحيوانات الفريدة الجميلة التي تعيش فيها، حيث تتميز تلك البلدان بالتنوع الفريد للكائنات الحية والتي تحاول التكيف مع البيئة القاسية.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -14303,27 +14555,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-7",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "VMax: No Straight Line",
-      "year": 2017,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 60,
-      "startTime": "2026-12-21T02:35:00+02:00",
-      "endTime": "2026-12-21T03:35:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:35  AM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -14548,34 +14779,13 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-21T03:00:00+02:00",
-      "endTime": "2026-12-21T03:30:00+02:00",
+      "startTime": "2026-12-21T03:00:00+00:00",
+      "endTime": "2026-12-21T03:30:00+00:00",
       "synopsis": "الناس في مطاحن الجوت قرب كولكاتا، حيث تسود ظروف العمل القاسية، يتبع رحلة صناعة الجوت المهددة وتأثيرها على البيئة، وتطرح تساؤلاً حول ما إذا كان سيظهر فرصة للتغيير من رحم المعاناة.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-6",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Harry Potter and the Deathly Hallows: Part 2",
-      "year": 2011,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 130,
-      "startTime": "2026-12-21T03:00:00+02:00",
-      "endTime": "2026-12-21T05:10:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  AM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -14653,8 +14863,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-21T03:15:00+02:00",
-      "endTime": "2026-12-21T04:00:00+02:00",
+      "startTime": "2026-12-21T03:15:00+00:00",
+      "endTime": "2026-12-21T04:00:00+00:00",
       "synopsis": "تاريخ يستخدم الدكتور آلان ماكا الأقمار الصناعية والتكنولوجيا لاستكشاف الأسرار الكامنة وراء بناء سور الصين العظيم، مما يقدم رؤية غير مسبوقة للمباني التاريخية.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -14758,34 +14968,13 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-21T03:30:00+02:00",
-      "endTime": "2026-12-21T04:00:00+02:00",
+      "startTime": "2026-12-21T03:30:00+00:00",
+      "endTime": "2026-12-21T04:00:00+00:00",
       "synopsis": "الناس ينطلق مارك ميشيل وفريقه في رحلة عالمية، وينغمسون في حياة خمسة مجتمعات رعوية متنوعة لاستكشاف ثقافاتهم الفريدة وتحدياتهم وتقاليدهم الدائمة.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-8",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "The Winning Season",
-      "year": 2009,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 105,
-      "startTime": "2026-12-21T03:35:00+02:00",
-      "endTime": "2026-12-21T05:20:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:35  AM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -14915,19 +15104,19 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-8",
+      "id": "elc-osn-premiere-11",
       "channelId": "osn-premiere",
       "category": "movies",
-      "title": "Judas and the Black Messiah",
-      "year": 2021,
+      "title": "Priscilla",
+      "year": 2023,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 125,
-      "startTime": "2026-12-21T03:50:00+02:00",
-      "endTime": "2026-12-21T05:55:00+02:00",
+      "durationMinutes": 115,
+      "startTime": "2026-12-21T03:50:00+00:00",
+      "endTime": "2026-12-21T05:45:00+00:00",
       "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:50  AM).",
       "posterColor": "#450A0A",
       "posterAccent": "#FF1744",
@@ -15010,8 +15199,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 120,
-      "startTime": "2026-12-21T04:00:00+02:00",
-      "endTime": "2026-12-21T06:00:00+02:00",
+      "startTime": "2026-12-21T04:00:00+00:00",
+      "endTime": "2026-12-21T06:00:00+00:00",
       "synopsis": "طبيعة تتفاعل الكائنات الحية مع الطبيعة حيث يتميز كل فصل من فصول السنة بظهور بعضها واختفاء الآخر مما يعطي تنوع للحياة في الغابة.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -15031,8 +15220,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-21T04:00:00+02:00",
-      "endTime": "2026-12-21T04:45:00+02:00",
+      "startTime": "2026-12-21T04:00:00+00:00",
+      "endTime": "2026-12-21T04:45:00+00:00",
       "synopsis": "طبيعة رحلة جوية رائعة وغير مسبوقة في أوروبا للاستمتاع بالمناظر الطبيعية المختلفة ومعرفة المزيد عن الثقافات والتقاليد الأخرى وآخر التطورات في كل دولة أوروبية.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -15146,6 +15335,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-action-9",
+      "channelId": "osn-action",
+      "category": "movies",
+      "title": "Day of Reckoning",
+      "year": 2025,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 105,
+      "startTime": "2026-12-21T04:25:00+00:00",
+      "endTime": "2026-12-21T06:10:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:25  AM).",
+      "posterColor": "#7F1D1D",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-discovery-osn-d1-6",
       "channelId": "discovery-osn",
       "category": "documentaries",
@@ -15206,27 +15416,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-action-7",
-      "channelId": "osn-action",
-      "category": "movies",
-      "title": "Batman v Superman: Dawn of Justice",
-      "year": 2016,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 180,
-      "startTime": "2026-12-21T04:35:00+02:00",
-      "endTime": "2026-12-21T07:35:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:35  AM).",
-      "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -15304,8 +15493,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-21T04:45:00+02:00",
-      "endTime": "2026-12-21T05:30:00+02:00",
+      "startTime": "2026-12-21T04:45:00+00:00",
+      "endTime": "2026-12-21T05:30:00+00:00",
       "synopsis": "طبيعة متابعة لقصص القتل الأكثر غموضاً، والتي لا يستطيع حتى الخبراء حلها. فبينما يسعى الصيادون إلى الإيقاع بالحيوانات، يجدون أنفسهم فريسة سائغة، حيث عثر على العديد من الجثث المغطاة بجروح مروعة.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -15419,6 +15608,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-hollywood-12",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Grudge Match",
+      "year": 2013,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 115,
+      "startTime": "2026-12-21T05:00:00+00:00",
+      "endTime": "2026-12-21T06:55:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-baraem-d1-5",
       "channelId": "baraem",
       "category": "kids",
@@ -15479,27 +15689,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-7",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Over the Hedge",
-      "year": 2006,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 85,
-      "startTime": "2026-12-21T05:10:00+02:00",
-      "endTime": "2026-12-21T06:35:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:10  AM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -15566,27 +15755,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-9",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "The Prestige",
-      "year": 2006,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 130,
-      "startTime": "2026-12-21T05:20:00+02:00",
-      "endTime": "2026-12-21T07:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:20  AM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d1-25",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -15640,8 +15808,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-21T05:30:00+02:00",
-      "endTime": "2026-12-21T06:15:00+02:00",
+      "startTime": "2026-12-21T05:30:00+00:00",
+      "endTime": "2026-12-21T06:15:00+00:00",
       "synopsis": "سفر مدفوعاً بشغفه للطعام والطبخ، يسافر الطاهي جوردون رامزي حول العالم ليكتشف مكونات لذيذة واستثنائية وأطباقاً جديدة، ويتعاون مع أصحابها الأصليين لإعداد وجبات شهية. جوردون رامزي",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -15755,6 +15923,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-premiere-12",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "To Philly with Love",
+      "year": 2026,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 85,
+      "startTime": "2026-12-21T05:45:00+00:00",
+      "endTime": "2026-12-21T07:10:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:45  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-cartoonito-d1-33",
       "channelId": "cartoonito",
       "category": "kids",
@@ -15815,27 +16004,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-9",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Wonder Woman 1984",
-      "year": 2020,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 150,
-      "startTime": "2026-12-21T05:55:00+02:00",
-      "endTime": "2026-12-21T08:25:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:55  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -15934,8 +16102,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-21T06:00:00+02:00",
-      "endTime": "2026-12-21T07:00:00+02:00",
+      "startTime": "2026-12-21T06:00:00+00:00",
+      "endTime": "2026-12-21T07:00:00+00:00",
       "synopsis": "طبيعة رغم المخاطر والتهديدات اليومية التي تتعرض لها المخلوقات البحرية يومياً في البحرالمتوسط إثر مخلفات المصانع والمزارع، تكافح تلك الكائنات عن طريق التكيف والتطور البيولوجي من أجل البقاء ولكن لا يزال البعض منها مهدداً ...",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -16007,6 +16175,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-action-10",
+      "channelId": "osn-action",
+      "category": "movies",
+      "title": "John Wick",
+      "year": 2014,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 100,
+      "startTime": "2026-12-21T06:10:00+00:00",
+      "endTime": "2026-12-21T07:50:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:10  AM).",
+      "posterColor": "#7F1D1D",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-bein-movies-4-d1-4",
       "channelId": "bein-movies-4",
       "category": "movies",
@@ -16060,8 +16249,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-21T06:15:00+02:00",
-      "endTime": "2026-12-21T07:00:00+02:00",
+      "startTime": "2026-12-21T06:15:00+00:00",
+      "endTime": "2026-12-21T07:00:00+00:00",
       "synopsis": "تاريخ 2021 باستخدام أحدث التقنيات، تقوم مجموعة من الخبراء البحريين والمحققين وعلماء الآثار بالتنقيب في أعماق البحار؛ بحثاً عن حطام السفن واكتشاف قصص العديد من الكوارث. رود ماكدونالد, راج جاتاك",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -16193,27 +16382,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-8",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Penguins of Madagascar",
-      "year": 2014,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-21T06:35:00+02:00",
-      "endTime": "2026-12-21T08:05:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:35  AM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -16385,6 +16553,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-hollywood-13",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "King Richard",
+      "year": 2021,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 145,
+      "startTime": "2026-12-21T06:55:00+00:00",
+      "endTime": "2026-12-21T09:20:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:55  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-cartoon-network-d1-7",
       "channelId": "cartoon-network",
       "category": "kids",
@@ -16417,8 +16606,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-21T07:00:00+02:00",
-      "endTime": "2026-12-21T08:00:00+02:00",
+      "startTime": "2026-12-21T07:00:00+00:00",
+      "endTime": "2026-12-21T08:00:00+00:00",
       "synopsis": "الناس رحلة مذهلة عبر الطبيعة الساحرة في القارة الأمريكية الشمالية حيث شعب التسولكوتين الذي يعرف باسم شعب الخيول بسبب علاقتهم الفريدة بالخيول منذ الأزل.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -16438,8 +16627,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 49,
-      "startTime": "2026-12-21T07:00:00+02:00",
-      "endTime": "2026-12-21T07:49:00+02:00",
+      "startTime": "2026-12-21T07:00:00+00:00",
+      "endTime": "2026-12-21T07:49:00+00:00",
       "synopsis": "الحيوانات سرد القصص القوية للعديد من الحيوانات على الأرض، مع التركيز على هجراتهم المذهلة، والتي تكشف عن الدور الحيوي الذي يلعبه كل نوع في الحفاظ على التوازن البيئي.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -16508,6 +16697,27 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-13",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Mothers' Instinct",
+      "year": 2024,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 95,
+      "startTime": "2026-12-21T07:10:00+00:00",
+      "endTime": "2026-12-21T08:45:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:10  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -16721,27 +16931,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-10",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Ghosts of Girlfriends Past",
-      "year": 2009,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 100,
-      "startTime": "2026-12-21T07:30:00+02:00",
-      "endTime": "2026-12-21T09:10:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:30  AM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-baraem-d1-17",
       "channelId": "baraem",
       "category": "kids",
@@ -16823,27 +17012,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-action-8",
-      "channelId": "osn-action",
-      "category": "movies",
-      "title": "The Lord of the Rings: The Two Towers",
-      "year": 2002,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 230,
-      "startTime": "2026-12-21T07:35:00+02:00",
-      "endTime": "2026-12-21T11:25:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:35  AM).",
-      "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -16963,8 +17131,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 26,
-      "startTime": "2026-12-21T07:49:00+02:00",
-      "endTime": "2026-12-21T08:15:00+02:00",
+      "startTime": "2026-12-21T07:49:00+00:00",
+      "endTime": "2026-12-21T08:15:00+00:00",
       "synopsis": "طبيعة ثلاثة أجيال من عائلة بول يوحدون جهودهم لبناء إمبراطوريتهم ومواجهة أكبر تحد لهم حتى الآن؛ وهو بناء مزرعة عائلية من ثلاث مئة وخمسين فداناً من الأراضي البكر.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -16991,6 +17159,27 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-action-11",
+      "channelId": "osn-action",
+      "category": "movies",
+      "title": "John Wick: Chapter 2",
+      "year": 2017,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-21T07:50:00+00:00",
+      "endTime": "2026-12-21T09:50:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:50  AM).",
+      "posterColor": "#7F1D1D",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -17089,8 +17278,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-21T08:00:00+02:00",
-      "endTime": "2026-12-21T09:00:00+02:00",
+      "startTime": "2026-12-21T08:00:00+00:00",
+      "endTime": "2026-12-21T09:00:00+00:00",
       "synopsis": "العلوم يستكشف تأثير المحتوى الرقمي على المجتمع العربي من خلال متابعة صناع المحتوى الأكثر تأثيراً وكيف يساهمون في تشكيل وعي الجمهور وأسئلته وقيمه.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -17173,8 +17362,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-21T08:15:00+02:00",
-      "endTime": "2026-12-21T09:00:00+02:00",
+      "startTime": "2026-12-21T08:15:00+00:00",
+      "endTime": "2026-12-21T09:00:00+00:00",
       "synopsis": "الحيوانات يقدم المرشد المخضرم في مجال الدببة القطبية، دينيس كومباير، نافذة فريدة على حياة أنثى الدب القطبي وصغارها حديثي الولادة وهم يخرجون من جحرهم ويواجهون التحديات البيئية للقطب الشمالي.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -17222,27 +17411,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-10",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "In the Heights",
-      "year": 2021,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 145,
-      "startTime": "2026-12-21T08:25:00+02:00",
-      "endTime": "2026-12-21T10:50:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:25  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -17327,6 +17495,27 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-14",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Aftersun",
+      "year": 2022,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 105,
+      "startTime": "2026-12-21T08:45:00+00:00",
+      "endTime": "2026-12-21T10:30:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:45  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -17467,8 +17656,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-21T09:00:00+02:00",
-      "endTime": "2026-12-21T10:00:00+02:00",
+      "startTime": "2026-12-21T09:00:00+00:00",
+      "endTime": "2026-12-21T10:00:00+00:00",
       "synopsis": "تاريخ نظرة شاملة ومتعمقة لكيفية تطور الغزو الإسباني لإمبراطورية الإنكا، مع تفصيل الانهيار الدراماتيكي لهذه الإمبراطورية العظيمة، أكبر حضارة في الأمريكتين.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -17488,8 +17677,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-21T09:00:00+02:00",
-      "endTime": "2026-12-21T09:45:00+02:00",
+      "startTime": "2026-12-21T09:00:00+00:00",
+      "endTime": "2026-12-21T09:45:00+00:00",
       "synopsis": "طبيعة رغم التطورات الهندسية الحديثة، تعد مهمة العاملين في قطارات الشحن والركاب بكندا صعبة للغاية؛ حيث يواجهون مخاطر طبيعية متعددة مثل الانهيارات الجليدية والصخرية، بالإضافة إلى تهديدات الحيوانات البرية.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -17603,27 +17792,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-11",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Interstellar",
-      "year": 2014,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 170,
-      "startTime": "2026-12-21T09:10:00+02:00",
-      "endTime": "2026-12-21T12:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:10  AM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-baraem-d1-27",
       "channelId": "baraem",
       "category": "kids",
@@ -17726,6 +17894,27 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-14",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Judas and the Black Messiah",
+      "year": 2021,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 125,
+      "startTime": "2026-12-21T09:20:00+00:00",
+      "endTime": "2026-12-21T11:25:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:20  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -17950,8 +18139,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-21T09:45:00+02:00",
-      "endTime": "2026-12-21T10:30:00+02:00",
+      "startTime": "2026-12-21T09:45:00+00:00",
+      "endTime": "2026-12-21T10:30:00+00:00",
       "synopsis": "تاريخ تكشف ألف عام من التاريخ عن الإستراتيجيات والدفاعات المنسية التي شكلت حدود أوروبا. وتلعب هذه القصص والهياكل، التي غالباً ما يتم تجاهلها، دوراً حاسماً في تشكيل الأمم وسعيها نحو الأمان.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -17999,6 +18188,27 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-action-12",
+      "channelId": "osn-action",
+      "category": "movies",
+      "title": "The Grudge",
+      "year": 2004,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-21T09:50:00+00:00",
+      "endTime": "2026-12-21T11:20:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:50  AM).",
+      "posterColor": "#7F1D1D",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -18097,13 +18307,34 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-21T10:00:00+02:00",
-      "endTime": "2026-12-21T11:00:00+02:00",
+      "startTime": "2026-12-21T10:00:00+00:00",
+      "endTime": "2026-12-21T11:00:00+00:00",
       "synopsis": "ثقافة يستعرض نشأة الشاي بأنواعه في الصين حيث مجرد اختلافات في التربة والمناخ تؤثر على كون الشاي أخضر أو أسود، وقد ازداد انتشاره لدرجة توفره في الأماكن العامة في الصين والبيوت التقليدية في اليابان ثم كوريا.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-family-9",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "Harry Potter and the Deathly Hallows: Part 1",
+      "year": 2010,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 145,
+      "startTime": "2026-12-21T10:00:00+00:00",
+      "endTime": "2026-12-21T12:25:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -18286,13 +18517,34 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-21T10:30:00+02:00",
-      "endTime": "2026-12-21T11:15:00+02:00",
+      "startTime": "2026-12-21T10:30:00+00:00",
+      "endTime": "2026-12-21T11:15:00+00:00",
       "synopsis": "طبيعة متابعة لقصص القتل الأكثر غموضاً، والتي لا يستطيع حتى الخبراء حلها. فبينما يسعى الصيادون إلى الإيقاع بالحيوانات، يجدون أنفسهم فريسة سائغة، حيث عثر على العديد من الجثث المغطاة بجروح مروعة.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-15",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Wonder Woman 1984",
+      "year": 2020,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 150,
+      "startTime": "2026-12-21T10:30:00+00:00",
+      "endTime": "2026-12-21T13:00:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:30  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -18422,27 +18674,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-11",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Priscilla",
-      "year": 2023,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 115,
-      "startTime": "2026-12-21T10:50:00+02:00",
-      "endTime": "2026-12-21T12:45:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:50  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-baraem-d1-37",
       "channelId": "baraem",
       "category": "kids",
@@ -18538,8 +18769,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 120,
-      "startTime": "2026-12-21T11:00:00+02:00",
-      "endTime": "2026-12-21T13:00:00+02:00",
+      "startTime": "2026-12-21T11:00:00+00:00",
+      "endTime": "2026-12-21T13:00:00+00:00",
       "synopsis": "العلوم رغم التطورات العلمية المتطردة في مجالات عديدة، يبقى العلم حائراً أمام ظواهر كونية صادمة وغير متوقعة كالعواصف الشمسية. يستمر البحث في العديد من الألغاز، ولكن على العلم أيضاً أن يكون على أهبة الاستعداد للتعامل مع ...",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -18685,8 +18916,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-21T11:15:00+02:00",
-      "endTime": "2026-12-21T12:00:00+02:00",
+      "startTime": "2026-12-21T11:15:00+00:00",
+      "endTime": "2026-12-21T12:00:00+00:00",
       "synopsis": "سفر مدفوعاً بشغفه للطعام والطبخ، يسافر الطاهي جوردون رامزي حول العالم ليكتشف مكونات لذيذة واستثنائية وأطباقاً جديدة، ويتعاون مع أصحابها الأصليين لإعداد وجبات شهية. جوردون رامزي",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -18737,6 +18968,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-action-13",
+      "channelId": "osn-action",
+      "category": "movies",
+      "title": "The Grudge 2",
+      "year": 2006,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 100,
+      "startTime": "2026-12-21T11:20:00+00:00",
+      "endTime": "2026-12-21T13:00:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:20  AM).",
+      "posterColor": "#7F1D1D",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-cartoonito-d1-61",
       "channelId": "cartoonito",
       "category": "kids",
@@ -18758,22 +19010,22 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-9",
-      "channelId": "osn-action",
+      "id": "elc-osn-hollywood-15",
+      "channelId": "osn-hollywood",
       "category": "movies",
-      "title": "Day of Reckoning",
-      "year": 2025,
+      "title": "Chéri",
+      "year": 2009,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 105,
-      "startTime": "2026-12-21T11:25:00+02:00",
-      "endTime": "2026-12-21T13:10:00+02:00",
+      "durationMinutes": 95,
+      "startTime": "2026-12-21T11:25:00+00:00",
+      "endTime": "2026-12-21T13:00:00+00:00",
       "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:25  AM).",
-      "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -19084,34 +19336,13 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-21T12:00:00+02:00",
-      "endTime": "2026-12-21T12:45:00+02:00",
+      "startTime": "2026-12-21T12:00:00+00:00",
+      "endTime": "2026-12-21T12:45:00+00:00",
       "synopsis": "تاريخ 2021 باستخدام أحدث التقنيات، تقوم مجموعة من الخبراء البحريين والمحققين وعلماء الآثار بالتنقيب في أعماق البحار؛ بحثاً عن حطام السفن واكتشاف قصص العديد من الكوارث. رود ماكدونالد, راج جاتاك",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-12",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Grudge Match",
-      "year": 2013,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 115,
-      "startTime": "2026-12-21T12:00:00+02:00",
-      "endTime": "2026-12-21T13:55:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:00  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -19304,6 +19535,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-family-10",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "Shark Tale",
+      "year": 2004,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-21T12:25:00+00:00",
+      "endTime": "2026-12-21T13:55:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:25  PM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-jeem-tv-d1-58",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -19441,34 +19693,13 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-21T12:45:00+02:00",
-      "endTime": "2026-12-21T13:30:00+02:00",
+      "startTime": "2026-12-21T12:45:00+00:00",
+      "endTime": "2026-12-21T13:30:00+00:00",
       "synopsis": "طبيعة رحلة مذهلة في أمريكا الجنوبية لمعرفة المزيد عن الحيوانات الفريدة الجميلة التي تعيش فيها، حيث تتميز تلك البلدان بالتنوع الفريد للكائنات الحية والتي تحاول التكيف مع البيئة القاسية.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-12",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "To Philly with Love",
-      "year": 2026,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 85,
-      "startTime": "2026-12-21T12:45:00+02:00",
-      "endTime": "2026-12-21T14:10:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:45  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -19609,13 +19840,76 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-21T13:00:00+02:00",
-      "endTime": "2026-12-21T13:30:00+02:00",
+      "startTime": "2026-12-21T13:00:00+00:00",
+      "endTime": "2026-12-21T13:30:00+00:00",
       "synopsis": "طبيعة رحلة إلى باطن كهف فونغ نها - كي بانغ الواقع في شمال فيتنام والمدرج على قائمة التراث العالمي لليونسكو. هذا الكهف الذي يعتبر أكبر في العالم يشكل معجزة استثنائية حيث يتميز باحتوائه على بحيرة وغابة وسحب ونظام بيئي نادر.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-16",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Wuthering Heights",
+      "year": 2026,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 135,
+      "startTime": "2026-12-21T13:00:00+00:00",
+      "endTime": "2026-12-21T15:15:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-action-14",
+      "channelId": "osn-action",
+      "category": "movies",
+      "title": "The Grudge 3",
+      "year": 2009,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-21T13:00:00+00:00",
+      "endTime": "2026-12-21T14:30:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
+      "posterColor": "#7F1D1D",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-16",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Almost Christmas",
+      "year": 2016,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 105,
+      "startTime": "2026-12-21T13:00:00+00:00",
+      "endTime": "2026-12-21T14:45:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -19679,27 +19973,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-action-10",
-      "channelId": "osn-action",
-      "category": "movies",
-      "title": "John Wick",
-      "year": 2014,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 100,
-      "startTime": "2026-12-21T13:10:00+02:00",
-      "endTime": "2026-12-21T14:50:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:10  PM).",
-      "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -19840,8 +20113,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-21T13:30:00+02:00",
-      "endTime": "2026-12-21T14:00:00+02:00",
+      "startTime": "2026-12-21T13:30:00+00:00",
+      "endTime": "2026-12-21T14:00:00+00:00",
       "synopsis": "طبيعة مغامرة استكشافية مثيرة وممتعة في أحد أغرب المناطق في العالم وهو جبل أوليمبوس الذي كان يعد موطن للآلهة في الأساطير اليونانية. والآن، العلماء يعملون على قدم وساق لفهم ظواهره الغريبة.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -19861,8 +20134,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-21T13:30:00+02:00",
-      "endTime": "2026-12-21T14:15:00+02:00",
+      "startTime": "2026-12-21T13:30:00+00:00",
+      "endTime": "2026-12-21T14:15:00+00:00",
       "synopsis": "تاريخ يستخدم الدكتور آلان ماكا الأقمار الصناعية والتكنولوجيا لاستكشاف الأسرار الكامنة وراء بناء سور الصين العظيم، مما يقدم رؤية غير مسبوقة للمباني التاريخية.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -19997,22 +20270,22 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-13",
-      "channelId": "osn-hollywood",
+      "id": "elc-osn-family-11",
+      "channelId": "osn-family",
       "category": "movies",
-      "title": "King Richard",
-      "year": 2021,
+      "title": "Trolls",
+      "year": 2016,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 145,
-      "startTime": "2026-12-21T13:55:00+02:00",
-      "endTime": "2026-12-21T16:20:00+02:00",
+      "durationMinutes": 90,
+      "startTime": "2026-12-21T13:55:00+00:00",
+      "endTime": "2026-12-21T15:25:00+00:00",
       "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:55  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -20092,8 +20365,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-21T14:00:00+02:00",
-      "endTime": "2026-12-21T15:00:00+02:00",
+      "startTime": "2026-12-21T14:00:00+00:00",
+      "endTime": "2026-12-21T15:00:00+00:00",
       "synopsis": "طبيعة ينطلق مجموعة من العلماء من عدة دول في مهمة تحبس الأنفاس للتحقيق في لغز أحد أخطر البراكين في العالم؛ وهو جزيرة سانتوريني اليونانية. يغوص العلماء في أعماق البحر لاستخراج عينات صخرية والبحث عن إجابات لأسئلة حيرت ...",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -20165,27 +20438,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-13",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Mothers' Instinct",
-      "year": 2024,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-21T14:10:00+02:00",
-      "endTime": "2026-12-21T15:45:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:10  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-baraem-d1-60",
       "channelId": "baraem",
       "category": "kids",
@@ -20218,8 +20470,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-21T14:15:00+02:00",
-      "endTime": "2026-12-21T15:00:00+02:00",
+      "startTime": "2026-12-21T14:15:00+00:00",
+      "endTime": "2026-12-21T15:00:00+00:00",
       "synopsis": "طبيعة رحلة جوية رائعة وغير مسبوقة في أوروبا للاستمتاع بالمناظر الطبيعية المختلفة ومعرفة المزيد عن الثقافات والتقاليد الأخرى وآخر التطورات في كل دولة أوروبية.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -20330,6 +20582,27 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-action-15",
+      "channelId": "osn-action",
+      "category": "movies",
+      "title": "Daybreak",
+      "year": 1993,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 95,
+      "startTime": "2026-12-21T14:30:00+00:00",
+      "endTime": "2026-12-21T16:05:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:30  PM).",
+      "posterColor": "#7F1D1D",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -20480,6 +20753,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-hollywood-17",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "The Rebound",
+      "year": 2009,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 95,
+      "startTime": "2026-12-21T14:45:00+00:00",
+      "endTime": "2026-12-21T16:20:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:45  PM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-baraem-d1-64",
       "channelId": "baraem",
       "category": "kids",
@@ -20519,27 +20813,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-action-11",
-      "channelId": "osn-action",
-      "category": "movies",
-      "title": "John Wick: Chapter 2",
-      "year": 2017,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-21T14:50:00+02:00",
-      "endTime": "2026-12-21T16:50:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:50  PM).",
-      "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -20617,8 +20890,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-21T15:00:00+02:00",
-      "endTime": "2026-12-21T16:00:00+02:00",
+      "startTime": "2026-12-21T15:00:00+00:00",
+      "endTime": "2026-12-21T16:00:00+00:00",
       "synopsis": "الناس يلقي الضوء على التأثير الكبير للعائلات اللبنانية العريقة على الحياة السياسية والاجتماعية في البلاد.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -20638,8 +20911,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-21T15:00:00+02:00",
-      "endTime": "2026-12-21T15:45:00+02:00",
+      "startTime": "2026-12-21T15:00:00+00:00",
+      "endTime": "2026-12-21T15:45:00+00:00",
       "synopsis": "الحيوانات يقدم المرشد المخضرم في مجال الدببة القطبية، دينيس كومباير، نافذة فريدة على حياة أنثى الدب القطبي وصغارها حديثي الولادة وهم يخرجون من جحرهم ويواجهون التحديات البيئية للقطب الشمالي.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -20795,6 +21068,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-premiere-17",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Retribution",
+      "year": 2023,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-21T15:15:00+00:00",
+      "endTime": "2026-12-21T16:45:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:15  PM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-baraem-d1-69",
       "channelId": "baraem",
       "category": "kids",
@@ -20813,6 +21107,27 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-family-12",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "Storks",
+      "year": 2016,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 85,
+      "startTime": "2026-12-21T15:25:00+00:00",
+      "endTime": "2026-12-21T16:50:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:25  PM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -21037,34 +21352,13 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-21T15:45:00+02:00",
-      "endTime": "2026-12-21T16:30:00+02:00",
+      "startTime": "2026-12-21T15:45:00+00:00",
+      "endTime": "2026-12-21T16:30:00+00:00",
       "synopsis": "طبيعة متابعة لقصص القتل الأكثر غموضاً، والتي لا يستطيع حتى الخبراء حلها. فبينما يسعى الصيادون إلى الإيقاع بالحيوانات، يجدون أنفسهم فريسة سائغة، حيث عثر على العديد من الجثث المغطاة بجروح مروعة.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-14",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Aftersun",
-      "year": 2022,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 105,
-      "startTime": "2026-12-21T15:45:00+02:00",
-      "endTime": "2026-12-21T17:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:45  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -21205,13 +21499,34 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-21T16:00:00+02:00",
-      "endTime": "2026-12-21T17:00:00+02:00",
+      "startTime": "2026-12-21T16:00:00+00:00",
+      "endTime": "2026-12-21T17:00:00+00:00",
       "synopsis": "تاريخ نسافر عبر مساجد العالم لنتعرف على حكاياتها غير المروية، ونتأمل تصاميمها وزخرفاتها، ونستكشف من خلالها التحولات الثقافية والاجتماعية التي كانت شاهدةً عليها عبر الزمن.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-action-16",
+      "channelId": "osn-action",
+      "category": "movies",
+      "title": "It: Chapter Two",
+      "year": 2019,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 175,
+      "startTime": "2026-12-21T16:05:00+00:00",
+      "endTime": "2026-12-21T19:00:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:05  PM).",
+      "posterColor": "#7F1D1D",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -21320,19 +21635,19 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-14",
+      "id": "elc-osn-hollywood-18",
       "channelId": "osn-hollywood",
       "category": "movies",
-      "title": "Judas and the Black Messiah",
-      "year": 2021,
+      "title": "Room",
+      "year": 2015,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 125,
-      "startTime": "2026-12-21T16:20:00+02:00",
-      "endTime": "2026-12-21T18:25:00+02:00",
+      "durationMinutes": 115,
+      "startTime": "2026-12-21T16:20:00+00:00",
+      "endTime": "2026-12-21T18:15:00+00:00",
       "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:20  PM).",
       "posterColor": "#2D0A14",
       "posterAccent": "#FF4066",
@@ -21415,8 +21730,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 22,
-      "startTime": "2026-12-21T16:30:00+02:00",
-      "endTime": "2026-12-21T16:52:00+02:00",
+      "startTime": "2026-12-21T16:30:00+00:00",
+      "endTime": "2026-12-21T16:52:00+00:00",
       "synopsis": "أطفال اكتشاف أغرب الحقائق وأكثرها إثارة للدهشة والضحك عن الحيوانات والطبيعة والحياة اليومية، والحصول على معلومات مفاجئة تجعل الجمهور ترى العالم من زاوية مختلفة تماماً.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -21551,6 +21866,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-premiere-18",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Miller's Girl",
+      "year": 2024,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 95,
+      "startTime": "2026-12-21T16:45:00+00:00",
+      "endTime": "2026-12-21T18:20:00+00:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:45  PM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-jeem-tv-d1-76",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -21614,22 +21950,22 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-12",
-      "channelId": "osn-action",
+      "id": "elc-osn-family-13",
+      "channelId": "osn-family",
       "category": "movies",
-      "title": "The Grudge",
-      "year": 2004,
+      "title": "The Nut Job 2: Nutty by Nature",
+      "year": 2017,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
       "durationMinutes": 90,
-      "startTime": "2026-12-21T16:50:00+02:00",
-      "endTime": "2026-12-21T18:20:00+02:00",
+      "startTime": "2026-12-21T16:50:00+00:00",
+      "endTime": "2026-12-21T18:20:00+00:00",
       "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:50  PM).",
-      "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -21646,8 +21982,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 21,
-      "startTime": "2026-12-21T16:52:00+02:00",
-      "endTime": "2026-12-21T17:13:00+02:00",
+      "startTime": "2026-12-21T16:52:00+00:00",
+      "endTime": "2026-12-21T17:13:00+00:00",
       "synopsis": "أطفال اكتشاف أغرب الحقائق وأكثرها إثارة للدهشة والضحك عن الحيوانات والطبيعة والحياة اليومية، والحصول على معلومات مفاجئة تجعل الجمهور ترى العالم من زاوية مختلفة تماماً.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -21751,34 +22087,13 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-21T17:00:00+02:00",
-      "endTime": "2026-12-21T18:00:00+02:00",
+      "startTime": "2026-12-21T17:00:00+00:00",
+      "endTime": "2026-12-21T18:00:00+00:00",
       "synopsis": "تاريخ في زمن الاجتياح النازي لفرنسا، وجد مئات اليهود الأمان في جامع باريس الكبير ومؤسسات إسلامية أخرى، حيث ضحى المسلمون بحياتهم وأخفوهم من خطر الاعتقال والموت.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-9",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Harry Potter and the Deathly Hallows: Part 1",
-      "year": 2010,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 145,
-      "startTime": "2026-12-21T17:00:00+02:00",
-      "endTime": "2026-12-21T19:25:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -21856,8 +22171,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 47,
-      "startTime": "2026-12-21T17:13:00+02:00",
-      "endTime": "2026-12-21T18:00:00+02:00",
+      "startTime": "2026-12-21T17:13:00+00:00",
+      "endTime": "2026-12-21T18:00:00+00:00",
       "synopsis": "تاريخ 2021 باستخدام أحدث التقنيات، تقوم مجموعة من الخبراء البحريين والمحققين وعلماء الآثار بالتنقيب في أعماق البحار؛ بحثاً عن حطام السفن واكتشاف قصص العديد من الكوارث. رود ماكدونالد, راج جاتاك",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -21989,27 +22304,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-15",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Wonder Woman 1984",
-      "year": 2020,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 150,
-      "startTime": "2026-12-21T17:30:00+02:00",
-      "endTime": "2026-12-21T20:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:30  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -22339,8 +22633,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-21T18:00:00+02:00",
-      "endTime": "2026-12-21T19:00:00+02:00",
+      "startTime": "2026-12-21T18:00:00+00:00",
+      "endTime": "2026-12-21T19:00:00+00:00",
       "synopsis": "العلوم يستكشف تأثير المحتوى الرقمي على المجتمع العربي من خلال متابعة صناع المحتوى الأكثر تأثيراً وكيف يساهمون في تشكيل وعي الجمهور وأسئلته وقيمه.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -22360,8 +22654,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 42,
-      "startTime": "2026-12-21T18:00:00+02:00",
-      "endTime": "2026-12-21T18:42:00+02:00",
+      "startTime": "2026-12-21T18:00:00+00:00",
+      "endTime": "2026-12-21T18:42:00+00:00",
       "synopsis": "الحيوانات الدكتورة أوكلي هي الطبيبة البيطرية الوحيدة في منطقة يوكون، حيث تعالج جميع أنواع الحيوانات الأليفة والماشية، من الحيوانات البرية والمهددة بالانقراض إلى الحيوانات البرية. توازن بين هذه المهنة الشاقة وكونها زوجة ...",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -22517,27 +22811,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-13",
-      "channelId": "osn-action",
-      "category": "movies",
-      "title": "The Grudge 2",
-      "year": 2006,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 100,
-      "startTime": "2026-12-21T18:20:00+02:00",
-      "endTime": "2026-12-21T20:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:20  PM).",
-      "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d1-85",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -22598,27 +22871,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-15",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Chéri",
-      "year": 2009,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-21T18:25:00+02:00",
-      "endTime": "2026-12-21T20:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:25  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -22759,8 +23011,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 23,
-      "startTime": "2026-12-21T18:42:00+02:00",
-      "endTime": "2026-12-21T19:05:00+02:00",
+      "startTime": "2026-12-21T18:42:00+00:00",
+      "endTime": "2026-12-21T19:05:00+00:00",
       "synopsis": "طبيعة ثلاثة أجيال من عائلة بول يوحدون جهودهم لبناء إمبراطوريتهم ومواجهة أكبر تحد لهم حتى الآن؛ وهو بناء مزرعة عائلية من ثلاث مئة وخمسين فداناً من الأراضي البكر.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -22948,8 +23200,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-21T19:00:00+02:00",
-      "endTime": "2026-12-21T20:00:00+02:00",
+      "startTime": "2026-12-21T19:00:00+00:00",
+      "endTime": "2026-12-21T20:00:00+00:00",
       "synopsis": "طبيعة يواجه ثمانية وعشرون مغامراً شجاعاً في قلب الجليد القاسي صراعاً مريراً من أجل البقاء على قيد الحياة بعد أن تقطعت بهم السبل. يستعرض الرحلة المستحيلة التي يعيد تيم جارفيس إحياءها في تحدي أسطوري.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -22969,8 +23221,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 55,
-      "startTime": "2026-12-21T19:05:00+02:00",
-      "endTime": "2026-12-21T20:00:00+02:00",
+      "startTime": "2026-12-21T19:05:00+00:00",
+      "endTime": "2026-12-21T20:00:00+00:00",
       "synopsis": "سفر من شوارع باريس إلى قلب مدينة مكسيكو، ومن أحياء لندن إلى زوايا نيويورك النابضة بالحياة، ينطلق أنطوني بوروفسكي في رحلة للبحث عن المزيج المثالي من الطعام والثقافة والمغامرة.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -23165,27 +23417,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-10",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Shark Tale",
-      "year": 2004,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-21T19:25:00+02:00",
-      "endTime": "2026-12-21T20:55:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:25  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -23494,8 +23725,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-21T20:00:00+02:00",
-      "endTime": "2026-12-21T20:30:00+02:00",
+      "startTime": "2026-12-21T20:00:00+00:00",
+      "endTime": "2026-12-21T20:30:00+00:00",
       "synopsis": "طبيعة يواجه ثمانية وعشرون مغامراً شجاعاً في قلب الجليد القاسي صراعاً مريراً من أجل البقاء على قيد الحياة بعد أن تقطعت بهم السبل. يستعرض الرحلة المستحيلة التي يعيد تيم جارفيس إحياءها في تحدي أسطوري.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -23515,76 +23746,13 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 50,
-      "startTime": "2026-12-21T20:00:00+02:00",
-      "endTime": "2026-12-21T20:50:00+02:00",
+      "startTime": "2026-12-21T20:00:00+00:00",
+      "endTime": "2026-12-21T20:50:00+00:00",
       "synopsis": "الحيوانات إن كونه أكبر تنين في العالم على جزيرة رينكا أمر صعب. ومع المنافسة الشديدة وارتفاع درجة حرارة الكوكب، يصبح البقاء على قيد الحياة صراعاً يومياً.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-16",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Wuthering Heights",
-      "year": 2026,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 135,
-      "startTime": "2026-12-21T20:00:00+02:00",
-      "endTime": "2026-12-21T22:15:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-action-14",
-      "channelId": "osn-action",
-      "category": "movies",
-      "title": "The Grudge 3",
-      "year": 2009,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-21T20:00:00+02:00",
-      "endTime": "2026-12-21T21:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
-      "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-16",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Almost Christmas",
-      "year": 2016,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 105,
-      "startTime": "2026-12-21T20:00:00+02:00",
-      "endTime": "2026-12-21T21:45:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -23809,8 +23977,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 30,
-      "startTime": "2026-12-21T20:30:00+02:00",
-      "endTime": "2026-12-21T21:00:00+02:00",
+      "startTime": "2026-12-21T20:30:00+00:00",
+      "endTime": "2026-12-21T21:00:00+00:00",
       "synopsis": "طبيعة في غابات إيجه جنوبي تركيا، تمارس طائفة غريبة من الحطابين طقوسًا خاصة عند قطع الأشجار في موسمها، حيث يصلون ويقدمون القرابين لاعتقادهم أن لكل شجرة روحًا خاصة بها.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -23914,8 +24082,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 44,
-      "startTime": "2026-12-21T20:50:00+02:00",
-      "endTime": "2026-12-21T21:34:00+02:00",
+      "startTime": "2026-12-21T20:50:00+00:00",
+      "endTime": "2026-12-21T21:34:00+00:00",
       "synopsis": "تاريخ 2024 بين التاريخ والأساطير، استكشاف لحياة قراصنة مختلفين، من جون وارد الأسطوري إلى المستكشف الإنجليزي فرانسيس دريكس؛ قراصنة في نظر أعدائهم وأبطال في نظر رفاقهم.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -23942,27 +24110,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-11",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Trolls",
-      "year": 2016,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-21T20:55:00+02:00",
-      "endTime": "2026-12-21T22:25:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:55  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -24103,8 +24250,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 60,
-      "startTime": "2026-12-21T21:00:00+02:00",
-      "endTime": "2026-12-21T22:00:00+02:00",
+      "startTime": "2026-12-21T21:00:00+00:00",
+      "endTime": "2026-12-21T22:00:00+00:00",
       "synopsis": "طبيعة ينطلق العلماء في رحلة إلى أكثر الأماكن برودة وتجمداً، حيث يكشفون عن جثث محنطة وكنوز مفقودة وفيروسات غامضة تحت طبقات الجليد باستخدام أحدث الأدوات والتقنيات تمنحنا لمحات عن الماضي.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -24323,27 +24470,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-15",
-      "channelId": "osn-action",
-      "category": "movies",
-      "title": "Daybreak",
-      "year": 1993,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-21T21:30:00+02:00",
-      "endTime": "2026-12-21T23:05:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:30  PM).",
-      "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "sattv-natgeo-ad-d1-30",
       "channelId": "natgeo-ad",
       "category": "documentaries",
@@ -24355,8 +24481,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 26,
-      "startTime": "2026-12-21T21:34:00+02:00",
-      "endTime": "2026-12-21T22:00:00+02:00",
+      "startTime": "2026-12-21T21:34:00+00:00",
+      "endTime": "2026-12-21T22:00:00+00:00",
       "synopsis": "طبيعة ثلاثة أجيال من عائلة بول يوحدون جهودهم لبناء إمبراطوريتهم ومواجهة أكبر تحد لهم حتى الآن؛ وهو بناء مزرعة عائلية من ثلاث مئة وخمسين فداناً من الأراضي البكر.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -24467,27 +24593,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-17",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "The Rebound",
-      "year": 2009,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-21T21:45:00+02:00",
-      "endTime": "2026-12-21T23:20:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:45  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -24628,8 +24733,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 240,
-      "startTime": "2026-12-21T22:00:00+02:00",
-      "endTime": "2026-12-22T02:00:00+02:00",
+      "startTime": "2026-12-21T22:00:00+00:00",
+      "endTime": "2026-12-22T02:00:00+00:00",
       "synopsis": "تاريخ في زمن الاجتياح النازي لفرنسا، وجد مئات اليهود الأمان في جامع باريس الكبير ومؤسسات إسلامية أخرى، حيث ضحى المسلمون بحياتهم وأخفوهم من خطر الاعتقال والموت.",
       "posterColor": "#451A03",
       "posterAccent": "#F59E0B",
@@ -24649,8 +24754,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-21T22:00:00+02:00",
-      "endTime": "2026-12-21T22:45:00+02:00",
+      "startTime": "2026-12-21T22:00:00+00:00",
+      "endTime": "2026-12-21T22:45:00+00:00",
       "synopsis": "الحيوانات الدكتورة أوكلي هي الطبيبة البيطرية الوحيدة في منطقة يوكون، حيث تعالج جميع أنواع الحيوانات الأليفة والماشية، من الحيوانات البرية والمهددة بالانقراض إلى الحيوانات البرية. توازن بين هذه المهنة الشاقة وكونها زوجة ...",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -24806,27 +24911,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-17",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Retribution",
-      "year": 2023,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-21T22:15:00+02:00",
-      "endTime": "2026-12-21T23:45:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:15  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d1-104",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -24887,27 +24971,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-12",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Storks",
-      "year": 2016,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 85,
-      "startTime": "2026-12-21T22:25:00+02:00",
-      "endTime": "2026-12-21T23:50:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:25  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -25048,8 +25111,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-21T22:45:00+02:00",
-      "endTime": "2026-12-21T23:30:00+02:00",
+      "startTime": "2026-12-21T22:45:00+00:00",
+      "endTime": "2026-12-21T23:30:00+00:00",
       "synopsis": "سفر من شوارع باريس إلى قلب مدينة مكسيكو، ومن أحياء لندن إلى زوايا نيويورك النابضة بالحياة، ينطلق أنطوني بوروفسكي في رحلة للبحث عن المزيج المثالي من الطعام والثقافة والمغامرة.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -25226,27 +25289,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-16",
-      "channelId": "osn-action",
-      "category": "movies",
-      "title": "It: Chapter Two",
-      "year": 2019,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 175,
-      "startTime": "2026-12-21T23:05:00+02:00",
-      "endTime": "2026-12-22T02:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:05  PM).",
-      "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d1-107",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -25352,27 +25394,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-18",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Room",
-      "year": 2015,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 115,
-      "startTime": "2026-12-21T23:20:00+02:00",
-      "endTime": "2026-12-22T01:15:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:20  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d1-120",
       "channelId": "cartoonito",
       "category": "kids",
@@ -25405,8 +25426,8 @@
       "rating": 8.0,
       "ageRating": "G",
       "durationMinutes": 45,
-      "startTime": "2026-12-21T23:30:00+02:00",
-      "endTime": "2026-12-22T00:15:00+02:00",
+      "startTime": "2026-12-21T23:30:00+00:00",
+      "endTime": "2026-12-22T00:15:00+00:00",
       "synopsis": "الحيوانات إن كونه أكبر تنين في العالم على جزيرة رينكا أمر صعب. ومع المنافسة الشديدة وارتفاع درجة حرارة الكوكب، يصبح البقاء على قيد الحياة صراعاً يومياً.",
       "posterColor": "#422006",
       "posterAccent": "#FACC15",
@@ -25478,27 +25499,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-18",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Miller's Girl",
-      "year": 2024,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-21T23:45:00+02:00",
-      "endTime": "2026-12-22T01:20:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:45  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d1-109",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -25517,27 +25517,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-13",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "The Nut Job 2: Nutty by Nature",
-      "year": 2017,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-21T23:50:00+02:00",
-      "endTime": "2026-12-22T01:20:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:50  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
