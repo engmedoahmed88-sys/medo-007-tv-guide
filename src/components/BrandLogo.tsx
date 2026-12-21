@@ -66,8 +66,16 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
               <Text style={styles.osnText}>OSN</Text>
             </View>
             <View style={styles.osnTcmPill}>
-              <Text style={styles.osnTcmText}>+TCM</Text>
+              <Text style={styles.osnTcmText}>MOVIES</Text>
             </View>
+          </View>
+        );
+
+      case 'rotana':
+        return (
+          <View style={[styles.rotanaOuter, { transform: [{ scale: scaleFactor }] }]}>
+            <View style={styles.rotanaDot} />
+            <Text style={styles.rotanaText}>ROTANA</Text>
           </View>
         );
 
@@ -79,16 +87,6 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
             </View>
             <View style={styles.mbcSub}>
               <Text style={styles.mbcSubText}>2 • 3</Text>
-            </View>
-          </View>
-        );
-
-      case 'mix':
-        return (
-          <View style={[styles.mixOuter, { transform: [{ scale: scaleFactor }] }]}>
-            <Text style={styles.mixText}>MIX</Text>
-            <View style={styles.fiveBadge}>
-              <Text style={styles.fiveText}>5</Text>
             </View>
           </View>
         );
@@ -269,6 +267,31 @@ const styles = StyleSheet.create({
     color: '#34D399',
     fontSize: 12,
     fontWeight: '900',
+  },
+
+  // Rotana Emblem (Signature Green)
+  rotanaOuter: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: '#16A34A',
+    borderRadius: 10,
+    paddingHorizontal: 9,
+    paddingVertical: 4,
+    gap: 5,
+    borderWidth: 1.5,
+    borderColor: '#BBF7D0',
+  },
+  rotanaDot: {
+    width: 8,
+    height: 8,
+    borderRadius: 4,
+    backgroundColor: '#FFFFFF',
+  },
+  rotanaText: {
+    color: '#FFFFFF',
+    fontSize: 13,
+    fontWeight: '900',
+    letterSpacing: 0.8,
   },
 
   // Kids Emblem

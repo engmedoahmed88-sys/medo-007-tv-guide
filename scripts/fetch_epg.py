@@ -69,6 +69,9 @@ ELCINEMA_CHANNELS = [
     {"channelId": "osn-hollywood", "elCinemaId": "1391", "category": "movies", "color": "#2D0A14", "accent": "#FF4066"},
     {"channelId": "osn-family", "elCinemaId": "1392", "category": "movies", "color": "#4C1D95", "accent": "#FB7185"},
     {"channelId": "osn-comedy", "elCinemaId": "1257", "category": "movies", "color": "#3B0A1A", "accent": "#F43F5E"},
+    {"channelId": "rotana-cinema-eg", "elCinemaId": "1148", "category": "movies", "color": "#14532D", "accent": "#22C55E"},
+    {"channelId": "rotana-cinema-ksa", "elCinemaId": "1289", "category": "movies", "color": "#15803D", "accent": "#22C55E"},
+    {"channelId": "rotana-classic", "elCinemaId": "1217", "category": "movies", "color": "#052E16", "accent": "#4ADE80"},
 ]
 
 

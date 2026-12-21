@@ -1,6 +1,6 @@
 export type CategoryId = 'movies' | 'kids' | 'documentaries';
 
-export type NetworkId = 'all' | 'bein' | 'osn' | 'mbc' | 'mix' | 'kids' | 'docs';
+export type NetworkId = 'all' | 'bein' | 'osn' | 'rotana' | 'mbc' | 'kids' | 'docs';
 
 export type DataConfidence = 'confirmed-live' | 'hybrid-epg' | 'estimated-demo';
 
