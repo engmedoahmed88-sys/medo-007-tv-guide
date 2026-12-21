@@ -3,7 +3,7 @@ name: Update Live EPG Schedule
 on:
   schedule:
     # Runs automatically every 6 hours on GitHub Cloud
-    - cron: '0 */6 * * *'
+       - cron: '*/30 * * * *'
   workflow_dispatch:
 
 permissions:
