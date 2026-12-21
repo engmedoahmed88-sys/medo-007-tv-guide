@@ -1,7 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import { LinearGradient } from 'expo-linear-gradient';
 import React, { memo, useEffect, useRef } from 'react';
-import { Animated, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
+import { Animated, Image, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { CHANNEL_MAP } from '../data/channels';
 import { AppLanguage, TRANSLATIONS, translateGenre } from '../i18n/translations';
 import {
@@ -89,43 +89,66 @@ const MovieCardInner: React.FC<MovieCardProps> = ({
           },
         ]}
       >
-        {/* Poster Thumbnail */}
-        <LinearGradient
-          colors={[show.posterColor, '#0B0F1A']}
-          start={{ x: 0, y: 0 }}
-          end={{ x: 1, y: 1 }}
-          style={[
-            styles.poster,
-            {
-              borderColor: show.posterAccent,
-              marginRight: isRTL ? 0 : 12,
-              marginLeft: isRTL ? 12 : 0,
-            },
-          ]}
-        >
-          <View style={[styles.posterTopRow, { flexDirection: rowDir }]}>
-            <View style={styles.ratingBadge}>
+        {/* Poster Thumbnail (Real TMDB Poster if available, else sleek cinema gradient) */}
+        {show.posterUrl ? (
+          <View
+            style={[
+              styles.posterImgWrap,
+              {
+                borderColor: show.posterAccent,
+                marginRight: isRTL ? 0 : 12,
+                marginLeft: isRTL ? 12 : 0,
+              },
+            ]}
+          >
+            <Image
+              source={{ uri: show.posterUrl }}
+              style={styles.posterImg}
+              resizeMode="cover"
+            />
+            <View style={styles.posterImgBadge}>
               <Ionicons name="star" size={10} color="#FBBF24" />
               <Text style={styles.ratingText}>{show.rating.toFixed(1)}</Text>
             </View>
-            {show.isPremiere ? (
-              <View style={styles.premierePill}>
-                <Text style={styles.premierePillText}>{t.premiereShort}</Text>
+          </View>
+        ) : (
+          <LinearGradient
+            colors={[show.posterColor, '#0B0F1A']}
+            start={{ x: 0, y: 0 }}
+            end={{ x: 1, y: 1 }}
+            style={[
+              styles.poster,
+              {
+                borderColor: show.posterAccent,
+                marginRight: isRTL ? 0 : 12,
+                marginLeft: isRTL ? 12 : 0,
+              },
+            ]}
+          >
+            <View style={[styles.posterTopRow, { flexDirection: rowDir }]}>
+              <View style={styles.ratingBadge}>
+                <Ionicons name="star" size={10} color="#FBBF24" />
+                <Text style={styles.ratingText}>{show.rating.toFixed(1)}</Text>
               </View>
-            ) : null}
-          </View>
+              {show.isPremiere ? (
+                <View style={styles.premierePill}>
+                  <Text style={styles.premierePillText}>{t.premiereShort}</Text>
+                </View>
+              ) : null}
+            </View>
 
-          <Text style={styles.posterInitials} numberOfLines={2}>
-            {show.title}
-          </Text>
+            <Text style={styles.posterInitials} numberOfLines={2}>
+              {show.title}
+            </Text>
 
-          <View style={[styles.posterBottomRow, { flexDirection: rowDir }]}>
-            <Text style={styles.posterYear}>{show.year}</Text>
-            {isWatchlisted ? (
-              <Ionicons name="bookmark" size={12} color="#FBBF24" />
-            ) : null}
-          </View>
-        </LinearGradient>
+            <View style={[styles.posterBottomRow, { flexDirection: rowDir }]}>
+              <Text style={styles.posterYear}>{show.year}</Text>
+              {isWatchlisted ? (
+                <Ionicons name="bookmark" size={12} color="#FBBF24" />
+              ) : null}
+            </View>
+          </LinearGradient>
+        )}
 
         {/* Info Body */}
         <View style={styles.body}>
@@ -288,6 +311,30 @@ const styles = StyleSheet.create({
     padding: 7,
     justifyContent: 'space-between',
     borderWidth: 1.2,
+  },
+  posterImgWrap: {
+    width: 84,
+    height: 120,
+    borderRadius: 12,
+    overflow: 'hidden',
+    borderWidth: 1.2,
+    position: 'relative',
+  },
+  posterImg: {
+    width: '100%',
+    height: '100%',
+  },
+  posterImgBadge: {
+    position: 'absolute',
+    top: 5,
+    left: 5,
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: 'rgba(0,0,0,0.75)',
+    paddingHorizontal: 5,
+    paddingVertical: 2,
+    borderRadius: 7,
+    gap: 2,
   },
   posterTopRow: {
     alignItems: 'center',

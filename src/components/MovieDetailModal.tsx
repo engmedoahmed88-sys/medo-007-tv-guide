@@ -27,6 +27,7 @@ interface MovieDetailModalProps {
   theme: BrandTheme;
   isLightMode?: boolean;
   reminder?: SavedReminder;
+  nextRepeat?: MovieShowtime;
   isWatchlisted: boolean;
   bannerNotification?: InAppNotificationPayload | null;
   onDismissBanner?: () => void;
@@ -43,6 +44,7 @@ export const MovieDetailModal: React.FC<MovieDetailModalProps> = ({
   theme,
   isLightMode = false,
   reminder,
+  nextRepeat,
   isWatchlisted,
   bannerNotification,
   onDismissBanner,
@@ -224,6 +226,54 @@ export const MovieDetailModal: React.FC<MovieDetailModalProps> = ({
               ) : null}
             </View>
 
+            {/* Next Repeat Airing (if found in schedule) */}
+            {nextRepeat ? (
+              <View
+                style={[
+                  styles.repeatCard,
+                  {
+                    flexDirection: rowDir,
+                    backgroundColor: cardBg,
+                    borderColor: `${theme.primary}55`,
+                  },
+                ]}
+              >
+                <Ionicons name="repeat" size={18} color={theme.primary} />
+                <View style={{ flex: 1 }}>
+                  <Text
+                    style={[
+                      styles.timeCardLabel,
+                      { color: textMuted, textAlign: alignText },
+                    ]}
+                  >
+                    {t.nextRepeatTitle}
+                  </Text>
+                  <Text
+                    style={[
+                      styles.timeCardValue,
+                      { color: textPrimary, textAlign: alignText, fontSize: 13 },
+                    ]}
+                  >
+                    {CHANNEL_MAP[nextRepeat.channelId]?.name ?? nextRepeat.channelId} •{' '}
+                    {formatShowTime(nextRepeat.startTime, lang)}
+                  </Text>
+                </View>
+                <TouchableOpacity
+                  onPress={() => onSetReminder(nextRepeat)}
+                  style={[
+                    styles.repeatRemindBtn,
+                    { backgroundColor: theme.primary },
+                  ]}
+                >
+                  <Ionicons
+                    name="notifications"
+                    size={15}
+                    color={theme.onPrimary}
+                  />
+                </TouchableOpacity>
+              </View>
+            ) : null}
+
             {/* Genres */}
             <View style={[styles.genreRow, { flexDirection: rowDir }]}>
               {show.genre.map((g) => (
@@ -336,7 +386,7 @@ export const MovieDetailModal: React.FC<MovieDetailModalProps> = ({
                         { color: theme.onPrimary },
                       ]}
                     >
-                      {t.nativeRemindOnlyBtn(REMIND_MINUTES_BEFORE)}
+                      {t.dualReminderBtn}
                     </Text>
                   </TouchableOpacity>
                 )}
@@ -497,6 +547,21 @@ const styles = StyleSheet.create({
     padding: 14,
     gap: 12,
     borderWidth: 1,
+  },
+  repeatCard: {
+    alignItems: 'center',
+    borderRadius: 14,
+    padding: 12,
+    marginTop: 10,
+    gap: 10,
+    borderWidth: 1.2,
+  },
+  repeatRemindBtn: {
+    width: 34,
+    height: 34,
+    borderRadius: 10,
+    alignItems: 'center',
+    justifyContent: 'center',
   },
   timeCardLabel: {
     fontSize: 11,

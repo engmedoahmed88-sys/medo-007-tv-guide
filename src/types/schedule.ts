@@ -60,6 +60,7 @@ export interface MovieShowtime {
   synopsis: string;
   posterColor: string;
   posterAccent: string;
+  posterUrl?: string;
   cast: string[];
   director: string;
   isPremiere?: boolean;
@@ -81,6 +82,7 @@ export interface SavedReminder {
   channelName: string;
   startTime: string;
   notificationId?: string;
+  startNotificationId?: string;
   calendarEventId?: string;
   exportedIcs?: boolean;
   remindMinutesBefore: number;

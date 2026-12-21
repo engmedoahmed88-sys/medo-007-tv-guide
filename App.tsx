@@ -21,7 +21,6 @@ import {
   useSafeAreaInsets,
 } from 'react-native-safe-area-context';
 import { BrandLogo } from './src/components/BrandLogo';
-import { CategoryPickerModal } from './src/components/CategoryPickerModal';
 import { ChannelNowNextRow } from './src/components/ChannelNowNextRow';
 import {
   InAppNotificationBanner,
@@ -30,6 +29,7 @@ import {
 import { MarqueeText } from './src/components/MarqueeText';
 import { MovieCard } from './src/components/MovieCard';
 import { MovieDetailModal } from './src/components/MovieDetailModal';
+import { SettingsModal } from './src/components/SettingsModal';
 import { SkeletonCard } from './src/components/SkeletonCard';
 import { TimelineView } from './src/components/TimelineView';
 import {
@@ -75,8 +75,10 @@ function MoviesGuideApp() {
     favoriteChannelIds,
     watchlistIds,
     recentlyViewedIds,
+    liveOnly,
     toggleLanguage,
     toggleLightMode,
+    toggleLiveOnly,
     toggleFavoriteChannel,
     toggleWatchlist,
     recordRecentlyViewed,
@@ -164,25 +166,42 @@ function MoviesGuideApp() {
     return () => clearInterval(timer);
   }, [loadData]);
 
-  // Automatic In-App Reminder Trigger (fires inside the app 15m before start!)
+  // Automatic In-App Dual Reminder Trigger (fires at 15m before AND at start time!)
   useEffect(() => {
     const nowMs = now.getTime();
     for (const rem of Object.values(reminders)) {
-      if (triggeredInAppRef.current.has(rem.showtimeId)) continue;
       const startMs = new Date(rem.startTime).getTime();
       const diffMins = (startMs - nowMs) / 60000;
-      if (diffMins <= REMIND_MINUTES_BEFORE && diffMins > -5) {
-        triggeredInAppRef.current.add(rem.showtimeId);
+      const preKey = `pre-${rem.showtimeId}`;
+      const startKey = `start-${rem.showtimeId}`;
+
+      if (diffMins <= 1 && diffMins > -4 && !triggeredInAppRef.current.has(startKey)) {
+        triggeredInAppRef.current.add(startKey);
         setBannerNotification({
-          id: `due-${rem.showtimeId}-${nowMs}`,
+          id: `due-start-${rem.showtimeId}-${nowMs}`,
           title:
             lang === 'ar'
-              ? `🎬 يبدأ قريباً على ${rem.channelName}`
-              : `🎬 Starting Soon on ${rem.channelName}`,
-          body:
+              ? `🎬 يبدأ الآن على ${rem.channelName}`
+              : `🎬 Starting Now on ${rem.channelName}`,
+          body: `${rem.movieTitle}`,
+          type: 'reminder',
+        });
+        break;
+      }
+
+      if (
+        diffMins <= REMIND_MINUTES_BEFORE &&
+        diffMins > 1 &&
+        !triggeredInAppRef.current.has(preKey)
+      ) {
+        triggeredInAppRef.current.add(preKey);
+        setBannerNotification({
+          id: `due-pre-${rem.showtimeId}-${nowMs}`,
+          title:
             lang === 'ar'
-              ? `${rem.movieTitle} — متبقي ${Math.max(0, Math.round(diffMins))} دقيقة!`
-              : `${rem.movieTitle} — starts in ${Math.max(0, Math.round(diffMins))} min!`,
+              ? `⏰ بعد ${Math.round(diffMins)} دقيقة على ${rem.channelName}`
+              : `⏰ In ${Math.round(diffMins)} min on ${rem.channelName}`,
+          body: `${rem.movieTitle}`,
           type: 'reminder',
         });
         break;
@@ -221,9 +240,15 @@ function MoviesGuideApp() {
   const handleToggleWatchlist = toggleWatchlist;
   const handleToggleEnabledCategory = toggleEnabledCategory;
 
+  const liveChannelIdSet = useMemo(
+    () => new Set(showtimes.map((s) => s.channelId)),
+    [showtimes]
+  );
+
   const visibleChannels = useMemo(() => {
     return CHANNELS.filter((ch) => {
       if (!enabledCategories.includes(ch.category)) return false;
+      if (liveOnly && !liveChannelIdSet.has(ch.id)) return false;
       if (
         selectedCategoryFilter !== 'all' &&
         ch.category !== selectedCategoryFilter
@@ -240,6 +265,8 @@ function MoviesGuideApp() {
     });
   }, [
     enabledCategories,
+    liveOnly,
+    liveChannelIdSet,
     selectedCategoryFilter,
     selectedNetwork,
     favoritesOnly,
@@ -386,6 +413,31 @@ function MoviesGuideApp() {
   const useChannelNowNextGrid =
     activeTab === 'now' && !debouncedQuery && !tonightOnly;
 
+  const startingSoonList = useMemo(() => {
+    const nowMs = now.getTime();
+    const soonMaxMs = nowMs + 35 * 60 * 1000;
+    const visSet = new Set(visibleChannels.map((c) => c.id));
+    return showtimes
+      .filter((s) => {
+        if (!visSet.has(s.channelId)) return false;
+        const st = new Date(s.startTime).getTime();
+        return st > nowMs && st <= soonMaxMs;
+      })
+      .slice(0, 10);
+  }, [showtimes, visibleChannels, now]);
+
+  const selectedMovieNextRepeat = useMemo(() => {
+    if (!selectedMovie) return undefined;
+    const baseKey = normalizeSearchText(selectedMovie.title);
+    const curStart = new Date(selectedMovie.startTime).getTime();
+    return showtimes.find(
+      (s) =>
+        s.id !== selectedMovie.id &&
+        normalizeSearchText(s.title) === baseKey &&
+        new Date(s.startTime).getTime() > curStart
+    );
+  }, [selectedMovie, showtimes]);
+
   const premieresList = useMemo(() => {
     const seen = new Set<string>();
     return filteredShows
@@ -486,81 +538,19 @@ function MoviesGuideApp() {
             </View>
 
             <View style={[styles.heroActions, { flexDirection: rowDir }]}>
-              {/* Clear Language Toggle Pill: ع | EN */}
+              {/* Unified Settings ⚙️ Gear Button (Language, Dark/Light, Live-Only, Categories, Updates) */}
               <TouchableOpacity
                 activeOpacity={0.85}
-                onPress={handleToggleLanguage}
-                accessibilityLabel="Switch Language Arabic or English"
+                onPress={() => setCategoryModalVisible(true)}
+                accessibilityLabel="Open Settings"
                 style={[
-                  styles.langTogglePill,
+                  styles.settingsGearBtn,
                   { borderColor: `${activeTheme.secondary}55` },
                 ]}
               >
-                <View
-                  style={[
-                    styles.langSegment,
-                    lang === 'ar' && { backgroundColor: activeTheme.primary },
-                  ]}
-                >
-                  <Text
-                    style={[
-                      styles.langCharAr,
-                      {
-                        color:
-                          lang === 'ar'
-                            ? activeTheme.onPrimary
-                            : 'rgba(255,255,255,0.75)',
-                      },
-                    ]}
-                  >
-                    ع
-                  </Text>
-                </View>
-                <View
-                  style={[
-                    styles.langSegment,
-                    lang === 'en' && { backgroundColor: activeTheme.primary },
-                  ]}
-                >
-                  <Text
-                    style={[
-                      styles.langCharEn,
-                      {
-                        color:
-                          lang === 'en'
-                            ? activeTheme.onPrimary
-                            : 'rgba(255,255,255,0.75)',
-                      },
-                    ]}
-                  >
-                    EN
-                  </Text>
-                </View>
-              </TouchableOpacity>
-
-              <TouchableOpacity
-                onPress={handleToggleLightMode}
-                style={[
-                  styles.iconActionBtn,
-                  { borderColor: `${activeTheme.secondary}44` },
-                ]}
-              >
                 <Ionicons
-                  name={isLightMode ? 'moon-outline' : 'sunny-outline'}
-                  size={18}
-                  color={activeTheme.secondary}
-                />
-              </TouchableOpacity>
-              <TouchableOpacity
-                onPress={() => setCategoryModalVisible(true)}
-                style={[
-                  styles.iconActionBtn,
-                  { borderColor: `${activeTheme.secondary}44` },
-                ]}
-              >
-                <Ionicons
-                  name="options-outline"
-                  size={18}
+                  name="settings-outline"
+                  size={21}
                   color={activeTheme.secondary}
                 />
               </TouchableOpacity>
@@ -1243,7 +1233,7 @@ function MoviesGuideApp() {
               />
             }
             ListHeaderComponent={
-              premieresList.length > 0 ? (
+              startingSoonList.length > 0 ? (
                 <View style={styles.premieresWrap}>
                   <View
                     style={[
@@ -1251,14 +1241,14 @@ function MoviesGuideApp() {
                       { flexDirection: rowDir },
                     ]}
                   >
-                    <Ionicons name="sparkles" size={15} color="#E11D48" />
+                    <Ionicons name="alarm" size={16} color={activeTheme.primary} />
                     <Text
                       style={[
                         styles.premieresHeading,
                         { color: textPrimary },
                       ]}
                     >
-                      {t.premieresTitle}
+                      {t.startingSoonTitle}
                     </Text>
                   </View>
                   <ScrollView
@@ -1269,11 +1259,11 @@ function MoviesGuideApp() {
                       { flexDirection: rowDir },
                     ]}
                   >
-                    {premieresList.map((p) => {
+                    {startingSoonList.map((p) => {
                       const ch = CHANNEL_MAP[p.channelId];
                       return (
                         <TouchableOpacity
-                          key={p.id}
+                          key={`soon-${p.id}`}
                           activeOpacity={0.85}
                           onPress={() => handleOpenMovie(p)}
                         >
@@ -1281,7 +1271,7 @@ function MoviesGuideApp() {
                             colors={[p.posterColor, '#0B0F1A']}
                             style={[
                               styles.premiereCard,
-                              { borderColor: p.posterAccent },
+                              { borderColor: ch?.accentColor ?? p.posterAccent },
                             ]}
                           >
                             <View
@@ -1367,7 +1357,7 @@ function MoviesGuideApp() {
               />
             }
             ListHeaderComponent={
-              premieresList.length > 0 ? (
+              startingSoonList.length > 0 ? (
                 <View style={styles.premieresWrap}>
                   <View
                     style={[
@@ -1375,14 +1365,14 @@ function MoviesGuideApp() {
                       { flexDirection: rowDir },
                     ]}
                   >
-                    <Ionicons name="sparkles" size={15} color="#E11D48" />
+                    <Ionicons name="alarm" size={16} color={activeTheme.primary} />
                     <Text
                       style={[
                         styles.premieresHeading,
                         { color: textPrimary },
                       ]}
                     >
-                      {t.premieresTitle}
+                      {t.startingSoonTitle}
                     </Text>
                   </View>
                   <ScrollView
@@ -1393,11 +1383,11 @@ function MoviesGuideApp() {
                       { flexDirection: rowDir },
                     ]}
                   >
-                    {premieresList.map((p) => {
+                    {startingSoonList.map((p) => {
                       const ch = CHANNEL_MAP[p.channelId];
                       return (
                         <TouchableOpacity
-                          key={p.id}
+                          key={`soon-${p.id}`}
                           activeOpacity={0.85}
                           onPress={() => handleOpenMovie(p)}
                         >
@@ -1405,7 +1395,7 @@ function MoviesGuideApp() {
                             colors={[p.posterColor, '#0B0F1A']}
                             style={[
                               styles.premiereCard,
-                              { borderColor: p.posterAccent },
+                              { borderColor: ch?.accentColor ?? p.posterAccent },
                             ]}
                           >
                             <View
@@ -1608,6 +1598,7 @@ function MoviesGuideApp() {
           theme={activeTheme}
           isLightMode={isLightMode}
           reminder={selectedMovie ? reminders[selectedMovie.id] : undefined}
+          nextRepeat={selectedMovieNextRepeat}
           isWatchlisted={
             selectedMovie ? watchlistIds.includes(selectedMovie.id) : false
           }
@@ -1619,12 +1610,16 @@ function MoviesGuideApp() {
           onCancelReminder={handleCancelReminder}
         />
 
-        <CategoryPickerModal
+        <SettingsModal
           visible={categoryModalVisible}
           lang={lang}
+          isLightMode={isLightMode}
+          liveOnly={liveOnly}
           enabledCategories={enabledCategories}
           theme={activeTheme}
-          isLightMode={isLightMode}
+          onToggleLanguage={handleToggleLanguage}
+          onToggleLightMode={handleToggleLightMode}
+          onToggleLiveOnly={toggleLiveOnly}
           onToggleCategory={handleToggleEnabledCategory}
           onClose={() => setCategoryModalVisible(false)}
         />
@@ -1701,6 +1696,15 @@ const styles = StyleSheet.create({
     fontSize: 11,
     fontWeight: '900',
     letterSpacing: 0.4,
+  },
+  settingsGearBtn: {
+    width: 42,
+    height: 42,
+    borderRadius: 13,
+    backgroundColor: 'rgba(0,0,0,0.32)',
+    borderWidth: 1.2,
+    alignItems: 'center',
+    justifyContent: 'center',
   },
   iconActionBtn: {
     width: 36,

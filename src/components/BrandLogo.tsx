@@ -176,19 +176,19 @@ const styles = StyleSheet.create({
     letterSpacing: 0.8,
   },
 
-  // OSN + TCM Emblem
+  // OSN + TCM Emblem (Lavender / Violet Purple)
   osnOuter: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 4,
   },
   osnRing: {
-    backgroundColor: '#FF1744',
+    backgroundColor: '#7C3AED',
     paddingHorizontal: 10,
     paddingVertical: 4,
     borderRadius: 999,
     borderWidth: 1.5,
-    borderColor: '#FFFFFF',
+    borderColor: '#E9D5FF',
   },
   osnText: {
     color: '#FFFFFF',
@@ -197,13 +197,13 @@ const styles = StyleSheet.create({
     letterSpacing: 1.2,
   },
   osnTcmPill: {
-    backgroundColor: '#FFFFFF',
+    backgroundColor: '#F3E8FF',
     paddingHorizontal: 6,
     paddingVertical: 3,
     borderRadius: 6,
   },
   osnTcmText: {
-    color: '#111827',
+    color: '#4C1D95',
     fontSize: 10,
     fontWeight: '900',
   },

@@ -972,7 +972,7 @@ export function buildLocalSchedule(referenceDate: Date = new Date()): MovieShowt
 }
 
 const EPG_CACHE_KEY = '@movies_guide_epg_cache_v4';
-const EPG_CACHE_TTL_MS = 6 * 60 * 60 * 1000; // 6 hours
+const EPG_CACHE_TTL_MS = 30 * 60 * 1000; // 30 minutes
 
 /**
  * Cloud EPG JSON generated automatically every 6 hours by GitHub Actions

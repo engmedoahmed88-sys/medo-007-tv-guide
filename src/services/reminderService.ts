@@ -23,16 +23,12 @@ async function ensureNotificationChannel(): Promise<void> {
       name: 'تذكيرات الأفلام',
       importance: Notifications.AndroidImportance.HIGH,
       vibrationPattern: [0, 250, 250, 250],
-      lightColor: '#E50914',
+      lightColor: '#FBBF24',
       sound: 'default',
     });
   }
 }
 
-/**
- * Loads saved reminders and automatically prunes expired showtimes
- * whose start time passed more than 3 hours ago.
- */
 export async function loadSavedReminders(): Promise<Record<string, SavedReminder>> {
   try {
     const raw = await AsyncStorage.getItem(STORAGE_KEY);
@@ -64,8 +60,9 @@ async function persistReminders(map: Record<string, SavedReminder>): Promise<voi
 }
 
 /**
- * Schedules a pure In-App & Local App Notification 15 minutes before the show starts.
- * Does NOT touch the device Calendar.
+ * Schedules DUAL App Notifications:
+ * 1) 15 minutes before the movie starts
+ * 2) Exactly when the movie starts ("Starts Now!")
  */
 export async function scheduleMovieReminder(
   show: MovieShowtime,
@@ -76,7 +73,7 @@ export async function scheduleMovieReminder(
   message: string;
 }> {
   const startDate = new Date(show.startTime);
-  const triggerDate = new Date(
+  const preTriggerDate = new Date(
     startDate.getTime() - REMIND_MINUTES_BEFORE * 60 * 1000
   );
   const now = new Date();
@@ -89,6 +86,7 @@ export async function scheduleMovieReminder(
   }
 
   let notificationId: string | undefined;
+  let startNotificationId: string | undefined;
 
   if (Platform.OS !== 'web') {
     const { status: existingStatus } = await Notifications.getPermissionsAsync();
@@ -106,22 +104,37 @@ export async function scheduleMovieReminder(
     }
 
     await ensureNotificationChannel();
-    const effectiveTrigger =
-      triggerDate.getTime() > now.getTime()
-        ? triggerDate
-        : new Date(now.getTime() + 5000);
+    const channelId = Platform.OS === 'android' ? 'movie-reminders' : undefined;
 
-    notificationId = await Notifications.scheduleNotificationAsync({
+    // 1) Pre-alert: 15 minutes before start (if still in the future)
+    if (preTriggerDate.getTime() > now.getTime() + 5000) {
+      notificationId = await Notifications.scheduleNotificationAsync({
+        content: {
+          title: `⏰ بعد ${REMIND_MINUTES_BEFORE} دقيقة على ${channel.name}`,
+          body: `${show.title} هيبدأ بعد ربع ساعة!`,
+          sound: true,
+          data: { showtimeId: show.id, channelId: channel.id, phase: 'pre' },
+        },
+        trigger: {
+          type: Notifications.SchedulableTriggerInputTypes.DATE,
+          date: preTriggerDate,
+          channelId,
+        },
+      });
+    }
+
+    // 2) Exact start-time alert
+    startNotificationId = await Notifications.scheduleNotificationAsync({
       content: {
-        title: `🎬 بعد ${REMIND_MINUTES_BEFORE} دقيقة على ${channel.name}`,
-        body: `${show.title} هيبدأ قريباً!`,
+        title: `🎬 يبدأ الآن على ${channel.name}`,
+        body: `${show.title} بدأ العرض الآن — مشاهدة ممتعة!`,
         sound: true,
-        data: { showtimeId: show.id, channelId: channel.id },
+        data: { showtimeId: show.id, channelId: channel.id, phase: 'start' },
       },
       trigger: {
         type: Notifications.SchedulableTriggerInputTypes.DATE,
-        date: effectiveTrigger,
-        channelId: Platform.OS === 'android' ? 'movie-reminders' : undefined,
+        date: startDate,
+        channelId,
       },
     });
   }
@@ -132,6 +145,7 @@ export async function scheduleMovieReminder(
     channelName: channel.name,
     startTime: show.startTime,
     notificationId,
+    startNotificationId,
     remindMinutesBefore: REMIND_MINUTES_BEFORE,
   };
 
@@ -142,7 +156,7 @@ export async function scheduleMovieReminder(
   return {
     ok: true,
     reminder,
-    message: `سيصلك إشعار من التطبيق قبل ${show.title} بـ ${REMIND_MINUTES_BEFORE} دقيقة على ${channel.name}.`,
+    message: `تم ضبط تنبيهين لـ ${show.title} على ${channel.name}: قبل العرض بـ 15 دقيقة وعند بداية الفيلم بالظبط!`,
   };
 }
 
@@ -151,11 +165,22 @@ export async function cancelMovieReminder(showtimeId: string): Promise<void> {
   const existing = current[showtimeId];
   if (!existing) return;
 
-  if (existing.notificationId && Platform.OS !== 'web') {
-    try {
-      await Notifications.cancelScheduledNotificationAsync(existing.notificationId);
-    } catch {
-      // Ignore if already fired or cancelled
+  if (Platform.OS !== 'web') {
+    if (existing.notificationId) {
+      try {
+        await Notifications.cancelScheduledNotificationAsync(existing.notificationId);
+      } catch {
+        // ignore
+      }
+    }
+    if (existing.startNotificationId) {
+      try {
+        await Notifications.cancelScheduledNotificationAsync(
+          existing.startNotificationId
+        );
+      } catch {
+        // ignore
+      }
     }
   }
 

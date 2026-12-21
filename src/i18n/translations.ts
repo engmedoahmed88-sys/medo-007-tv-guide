@@ -15,6 +15,19 @@ export interface Translations {
   allCategories: string;
   allChannels: string;
   premieresTitle: string;
+  startingSoonTitle: string;
+  nextRepeatTitle: string;
+  settingsTitle: string;
+  languageLabel: string;
+  appearanceLabel: string;
+  darkMode: string;
+  lightMode: string;
+  liveOnlyLabel: string;
+  liveOnlySub: string;
+  checkUpdateBtn: string;
+  upToDateMsg: string;
+  newUpdateAvailable: (ver: string) => string;
+  dualReminderBtn: string;
   liveNow: string;
   upNextLabel: string;
   noSourceAvailable: string;
@@ -122,6 +135,19 @@ export const TRANSLATIONS: Record<AppLanguage, Translations> = {
     allCategories: 'كل الفئات',
     allChannels: 'كل القنوات',
     premieresTitle: 'عروض أولى مميزة',
+    startingSoonTitle: 'يبدأ خلال 30 دقيقة',
+    nextRepeatTitle: 'موعد الإعادة القادمة',
+    settingsTitle: 'الإعدادات',
+    languageLabel: 'اللغة والاتجاه',
+    appearanceLabel: 'المظهر',
+    darkMode: 'داكن',
+    lightMode: 'فاتح',
+    liveOnlyLabel: 'القنوات الحية فقط',
+    liveOnlySub: 'إخفاء القنوات التي لا يتوفر لها جدول بث مباشر حالياً',
+    checkUpdateBtn: 'فحص التحديثات (V2.0.0)',
+    upToDateMsg: 'أنت على أحدث إصدار (V2.0.0) ✅',
+    newUpdateAvailable: (ver) => `يتوفر تحديث جديد (${ver}) — اضغط للتحميل`,
+    dualReminderBtn: 'تذكير (قبل 15 دقيقة + عند بداية الفيلم)',
     liveNow: 'يُعرض الآن',
     upNextLabel: 'القادم',
     noSourceAvailable: 'لا يوجد مصدر بث مباشر متاح حالياً',
@@ -230,6 +256,19 @@ export const TRANSLATIONS: Record<AppLanguage, Translations> = {
     allCategories: 'All Categories',
     allChannels: 'All Channels',
     premieresTitle: 'Featured Premieres',
+    startingSoonTitle: 'Starting Soon (< 30m)',
+    nextRepeatTitle: 'Next Repeat Airing',
+    settingsTitle: 'Settings',
+    languageLabel: 'Language & Direction',
+    appearanceLabel: 'Appearance',
+    darkMode: 'Dark',
+    lightMode: 'Light',
+    liveOnlyLabel: 'Live Channels Only',
+    liveOnlySub: 'Hide channels that currently have no live EPG feed',
+    checkUpdateBtn: 'Check for Updates (V2.0.0)',
+    upToDateMsg: 'You are on the latest version (V2.0.0) ✅',
+    newUpdateAvailable: (ver) => `Update ${ver} available — tap to download`,
+    dualReminderBtn: 'Remind (15m Before + At Start Time)',
     liveNow: 'LIVE NOW',
     upNextLabel: 'UP NEXT',
     noSourceAvailable: 'No live EPG source available',

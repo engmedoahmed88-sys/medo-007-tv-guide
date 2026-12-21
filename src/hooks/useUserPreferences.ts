@@ -11,6 +11,7 @@ const KEYS = {
   LANG: '@movies_guide_lang_v1',
   WATCHLIST: '@movies_guide_watchlist_v1',
   RECENTLY_VIEWED: '@movies_guide_recently_viewed_v1',
+  LIVE_ONLY: '@movies_guide_live_only_v1',
 };
 
 const MAX_RECENT = 10;
@@ -26,6 +27,7 @@ export function useUserPreferences() {
   const [favoriteChannelIds, setFavoriteChannelIds] = useState<string[]>([]);
   const [watchlistIds, setWatchlistIds] = useState<string[]>([]);
   const [recentlyViewedIds, setRecentlyViewedIds] = useState<string[]>([]);
+  const [liveOnly, setLiveOnly] = useState<boolean>(false);
 
   const isRTL = lang === 'ar';
 
@@ -42,13 +44,14 @@ export function useUserPreferences() {
     let mounted = true;
     (async () => {
       try {
-        const [cats, favs, mode, savedLang, wl, recent] = await Promise.all([
+        const [cats, favs, mode, savedLang, wl, recent, savedLiveOnly] = await Promise.all([
           AsyncStorage.getItem(KEYS.CATEGORIES),
           AsyncStorage.getItem(KEYS.FAVORITES),
           AsyncStorage.getItem(KEYS.THEME_MODE),
           AsyncStorage.getItem(KEYS.LANG),
           AsyncStorage.getItem(KEYS.WATCHLIST),
           AsyncStorage.getItem(KEYS.RECENTLY_VIEWED),
+          AsyncStorage.getItem(KEYS.LIVE_ONLY),
         ]);
         if (!mounted) return;
 
@@ -70,6 +73,7 @@ export function useUserPreferences() {
         }
         if (mode === 'light') setIsLightMode(true);
         if (savedLang === 'ar' || savedLang === 'en') setLang(savedLang);
+        if (savedLiveOnly === '1') setLiveOnly(true);
       } catch {
         // ignore corrupted storage
       }
@@ -91,6 +95,14 @@ export function useUserPreferences() {
     setIsLightMode((prev) => {
       const next = !prev;
       AsyncStorage.setItem(KEYS.THEME_MODE, next ? 'light' : 'dark');
+      return next;
+    });
+  }, []);
+
+  const toggleLiveOnly = useCallback(() => {
+    setLiveOnly((prev) => {
+      const next = !prev;
+      AsyncStorage.setItem(KEYS.LIVE_ONLY, next ? '1' : '0');
       return next;
     });
   }, []);
@@ -153,8 +165,10 @@ export function useUserPreferences() {
     favoriteChannelIds,
     watchlistIds,
     recentlyViewedIds,
+    liveOnly,
     toggleLanguage,
     toggleLightMode,
+    toggleLiveOnly,
     toggleFavoriteChannel,
     toggleWatchlist,
     recordRecentlyViewed,

@@ -467,6 +467,65 @@ def fetch_mbc3_xmltv() -> list:
     return results
 
 
+def enrich_with_tmdb(shows: list) -> None:
+    """Optional TMDB metadata enrichment (posters, real ratings, synopses) when TMDB_API_KEY env var is set."""
+    api_key = os.environ.get("TMDB_API_KEY", "").strip()
+    if not api_key:
+        return
+
+    cache = {}
+    unique_movies = []
+    seen = set()
+    for s in shows:
+        if s.get("category") != "movies":
+            continue
+        key = s["title"].strip().lower()
+        if key and key not in seen:
+            seen.add(key)
+            unique_movies.append(s["title"].strip())
+
+    def lookup(title: str):
+        try:
+            q = urllib.parse.quote(title)
+            url = f"https://api.themoviedb.org/3/search/movie?api_key={api_key}&query={q}&language=en-US&page=1"
+            req = urllib.request.Request(url, headers=HEADERS)
+            data = json.loads(urllib.request.urlopen(req, timeout=8).read().decode("utf-8"))
+            results = data.get("results") or []
+            if not results:
+                return title.lower(), None
+            top = results[0]
+            poster_path = top.get("poster_path")
+            return title.lower(), {
+                "posterUrl": f"https://image.tmdb.org/t/p/w342{poster_path}" if poster_path else None,
+                "rating": round(float(top.get("vote_average") or 7.5), 1),
+                "year": int((top.get("release_date") or "2024")[:4]) if (top.get("release_date") or "")[:4].isdigit() else None,
+                "overview": (top.get("overview") or "").strip(),
+            }
+        except Exception:
+            return title.lower(), None
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+        for k, meta in ex.map(lookup, unique_movies[:80]):
+            if meta:
+                cache[k] = meta
+
+    enriched = 0
+    for s in shows:
+        meta = cache.get(s["title"].strip().lower())
+        if not meta:
+            continue
+        if meta.get("posterUrl"):
+            s["posterUrl"] = meta["posterUrl"]
+        if meta.get("rating"):
+            s["rating"] = meta["rating"]
+        if meta.get("year"):
+            s["year"] = meta["year"]
+        if meta.get("overview"):
+            s["synopsis"] = meta["overview"]
+        enriched += 1
+    print(f"  [TMDB] Enriched {enriched} movie airings with real posters & ratings")
+
+
 def main():
     print("=== Fetching 100% Real Live EPG (bein.com + sat.tv + elCinema + XMLTV) ===")
     bein_shows = fetch_bein_epg()
@@ -484,6 +543,7 @@ def main():
     mbc3_shows = fetch_mbc3_xmltv()
 
     all_shows = bein_filtered + sattv_shows + elcinema_shows + mbc3_shows
+    enrich_with_tmdb(all_shows)
     all_shows.sort(key=lambda s: s["startTime"])
 
     unique_channels = sorted({s["channelId"] for s in all_shows})
