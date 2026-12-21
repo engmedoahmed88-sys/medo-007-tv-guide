@@ -57,11 +57,11 @@ export const SettingsModal: React.FC<SettingsModalProps> = ({
     url?: string;
   } | null>(null);
 
-  const cardBg = isLightMode ? '#FFFFFF' : theme.surface;
-  const subBg = isLightMode ? '#F1F5F9' : 'rgba(0,0,0,0.28)';
-  const borderCol = isLightMode ? '#E2E8F0' : theme.surfaceBorder;
+  const cardBg = isLightMode ? '#FFFFFF' : '#0A0A0A';
+  const subBg = isLightMode ? '#F1F5F9' : '#161616';
+  const borderCol = isLightMode ? '#E2E8F0' : '#27272A';
   const textPrimary = isLightMode ? '#0F172A' : '#FFFFFF';
-  const textMuted = isLightMode ? '#64748B' : '#94A3B8';
+  const textMuted = isLightMode ? '#475569' : '#D4D4D8';
 
   const handleCheckUpdate = async () => {
     setCheckingUpdate(true);

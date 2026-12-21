@@ -18,7 +18,7 @@ const MAX_RECENT = 10;
 
 export function useUserPreferences() {
   const [lang, setLang] = useState<AppLanguage>('ar');
-  const [isLightMode, setIsLightMode] = useState(false);
+  const [isLightMode, setIsLightMode] = useState(true);
   const [enabledCategories, setEnabledCategories] = useState<CategoryId[]>([
     'movies',
     'kids',
@@ -71,7 +71,8 @@ export function useUserPreferences() {
           const p = JSON.parse(recent) as string[];
           if (Array.isArray(p)) setRecentlyViewedIds(p);
         }
-        if (mode === 'light') setIsLightMode(true);
+        if (mode === 'dark') setIsLightMode(false);
+        else if (mode === 'light') setIsLightMode(true);
         if (savedLang === 'ar' || savedLang === 'en') setLang(savedLang);
         if (savedLiveOnly === '1') setLiveOnly(true);
       } catch {
