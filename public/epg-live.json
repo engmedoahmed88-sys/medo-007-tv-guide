@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T06:22:33.284524+00:00",
+  "lastUpdated": "2026-12-22T06:39:26.899480+00:00",
   "channelsLiveCount": 23,
   "channelsLive": [
     "aljazeera-doc",
@@ -31,27 +31,6 @@
       "id": "xmltv-mbc3-1",
       "channelId": "mbc3",
       "category": "kids",
-      "title": "Fantasy Patrol: The Chronicles الموس",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 7.9,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-21T18:22:00+00:00",
-      "endTime": "2026-12-21T18:29:00+00:00",
-      "synopsis": "S1 E23 تابعوا قصص الشخصيات الثانوية في فانتاسي باترول واكتشفوا جانبا منهم لم تروه من قبل!\\r\\r.",
-      "posterColor": "#9A3412",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "MBC 3 Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "xmltv-mbc3-2",
-      "channelId": "mbc3",
-      "category": "kids",
       "title": "سلاحف النينجا",
       "year": 2026,
       "genre": [
@@ -70,7 +49,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-3",
+      "id": "xmltv-mbc3-2",
       "channelId": "mbc3",
       "category": "kids",
       "title": "ايماجو",
@@ -91,7 +70,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-4",
+      "id": "xmltv-mbc3-3",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Codename X الموس",
@@ -112,7 +91,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-5",
+      "id": "xmltv-mbc3-4",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Codename X الموس",
@@ -133,7 +112,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-6",
+      "id": "xmltv-mbc3-5",
       "channelId": "mbc3",
       "category": "kids",
       "title": "ولد بنت كلب قطة جبنة موس",
@@ -154,7 +133,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-7",
+      "id": "xmltv-mbc3-6",
       "channelId": "mbc3",
       "category": "kids",
       "title": "ولد بنت كلب قطة جبنة موس",
@@ -175,7 +154,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-8",
+      "id": "xmltv-mbc3-7",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Messy Goes To OKIDO الموس",
@@ -196,7 +175,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-9",
+      "id": "xmltv-mbc3-8",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Coconut The Little Dragon موس",
@@ -217,7 +196,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-10",
+      "id": "xmltv-mbc3-9",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Coconut The Little Dragon موس",
@@ -238,7 +217,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-11",
+      "id": "xmltv-mbc3-10",
       "channelId": "mbc3",
       "category": "kids",
       "title": "كابتن أتوميك موس",
@@ -259,7 +238,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-12",
+      "id": "xmltv-mbc3-11",
       "channelId": "mbc3",
       "category": "kids",
       "title": "كابتن أتوميك موس",
@@ -280,7 +259,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-13",
+      "id": "xmltv-mbc3-12",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Fantasy Patrol: The Chronicles الموس",
@@ -322,7 +301,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-14",
+      "id": "xmltv-mbc3-13",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Fantasy Patrol: The Chronicles الموس",
@@ -343,7 +322,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-15",
+      "id": "xmltv-mbc3-14",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Fantasy Patrol: The Chronicles الموس",
@@ -364,7 +343,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-16",
+      "id": "xmltv-mbc3-15",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Fantasy Patrol: The Chronicles الموس",
@@ -385,7 +364,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-17",
+      "id": "xmltv-mbc3-16",
       "channelId": "mbc3",
       "category": "kids",
       "title": "سلاحف النينجا",
@@ -427,7 +406,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-18",
+      "id": "xmltv-mbc3-17",
       "channelId": "mbc3",
       "category": "kids",
       "title": "ايماجو",
@@ -511,7 +490,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-19",
+      "id": "xmltv-mbc3-18",
       "channelId": "mbc3",
       "category": "kids",
       "title": "إيانو موس",
@@ -574,7 +553,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-20",
+      "id": "xmltv-mbc3-19",
       "channelId": "mbc3",
       "category": "kids",
       "title": "ولد بنت كلب قطة جبنة موس",
@@ -700,7 +679,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-21",
+      "id": "xmltv-mbc3-20",
       "channelId": "mbc3",
       "category": "kids",
       "title": "ولد بنت كلب قطة جبنة موس",
@@ -805,7 +784,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-22",
+      "id": "xmltv-mbc3-21",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Messy Goes To OKIDO الموس",
@@ -1057,7 +1036,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-23",
+      "id": "xmltv-mbc3-22",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Coconut The Little Dragon موس",
@@ -1120,7 +1099,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-24",
+      "id": "xmltv-mbc3-23",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Coconut The Little Dragon موس",
@@ -1246,7 +1225,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-25",
+      "id": "xmltv-mbc3-24",
       "channelId": "mbc3",
       "category": "kids",
       "title": "كابتن أتوميك موس",
@@ -1330,7 +1309,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-26",
+      "id": "xmltv-mbc3-25",
       "channelId": "mbc3",
       "category": "kids",
       "title": "كابتن أتوميك موس",
@@ -1414,7 +1393,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-27",
+      "id": "xmltv-mbc3-26",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Fantasy Patrol: The Chronicles الموس",
@@ -1540,7 +1519,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-28",
+      "id": "xmltv-mbc3-27",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Fantasy Patrol: The Chronicles الموس",
@@ -1561,7 +1540,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-29",
+      "id": "xmltv-mbc3-28",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Fantasy Patrol: The Chronicles الموس",
@@ -1645,7 +1624,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-30",
+      "id": "xmltv-mbc3-29",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Fantasy Patrol: The Chronicles الموس",
@@ -1708,7 +1687,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-31",
+      "id": "xmltv-mbc3-30",
       "channelId": "mbc3",
       "category": "kids",
       "title": "سلاحف النينجا",
@@ -1876,7 +1855,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-32",
+      "id": "xmltv-mbc3-31",
       "channelId": "mbc3",
       "category": "kids",
       "title": "ايماجو",
@@ -2107,7 +2086,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-33",
+      "id": "xmltv-mbc3-32",
       "channelId": "mbc3",
       "category": "kids",
       "title": "إيانو موس",
@@ -2275,7 +2254,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-34",
+      "id": "xmltv-mbc3-33",
       "channelId": "mbc3",
       "category": "kids",
       "title": "الأرانب الشجاعة موس",
@@ -2422,7 +2401,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-35",
+      "id": "xmltv-mbc3-34",
       "channelId": "mbc3",
       "category": "kids",
       "title": "الأرانب الشجاعة موس",
@@ -2485,7 +2464,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-36",
+      "id": "xmltv-mbc3-35",
       "channelId": "mbc3",
       "category": "kids",
       "title": "الأرانب الشجاعة موس",
@@ -2506,7 +2485,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-37",
+      "id": "xmltv-mbc3-36",
       "channelId": "mbc3",
       "category": "kids",
       "title": "الأرانب الشجاعة موس",
@@ -2611,7 +2590,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-38",
+      "id": "xmltv-mbc3-37",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Pocoyo موس",
@@ -2653,7 +2632,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-39",
+      "id": "xmltv-mbc3-38",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Pocoyo موس",
@@ -2737,7 +2716,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "xmltv-mbc3-40",
+      "id": "xmltv-mbc3-39",
       "channelId": "mbc3",
       "category": "kids",
       "title": "Pocoyo موس",
@@ -2797,6 +2776,27 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "xmltv-mbc3-40",
+      "channelId": "mbc3",
+      "category": "kids",
+      "title": "Pocoyo موس",
+      "year": 2026,
+      "genre": [
+        "أطفال"
+      ],
+      "rating": 7.9,
+      "ageRating": "G",
+      "durationMinutes": 15,
+      "startTime": "2026-12-22T04:53:00+00:00",
+      "endTime": "2026-12-22T05:00:00+00:00",
+      "synopsis": "S2 E32 ادخلوا إلى العالم اللامحدود لبوكويو، وهو صبي صغير فضولي يرتدي ملابس زرقاء! مع أصدقائه باتو وإيلي ولولا وسليبي بيرد، كل يوم هو رحلة ممتعة.",
+      "posterColor": "#9A3412",
+      "posterAccent": "#FACC15",
+      "cast": [],
+      "director": "MBC 3 Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -3493,27 +3493,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-0",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "Contagion",
-      "year": 2011,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 105,
-      "startTime": "2026-12-22T06:15:00+02:00",
-      "endTime": "2026-12-22T08:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:15  AM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d0-28",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -3661,48 +3640,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-0",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "The Artist",
-      "year": 2011,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 105,
-      "startTime": "2026-12-22T06:35:00+02:00",
-      "endTime": "2026-12-22T08:20:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:35  AM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-0",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "The Nut Job 2: Nutty by Nature",
-      "year": 2017,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-22T06:35:00+02:00",
-      "endTime": "2026-12-22T08:05:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:35  AM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-baraem-d0-10",
       "channelId": "baraem",
       "category": "kids",
@@ -3721,27 +3658,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-0",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Legend of the Lost Locket",
-      "year": 2024,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-22T06:40:00+02:00",
-      "endTime": "2026-12-22T08:10:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:40  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -3968,7 +3884,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T07:00:00+02:00",
       "endTime": "2026-12-22T09:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:00  AM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -3989,7 +3905,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T07:00:00+02:00",
       "endTime": "2026-12-22T09:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:00  AM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -4514,7 +4430,7 @@
       "durationMinutes": 105,
       "startTime": "2026-12-22T07:50:00+02:00",
       "endTime": "2026-12-22T09:35:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:50  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:50  AM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -4627,27 +4543,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-1",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "Austin Powers in Goldmember",
-      "year": 2002,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-22T08:00:00+02:00",
-      "endTime": "2026-12-22T09:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  AM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "elc-rotana-classic-0",
       "channelId": "rotana-classic",
       "category": "movies",
@@ -4661,7 +4556,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T08:00:00+02:00",
       "endTime": "2026-12-22T10:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  AM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
       "cast": [],
@@ -4729,27 +4624,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-1",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Romance Me in the Wilderness",
-      "year": 2026,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-22T08:10:00+02:00",
-      "endTime": "2026-12-22T09:40:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:10  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -4855,27 +4729,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-1",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "The Prestige",
-      "year": 2006,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 130,
-      "startTime": "2026-12-22T08:20:00+02:00",
-      "endTime": "2026-12-22T10:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:20  AM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -5207,7 +5060,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T09:00:00+02:00",
       "endTime": "2026-12-22T11:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:00  AM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -5228,7 +5081,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T09:00:00+02:00",
       "endTime": "2026-12-22T11:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:00  AM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -5551,27 +5404,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-2",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "Green Lantern",
-      "year": 2011,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-22T09:30:00+02:00",
-      "endTime": "2026-12-22T11:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:30  AM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-bein-movies-2-d0-6",
       "channelId": "bein-movies-2",
       "category": "movies",
@@ -5627,7 +5459,7 @@
       "durationMinutes": 100,
       "startTime": "2026-12-22T09:35:00+02:00",
       "endTime": "2026-12-22T11:15:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:35  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:35  AM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -5674,27 +5506,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-2",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "The Matrix Resurrections",
-      "year": 2021,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 145,
-      "startTime": "2026-12-22T09:40:00+02:00",
-      "endTime": "2026-12-22T12:05:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:40  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -5942,7 +5753,7 @@
       "durationMinutes": 150,
       "startTime": "2026-12-22T10:00:00+02:00",
       "endTime": "2026-12-22T12:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  AM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
       "cast": [],
@@ -6199,27 +6010,6 @@
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-2",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "The Winning Season",
-      "year": 2009,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 105,
-      "startTime": "2026-12-22T10:30:00+02:00",
-      "endTime": "2026-12-22T12:15:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:30  AM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -6488,7 +6278,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T11:00:00+02:00",
       "endTime": "2026-12-22T13:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:00  AM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -6509,7 +6299,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T11:00:00+02:00",
       "endTime": "2026-12-22T13:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:00  AM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -6677,7 +6467,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T11:15:00+02:00",
       "endTime": "2026-12-22T13:15:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:15  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:15  AM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -6850,27 +6640,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-3",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "Catwoman",
-      "year": 2004,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-22T11:30:00+02:00",
-      "endTime": "2026-12-22T13:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:30  AM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -7189,27 +6958,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-3",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "A Little Park Music",
-      "year": 2026,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 85,
-      "startTime": "2026-12-22T12:05:00+02:00",
-      "endTime": "2026-12-22T13:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:05  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d0-66",
       "channelId": "cartoonito",
       "category": "kids",
@@ -7312,27 +7060,6 @@
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-3",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Hachi: A Dog's Tale",
-      "year": 2009,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-22T12:15:00+02:00",
-      "endTime": "2026-12-22T13:50:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:15  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -7706,7 +7433,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T13:00:00+02:00",
       "endTime": "2026-12-22T15:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:00  AM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -7727,7 +7454,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T13:00:00+02:00",
       "endTime": "2026-12-22T15:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:00  AM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -7748,7 +7475,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T13:00:00+02:00",
       "endTime": "2026-12-22T15:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:00  AM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
       "cast": [],
@@ -7916,7 +7643,7 @@
       "durationMinutes": 90,
       "startTime": "2026-12-22T13:15:00+02:00",
       "endTime": "2026-12-22T14:45:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:15  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:15  AM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -8092,48 +7819,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-4",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "The Wedding Singer",
-      "year": 1998,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-22T13:30:00+02:00",
-      "endTime": "2026-12-22T15:05:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:30  PM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-4",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Two for Tee",
-      "year": 2026,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-22T13:30:00+02:00",
-      "endTime": "2026-12-22T15:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:30  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d0-72",
       "channelId": "cartoonito",
       "category": "kids",
@@ -8257,27 +7942,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-4",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Interstellar",
-      "year": 2014,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 170,
-      "startTime": "2026-12-22T13:50:00+02:00",
-      "endTime": "2026-12-22T16:40:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:50  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -8777,7 +8441,7 @@
       "durationMinutes": 100,
       "startTime": "2026-12-22T14:45:00+02:00",
       "endTime": "2026-12-22T16:25:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:45  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:45  AM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -8974,27 +8638,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-5",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "In the Heights",
-      "year": 2021,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 145,
-      "startTime": "2026-12-22T15:00:00+02:00",
-      "endTime": "2026-12-22T17:25:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "elc-rotana-cinema-eg-4",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
@@ -9008,7 +8651,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T15:00:00+02:00",
       "endTime": "2026-12-22T17:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  AM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -9029,7 +8672,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T15:00:00+02:00",
       "endTime": "2026-12-22T17:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  AM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -9050,7 +8693,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T15:00:00+02:00",
       "endTime": "2026-12-22T17:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  AM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
       "cast": [],
@@ -9118,27 +8761,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-5",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "Charlie's Angels: Full Throttle",
-      "year": 2003,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 115,
-      "startTime": "2026-12-22T15:05:00+02:00",
-      "endTime": "2026-12-22T17:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:05  PM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -9848,7 +9470,7 @@
       "durationMinutes": 110,
       "startTime": "2026-12-22T16:25:00+02:00",
       "endTime": "2026-12-22T18:15:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:25  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:25  AM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -9979,27 +9601,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-5",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Ghosts of Girlfriends Past",
-      "year": 2009,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 105,
-      "startTime": "2026-12-22T16:40:00+02:00",
-      "endTime": "2026-12-22T18:25:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:40  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -10213,48 +9814,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-6",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "Fast Five",
-      "year": 2011,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-22T17:00:00+02:00",
-      "endTime": "2026-12-22T19:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  PM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-1",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Harry Potter and the Deathly Hallows: Part 2",
-      "year": 2011,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 125,
-      "startTime": "2026-12-22T17:00:00+02:00",
-      "endTime": "2026-12-22T19:05:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "elc-rotana-cinema-eg-5",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
@@ -10268,7 +9827,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T17:00:00+02:00",
       "endTime": "2026-12-22T19:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -10289,7 +9848,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T17:00:00+02:00",
       "endTime": "2026-12-22T19:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -10310,7 +9869,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T17:00:00+02:00",
       "endTime": "2026-12-22T19:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
       "cast": [],
@@ -10525,27 +10084,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-6",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Dune",
-      "year": 2021,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 155,
-      "startTime": "2026-12-22T17:25:00+02:00",
-      "endTime": "2026-12-22T20:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:25  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -11108,7 +10646,7 @@
       "durationMinutes": 105,
       "startTime": "2026-12-22T18:15:00+02:00",
       "endTime": "2026-12-22T20:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:15  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:15  AM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -11197,27 +10735,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-6",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Lay the Favorite",
-      "year": 2012,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-22T18:25:00+02:00",
-      "endTime": "2026-12-22T20:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:25  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -11528,7 +11045,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T19:00:00+02:00",
       "endTime": "2026-12-22T21:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:00  PM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -11549,7 +11066,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T19:00:00+02:00",
       "endTime": "2026-12-22T21:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:00  PM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -11638,27 +11155,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-2",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "The Croods",
-      "year": 2013,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-22T19:05:00+02:00",
-      "endTime": "2026-12-22T20:40:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:05  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -11893,27 +11389,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-7",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "Fast & Furious 6",
-      "year": 2013,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-22T19:30:00+02:00",
-      "endTime": "2026-12-22T21:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:30  PM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "elc-rotana-classic-5",
       "channelId": "rotana-classic",
       "category": "movies",
@@ -11927,7 +11402,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T19:30:00+02:00",
       "endTime": "2026-12-22T21:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:30  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:30  PM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
       "cast": [],
@@ -12208,27 +11683,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-7",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Weapons",
-      "year": 2025,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 125,
-      "startTime": "2026-12-22T20:00:00+02:00",
-      "endTime": "2026-12-22T22:05:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "elc-osn-action-7",
       "channelId": "osn-action",
       "category": "movies",
@@ -12242,30 +11696,9 @@
       "durationMinutes": 95,
       "startTime": "2026-12-22T20:00:00+02:00",
       "endTime": "2026-12-22T21:35:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-7",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Amélie / Le Fabuleux Destin d'Amélie Poulain",
-      "year": 2001,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-22T20:00:00+02:00",
-      "endTime": "2026-12-22T22:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -12607,27 +12040,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-3",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "The Prince of Egypt",
-      "year": 1998,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-22T20:40:00+02:00",
-      "endTime": "2026-12-22T22:15:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:40  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d0-99",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -12746,7 +12158,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T21:00:00+02:00",
       "endTime": "2026-12-22T23:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:00  PM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -12767,7 +12179,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T21:00:00+02:00",
       "endTime": "2026-12-22T23:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:00  PM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -13124,7 +12536,7 @@
       "durationMinutes": 135,
       "startTime": "2026-12-22T21:35:00+02:00",
       "endTime": "2026-12-22T23:50:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:35  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:35  PM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -13384,48 +12796,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-8",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "The Equalizer",
-      "year": 2014,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 125,
-      "startTime": "2026-12-22T22:00:00+02:00",
-      "endTime": "2026-12-23T00:05:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  PM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-8",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Almost Christmas",
-      "year": 2016,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 110,
-      "startTime": "2026-12-22T22:00:00+02:00",
-      "endTime": "2026-12-22T23:50:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-bein-movies-2-d0-12",
       "channelId": "bein-movies-2",
       "category": "movies",
@@ -13510,27 +12880,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-8",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Wuthering Heights",
-      "year": 2026,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 135,
-      "startTime": "2026-12-22T22:05:00+02:00",
-      "endTime": "2026-12-23T00:20:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:05  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d0-116",
       "channelId": "cartoonito",
       "category": "kids",
@@ -13591,27 +12940,6 @@
       "posterAccent": "#FFFFFF",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-4",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Fantastic Mr. Fox",
-      "year": 2009,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 85,
-      "startTime": "2026-12-22T22:15:00+02:00",
-      "endTime": "2026-12-22T23:40:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:15  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -14027,7 +13355,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T23:00:00+02:00",
       "endTime": "2026-12-23T01:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:00  PM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -14048,7 +13376,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-22T23:00:00+02:00",
       "endTime": "2026-12-23T01:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:00  PM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -14069,7 +13397,7 @@
       "durationMinutes": 150,
       "startTime": "2026-12-22T23:00:00+02:00",
       "endTime": "2026-12-23T01:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:00  PM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
       "cast": [],
@@ -14308,27 +13636,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-5",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Fantastic Beasts and Where to Find Them",
-      "year": 2016,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 130,
-      "startTime": "2026-12-22T23:40:00+02:00",
-      "endTime": "2026-12-23T01:50:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:40  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-bein-movies-4-d0-15",
       "channelId": "bein-movies-4",
       "category": "movies",
@@ -14426,30 +13733,9 @@
       "durationMinutes": 130,
       "startTime": "2026-12-22T23:50:00+02:00",
       "endTime": "2026-12-23T02:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:50  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:50  PM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-9",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "The Piano",
-      "year": 1993,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 130,
-      "startTime": "2026-12-22T23:50:00+02:00",
-      "endTime": "2026-12-23T02:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:50  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -14641,48 +13927,6 @@
       "posterAccent": "#FFFFFF",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-9",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "Mile 22",
-      "year": 2018,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 100,
-      "startTime": "2026-12-23T00:20:00+02:00",
-      "endTime": "2026-12-23T02:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:20  AM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-9",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "May December",
-      "year": 2023,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 115,
-      "startTime": "2026-12-23T00:20:00+02:00",
-      "endTime": "2026-12-23T02:15:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:20  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -15035,7 +14279,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T01:00:00+02:00",
       "endTime": "2026-12-23T03:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:00  PM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -15337,27 +14581,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-6",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Enchantimals: Finding Home",
-      "year": 2017,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 70,
-      "startTime": "2026-12-23T01:50:00+02:00",
-      "endTime": "2026-12-23T03:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:50  AM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-star-action-d1-2",
       "channelId": "star-action",
       "category": "movies",
@@ -15455,30 +14678,9 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T02:00:00+02:00",
       "endTime": "2026-12-23T04:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:00  PM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-10",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Amélie / Le Fabuleux Destin d'Amélie Poulain",
-      "year": 2001,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 125,
-      "startTime": "2026-12-23T02:00:00+02:00",
-      "endTime": "2026-12-23T04:05:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:00  AM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -15565,27 +14767,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-10",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Weapons",
-      "year": 2025,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 130,
-      "startTime": "2026-12-23T02:15:00+02:00",
-      "endTime": "2026-12-23T04:25:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:15  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -15946,27 +15127,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-7",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Harry Potter and the Philosopher's Stone",
-      "year": 2001,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 150,
-      "startTime": "2026-12-23T03:00:00+02:00",
-      "endTime": "2026-12-23T05:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  AM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "elc-rotana-cinema-eg-9",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
@@ -15980,7 +15140,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T03:00:00+02:00",
       "endTime": "2026-12-23T05:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -16001,7 +15161,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T03:00:00+02:00",
       "endTime": "2026-12-23T05:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -16022,7 +15182,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T03:00:00+02:00",
       "endTime": "2026-12-23T05:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
       "cast": [],
@@ -16505,7 +15665,7 @@
       "durationMinutes": 105,
       "startTime": "2026-12-23T04:00:00+02:00",
       "endTime": "2026-12-23T05:45:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:00  PM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -16552,27 +15712,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-11",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "The Artist",
-      "year": 2011,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 100,
-      "startTime": "2026-12-23T04:05:00+02:00",
-      "endTime": "2026-12-23T05:45:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:05  AM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -16681,27 +15820,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-11",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "The Matrix Resurrections",
-      "year": 2021,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 145,
-      "startTime": "2026-12-23T04:25:00+02:00",
-      "endTime": "2026-12-23T06:50:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:25  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d1-23",
       "channelId": "cartoonito",
       "category": "kids",
@@ -16783,27 +15901,6 @@
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-10",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "Looper",
-      "year": 2012,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-23T04:30:00+02:00",
-      "endTime": "2026-12-23T06:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:30  AM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -17051,7 +16148,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T05:00:00+02:00",
       "endTime": "2026-12-23T07:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  PM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -17072,7 +16169,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T05:00:00+02:00",
       "endTime": "2026-12-23T07:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  PM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -17093,7 +16190,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T05:00:00+02:00",
       "endTime": "2026-12-23T07:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  PM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
       "cast": [],
@@ -17353,27 +16450,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-8",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Harry Potter and the Chamber of Secrets",
-      "year": 2002,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 155,
-      "startTime": "2026-12-23T05:30:00+02:00",
-      "endTime": "2026-12-23T08:05:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:30  AM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d1-30",
       "channelId": "cartoonito",
       "category": "kids",
@@ -17492,30 +16568,9 @@
       "durationMinutes": 90,
       "startTime": "2026-12-23T05:45:00+02:00",
       "endTime": "2026-12-23T07:15:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:45  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:45  PM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-12",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Interstellar",
-      "year": 2014,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 165,
-      "startTime": "2026-12-23T05:45:00+02:00",
-      "endTime": "2026-12-23T08:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:45  AM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -17857,6 +16912,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-mbc2-0",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Contagion",
+      "year": 2011,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 105,
+      "startTime": "2026-12-23T06:15:00+02:00",
+      "endTime": "2026-12-23T08:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:15  PM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-bein-movies-2-d1-4",
       "channelId": "bein-movies-2",
       "category": "movies",
@@ -17941,27 +17017,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-11",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "Catwoman",
-      "year": 2004,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-23T06:30:00+02:00",
-      "endTime": "2026-12-23T08:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:30  AM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d1-37",
       "channelId": "cartoonito",
       "category": "kids",
@@ -18004,6 +17059,48 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-hollywood-0",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "The Artist",
+      "year": 2011,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 105,
+      "startTime": "2026-12-23T06:35:00+02:00",
+      "endTime": "2026-12-23T08:20:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:35  PM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-family-0",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "The Nut Job 2: Nutty by Nature",
+      "year": 2017,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-23T06:35:00+02:00",
+      "endTime": "2026-12-23T08:05:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:35  PM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-baraem-d1-10",
       "channelId": "baraem",
       "category": "kids",
@@ -18022,6 +17119,27 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-0",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Legend of the Lost Locket",
+      "year": 2024,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-23T06:40:00+02:00",
+      "endTime": "2026-12-23T08:10:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:40  PM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -18127,27 +17245,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-12",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Mountainhead",
-      "year": 2025,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 110,
-      "startTime": "2026-12-23T06:50:00+02:00",
-      "endTime": "2026-12-23T08:40:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:50  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -18290,7 +17387,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T07:00:00+02:00",
       "endTime": "2026-12-23T09:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:00  AM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -18311,7 +17408,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T07:00:00+02:00",
       "endTime": "2026-12-23T09:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:00  AM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -18437,7 +17534,7 @@
       "durationMinutes": 100,
       "startTime": "2026-12-23T07:15:00+02:00",
       "endTime": "2026-12-23T08:55:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:15  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:15  AM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -18970,6 +18067,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-mbc2-1",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Austin Powers in Goldmember",
+      "year": 2002,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-23T08:00:00+02:00",
+      "endTime": "2026-12-23T09:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  AM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "elc-rotana-classic-9",
       "channelId": "rotana-classic",
       "category": "movies",
@@ -18983,7 +18101,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T08:00:00+02:00",
       "endTime": "2026-12-23T10:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  AM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
       "cast": [],
@@ -19117,6 +18235,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-premiere-1",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Romance Me in the Wilderness",
+      "year": 2026,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-23T08:10:00+02:00",
+      "endTime": "2026-12-23T09:40:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:10  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-cartoonito-d1-47",
       "channelId": "cartoonito",
       "category": "kids",
@@ -19201,6 +18340,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-hollywood-1",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "The Prestige",
+      "year": 2006,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 130,
+      "startTime": "2026-12-23T08:20:00+02:00",
+      "endTime": "2026-12-23T10:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:20  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-baraem-d1-23",
       "channelId": "baraem",
       "category": "kids",
@@ -19240,48 +18400,6 @@
       "posterAccent": "#F59E0B",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-12",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "Fast & Furious 6",
-      "year": 2013,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-23T08:30:00+02:00",
-      "endTime": "2026-12-23T10:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:30  AM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-13",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "King Richard",
-      "year": 2021,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 140,
-      "startTime": "2026-12-23T08:30:00+02:00",
-      "endTime": "2026-12-23T10:50:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:30  AM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -19345,27 +18463,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-13",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Two for Tee",
-      "year": 2026,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-23T08:40:00+02:00",
-      "endTime": "2026-12-23T10:10:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:40  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -19466,7 +18563,7 @@
       "durationMinutes": 230,
       "startTime": "2026-12-23T08:55:00+02:00",
       "endTime": "2026-12-23T12:45:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:55  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:55  AM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -19550,7 +18647,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T09:00:00+02:00",
       "endTime": "2026-12-23T11:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:00  AM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -19571,7 +18668,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T09:00:00+02:00",
       "endTime": "2026-12-23T11:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:00  AM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -19936,6 +19033,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-mbc2-2",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Green Lantern",
+      "year": 2011,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-23T09:30:00+02:00",
+      "endTime": "2026-12-23T11:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:30  AM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-bein-movies-4-d1-6",
       "channelId": "bein-movies-4",
       "category": "movies",
@@ -20059,6 +19177,27 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-2",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "The Matrix Resurrections",
+      "year": 2021,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 145,
+      "startTime": "2026-12-23T09:40:00+02:00",
+      "endTime": "2026-12-23T12:05:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:40  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -20306,7 +19445,7 @@
       "durationMinutes": 150,
       "startTime": "2026-12-23T10:00:00+02:00",
       "endTime": "2026-12-23T12:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  AM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
       "cast": [],
@@ -20416,27 +19555,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-14",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Dune",
-      "year": 2021,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 155,
-      "startTime": "2026-12-23T10:10:00+02:00",
-      "endTime": "2026-12-23T12:45:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:10  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -20608,6 +19726,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-hollywood-2",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "The Winning Season",
+      "year": 2009,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 105,
+      "startTime": "2026-12-23T10:30:00+02:00",
+      "endTime": "2026-12-23T12:15:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:30  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-discovery-osn-d1-13",
       "channelId": "discovery-osn",
       "category": "documentaries",
@@ -20689,27 +19828,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-14",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Dear John",
-      "year": 2010,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 110,
-      "startTime": "2026-12-23T10:50:00+02:00",
-      "endTime": "2026-12-23T12:40:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:50  AM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -20797,27 +19915,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-13",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "Fast Five",
-      "year": 2011,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-23T11:00:00+02:00",
-      "endTime": "2026-12-23T13:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:00  AM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "elc-rotana-cinema-eg-13",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
@@ -20831,7 +19928,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T11:00:00+02:00",
       "endTime": "2026-12-23T13:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:00  AM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -20852,7 +19949,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T11:00:00+02:00",
       "endTime": "2026-12-23T13:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:00  AM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -21196,6 +20293,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-mbc2-3",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Catwoman",
+      "year": 2004,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-23T11:30:00+02:00",
+      "endTime": "2026-12-23T13:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:30  AM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-cartoonito-d1-64",
       "channelId": "cartoonito",
       "category": "kids",
@@ -21469,6 +20587,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-premiere-3",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "A Little Park Music",
+      "year": 2026,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 85,
+      "startTime": "2026-12-23T12:05:00+02:00",
+      "endTime": "2026-12-23T13:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:05  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-star-action-d1-8",
       "channelId": "star-action",
       "category": "movies",
@@ -21592,6 +20731,27 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-3",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Hachi: A Dog's Tale",
+      "year": 2009,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 95,
+      "startTime": "2026-12-23T12:15:00+02:00",
+      "endTime": "2026-12-23T13:50:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:15  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -21784,27 +20944,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-15",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Ghosts of Girlfriends Past",
-      "year": 2009,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 100,
-      "startTime": "2026-12-23T12:40:00+02:00",
-      "endTime": "2026-12-23T14:20:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:40  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d1-60",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -21889,27 +21028,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-15",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "I'll Be Seeing You",
-      "year": 2026,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 85,
-      "startTime": "2026-12-23T12:45:00+02:00",
-      "endTime": "2026-12-23T14:10:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:45  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "elc-osn-action-15",
       "channelId": "osn-action",
       "category": "movies",
@@ -21923,7 +21041,7 @@
       "durationMinutes": 115,
       "startTime": "2026-12-23T12:45:00+02:00",
       "endTime": "2026-12-23T14:40:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:45  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:45  AM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -22049,7 +21167,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T13:00:00+02:00",
       "endTime": "2026-12-23T15:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:00  AM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -22070,7 +21188,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T13:00:00+02:00",
       "endTime": "2026-12-23T15:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:00  AM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -22091,7 +21209,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T13:00:00+02:00",
       "endTime": "2026-12-23T15:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:00  AM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
       "cast": [],
@@ -22393,22 +21511,43 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-14",
+      "id": "elc-mbc2-4",
       "channelId": "mbc2",
       "category": "movies",
-      "title": "The Butterfly Effect",
-      "year": 2004,
+      "title": "The Wedding Singer",
+      "year": 1998,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 120,
+      "durationMinutes": 95,
       "startTime": "2026-12-23T13:30:00+02:00",
-      "endTime": "2026-12-23T15:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:30  PM).",
+      "endTime": "2026-12-23T15:05:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:30  AM).",
       "posterColor": "#1E293B",
       "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-4",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Two for Tee",
+      "year": 2026,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-23T13:30:00+02:00",
+      "endTime": "2026-12-23T15:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:30  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -22579,6 +21718,27 @@
       "posterAccent": "#FFFFFF",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-4",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Interstellar",
+      "year": 2014,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 170,
+      "startTime": "2026-12-23T13:50:00+02:00",
+      "endTime": "2026-12-23T16:40:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:50  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -22771,27 +21931,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-16",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Godzilla vs. Kong",
-      "year": 2021,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 115,
-      "startTime": "2026-12-23T14:10:00+02:00",
-      "endTime": "2026-12-23T16:05:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:10  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-bein-movies-3-d1-9",
       "channelId": "bein-movies-3",
       "category": "movies",
@@ -22852,27 +21991,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-16",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Chéri",
-      "year": 2009,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-23T14:20:00+02:00",
-      "endTime": "2026-12-23T15:55:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:20  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -23036,7 +22154,7 @@
       "durationMinutes": 105,
       "startTime": "2026-12-23T14:40:00+02:00",
       "endTime": "2026-12-23T16:25:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:40  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:40  AM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -23275,6 +22393,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-premiere-5",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "In the Heights",
+      "year": 2021,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 145,
+      "startTime": "2026-12-23T15:00:00+02:00",
+      "endTime": "2026-12-23T17:25:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "elc-rotana-cinema-eg-15",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
@@ -23288,7 +22427,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T15:00:00+02:00",
       "endTime": "2026-12-23T17:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  AM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -23309,7 +22448,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T15:00:00+02:00",
       "endTime": "2026-12-23T17:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  AM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -23330,7 +22469,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T15:00:00+02:00",
       "endTime": "2026-12-23T17:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  AM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
       "cast": [],
@@ -23419,6 +22558,27 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-5",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Charlie's Angels: Full Throttle",
+      "year": 2003,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 115,
+      "startTime": "2026-12-23T15:05:00+02:00",
+      "endTime": "2026-12-23T17:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:05  AM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -23842,27 +23002,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-17",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Grudge Match",
-      "year": 2013,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 115,
-      "startTime": "2026-12-23T15:55:00+02:00",
-      "endTime": "2026-12-23T17:50:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:55  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d1-84",
       "channelId": "cartoonito",
       "category": "kids",
@@ -23968,27 +23107,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-15",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "The Golden Compass",
-      "year": 2007,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-23T16:00:00+02:00",
-      "endTime": "2026-12-23T18:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:00  PM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-discovery-osn-d1-20",
       "channelId": "discovery-osn",
       "category": "documentaries",
@@ -24049,27 +23167,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-17",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Mortal Kombat",
-      "year": 2021,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 110,
-      "startTime": "2026-12-23T16:05:00+02:00",
-      "endTime": "2026-12-23T17:55:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:05  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -24212,7 +23309,7 @@
       "durationMinutes": 105,
       "startTime": "2026-12-23T16:25:00+02:00",
       "endTime": "2026-12-23T18:10:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:25  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:25  AM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -24343,6 +23440,27 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-5",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Ghosts of Girlfriends Past",
+      "year": 2009,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 105,
+      "startTime": "2026-12-23T16:40:00+02:00",
+      "endTime": "2026-12-23T18:25:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:40  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -24577,20 +23695,41 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-9",
-      "channelId": "osn-family",
+      "id": "elc-mbc2-6",
+      "channelId": "mbc2",
       "category": "movies",
-      "title": "Charlie and the Chocolate Factory",
-      "year": 2005,
+      "title": "Fast Five",
+      "year": 2011,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 115,
+      "durationMinutes": 120,
       "startTime": "2026-12-23T17:00:00+02:00",
-      "endTime": "2026-12-23T18:55:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  PM).",
+      "endTime": "2026-12-23T19:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-family-1",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "Harry Potter and the Deathly Hallows: Part 2",
+      "year": 2011,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 125,
+      "startTime": "2026-12-23T17:00:00+02:00",
+      "endTime": "2026-12-23T19:05:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
       "posterColor": "#4C1D95",
       "posterAccent": "#FB7185",
       "cast": [],
@@ -24611,7 +23750,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T17:00:00+02:00",
       "endTime": "2026-12-23T19:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -24632,7 +23771,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T17:00:00+02:00",
       "endTime": "2026-12-23T19:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -24653,7 +23792,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T17:00:00+02:00",
       "endTime": "2026-12-23T19:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
       "cast": [],
@@ -24847,6 +23986,27 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-6",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Dune",
+      "year": 2021,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 155,
+      "startTime": "2026-12-23T17:25:00+02:00",
+      "endTime": "2026-12-23T20:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:25  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -25081,27 +24241,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-18",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "The Prestige",
-      "year": 2006,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 130,
-      "startTime": "2026-12-23T17:50:00+02:00",
-      "endTime": "2026-12-23T20:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:50  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d1-86",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -25141,27 +24280,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-18",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Judas and the Black Messiah",
-      "year": 2021,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 125,
-      "startTime": "2026-12-23T17:55:00+02:00",
-      "endTime": "2026-12-23T20:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:55  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -25267,27 +24385,6 @@
       "posterAccent": "#FACC15",
       "cast": [],
       "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-16",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "Monster Family 2",
-      "year": 2021,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-23T18:00:00+02:00",
-      "endTime": "2026-12-23T20:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:00  PM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -25430,7 +24527,7 @@
       "durationMinutes": 110,
       "startTime": "2026-12-23T18:10:00+02:00",
       "endTime": "2026-12-23T20:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:10  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:10  AM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -25540,6 +24637,27 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-6",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Lay the Favorite",
+      "year": 2012,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 95,
+      "startTime": "2026-12-23T18:25:00+02:00",
+      "endTime": "2026-12-23T20:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:25  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -25774,27 +24892,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-10",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "The Lorax",
-      "year": 2012,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 85,
-      "startTime": "2026-12-23T18:55:00+02:00",
-      "endTime": "2026-12-23T20:20:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:55  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d1-100",
       "channelId": "cartoonito",
       "category": "kids",
@@ -25934,7 +25031,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T19:00:00+02:00",
       "endTime": "2026-12-23T21:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:00  PM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -25955,7 +25052,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T19:00:00+02:00",
       "endTime": "2026-12-23T21:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:00  PM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -26023,6 +25120,27 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-family-2",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "The Croods",
+      "year": 2013,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 95,
+      "startTime": "2026-12-23T19:05:00+02:00",
+      "endTime": "2026-12-23T20:40:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:05  PM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -26278,6 +25396,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-mbc2-7",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Fast & Furious 6",
+      "year": 2013,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-23T19:30:00+02:00",
+      "endTime": "2026-12-23T21:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:30  PM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "elc-rotana-classic-14",
       "channelId": "rotana-classic",
       "category": "movies",
@@ -26291,7 +25430,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T19:30:00+02:00",
       "endTime": "2026-12-23T21:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:30  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:30  PM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
       "cast": [],
@@ -26530,41 +25669,20 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-17",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "Jumanji: Welcome to the Jungle",
-      "year": 2017,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-23T20:00:00+02:00",
-      "endTime": "2026-12-23T22:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-19",
+      "id": "elc-osn-premiere-7",
       "channelId": "osn-premiere",
       "category": "movies",
-      "title": "Black Bag",
+      "title": "Weapons",
       "year": 2025,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 95,
+      "durationMinutes": 125,
       "startTime": "2026-12-23T20:00:00+02:00",
-      "endTime": "2026-12-23T21:35:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
+      "endTime": "2026-12-23T22:05:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
       "posterColor": "#450A0A",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -26585,7 +25703,7 @@
       "durationMinutes": 140,
       "startTime": "2026-12-23T20:00:00+02:00",
       "endTime": "2026-12-23T22:20:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -26593,20 +25711,20 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-19",
+      "id": "elc-osn-hollywood-7",
       "channelId": "osn-hollywood",
       "category": "movies",
-      "title": "Charlie Countryman",
-      "year": 2013,
+      "title": "Amélie / Le Fabuleux Destin d'Amélie Poulain",
+      "year": 2001,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 105,
+      "durationMinutes": 120,
       "startTime": "2026-12-23T20:00:00+02:00",
-      "endTime": "2026-12-23T21:45:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
+      "endTime": "2026-12-23T22:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
       "posterColor": "#2D0A14",
       "posterAccent": "#FF4066",
       "cast": [],
@@ -26803,27 +25921,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-11",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Megamind",
-      "year": 2010,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-23T20:20:00+02:00",
-      "endTime": "2026-12-23T21:55:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:20  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d1-98",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -26968,6 +26065,27 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-family-3",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "The Prince of Egypt",
+      "year": 1998,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 95,
+      "startTime": "2026-12-23T20:40:00+02:00",
+      "endTime": "2026-12-23T22:15:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:40  PM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
+      "cast": [],
+      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -27131,7 +26249,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T21:00:00+02:00",
       "endTime": "2026-12-23T23:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:00  PM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -27517,27 +26635,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-20",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Weapons",
-      "year": 2025,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 125,
-      "startTime": "2026-12-23T21:35:00+02:00",
-      "endTime": "2026-12-23T23:40:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:35  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d1-105",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -27601,27 +26698,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-20",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Amélie / Le Fabuleux Destin d'Amélie Poulain",
-      "year": 2001,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-23T21:45:00+02:00",
-      "endTime": "2026-12-23T23:45:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:45  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d1-106",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -27640,27 +26716,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-12",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Sing",
-      "year": 2016,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 105,
-      "startTime": "2026-12-23T21:55:00+02:00",
-      "endTime": "2026-12-23T23:40:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:55  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -27832,22 +26887,43 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-18",
+      "id": "elc-mbc2-8",
       "channelId": "mbc2",
       "category": "movies",
-      "title": "Robin Hood",
-      "year": 2018,
+      "title": "The Equalizer",
+      "year": 2014,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 120,
+      "durationMinutes": 125,
       "startTime": "2026-12-23T22:00:00+02:00",
-      "endTime": "2026-12-24T00:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  PM).",
+      "endTime": "2026-12-24T00:05:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  PM).",
       "posterColor": "#1E293B",
       "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-8",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Almost Christmas",
+      "year": 2016,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 110,
+      "startTime": "2026-12-23T22:00:00+02:00",
+      "endTime": "2026-12-23T23:50:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  PM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -27916,6 +26992,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-premiere-8",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Wuthering Heights",
+      "year": 2026,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 135,
+      "startTime": "2026-12-23T22:05:00+02:00",
+      "endTime": "2026-12-24T00:20:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:05  PM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-cartoonito-d1-116",
       "channelId": "cartoonito",
       "category": "kids",
@@ -27979,6 +27076,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-family-4",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "Fantastic Mr. Fox",
+      "year": 2009,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 85,
+      "startTime": "2026-12-23T22:15:00+02:00",
+      "endTime": "2026-12-23T23:40:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:15  PM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-baraem-d1-118",
       "channelId": "baraem",
       "category": "kids",
@@ -28034,7 +27152,7 @@
       "durationMinutes": 100,
       "startTime": "2026-12-23T22:20:00+02:00",
       "endTime": "2026-12-24T00:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:20  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:20  PM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -28412,7 +27530,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-23T23:00:00+02:00",
       "endTime": "2026-12-24T01:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:00  PM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -28433,7 +27551,7 @@
       "durationMinutes": 150,
       "startTime": "2026-12-23T23:00:00+02:00",
       "endTime": "2026-12-24T01:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:00  PM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
       "cast": [],
@@ -28714,64 +27832,22 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-21",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Talk to Me",
-      "year": 2022,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-23T23:40:00+02:00",
-      "endTime": "2026-12-24T01:15:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:40  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-13",
+      "id": "elc-osn-family-5",
       "channelId": "osn-family",
       "category": "movies",
-      "title": "An American Girl: Chrissa Stands Strong",
-      "year": 2009,
+      "title": "Fantastic Beasts and Where to Find Them",
+      "year": 2016,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 90,
+      "durationMinutes": 130,
       "startTime": "2026-12-23T23:40:00+02:00",
-      "endTime": "2026-12-24T01:10:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:40  PM).",
+      "endTime": "2026-12-24T01:50:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:40  PM).",
       "posterColor": "#4C1D95",
       "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-21",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "The Iron Claw",
-      "year": 2023,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 135,
-      "startTime": "2026-12-23T23:45:00+02:00",
-      "endTime": "2026-12-24T02:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:45  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -28861,6 +27937,27 @@
       "source": "elcinema-live"
     },
     {
+      "id": "elc-osn-hollywood-9",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "The Piano",
+      "year": 1993,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 130,
+      "startTime": "2026-12-23T23:50:00+02:00",
+      "endTime": "2026-12-24T02:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:50  PM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
       "id": "bein-cartoonito-d1-126",
       "channelId": "cartoonito",
       "category": "kids",
@@ -28882,27 +27979,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-19",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "Gretel and Hansel",
-      "year": 2020,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-24T00:00:00+02:00",
-      "endTime": "2026-12-24T01:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:00  AM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "elc-osn-action-21",
       "channelId": "osn-action",
       "category": "movies",
@@ -28916,8 +27992,50 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T00:00:00+02:00",
       "endTime": "2026-12-24T02:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  PM).",
       "posterColor": "#7F1D1D",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-9",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Mile 22",
+      "year": 2018,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 100,
+      "startTime": "2026-12-24T00:20:00+02:00",
+      "endTime": "2026-12-24T02:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:20  PM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-9",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "May December",
+      "year": 2023,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 115,
+      "startTime": "2026-12-24T00:20:00+02:00",
+      "endTime": "2026-12-24T02:15:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:20  PM).",
+      "posterColor": "#450A0A",
       "posterAccent": "#FF1744",
       "cast": [],
       "director": "elCinema Live Guide",
@@ -28937,7 +28055,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T01:00:00+02:00",
       "endTime": "2026-12-24T03:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:00  PM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -28945,64 +28063,22 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-14",
+      "id": "elc-osn-family-6",
       "channelId": "osn-family",
       "category": "movies",
-      "title": "Antz",
-      "year": 1998,
+      "title": "Enchantimals: Finding Home",
+      "year": 2017,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 85,
-      "startTime": "2026-12-24T01:10:00+02:00",
-      "endTime": "2026-12-24T02:35:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:10  AM).",
+      "durationMinutes": 70,
+      "startTime": "2026-12-24T01:50:00+02:00",
+      "endTime": "2026-12-24T03:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:50  PM).",
       "posterColor": "#4C1D95",
       "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-22",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "May December",
-      "year": 2023,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 115,
-      "startTime": "2026-12-24T01:15:00+02:00",
-      "endTime": "2026-12-24T03:10:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:15  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-20",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "The Equalizer",
-      "year": 2014,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 125,
-      "startTime": "2026-12-24T02:00:00+02:00",
-      "endTime": "2026-12-24T04:05:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:00  AM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -29021,7 +28097,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T02:00:00+02:00",
       "endTime": "2026-12-24T04:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:00  PM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -29029,20 +28105,20 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-22",
+      "id": "elc-osn-hollywood-10",
       "channelId": "osn-hollywood",
       "category": "movies",
-      "title": "Charlie Countryman",
-      "year": 2013,
+      "title": "Amélie / Le Fabuleux Destin d'Amélie Poulain",
+      "year": 2001,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 105,
+      "durationMinutes": 125,
       "startTime": "2026-12-24T02:00:00+02:00",
-      "endTime": "2026-12-24T03:45:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:00  AM).",
+      "endTime": "2026-12-24T04:05:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:00  PM).",
       "posterColor": "#2D0A14",
       "posterAccent": "#FF4066",
       "cast": [],
@@ -29050,11 +28126,32 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-15",
+      "id": "elc-osn-premiere-10",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Weapons",
+      "year": 2025,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 130,
+      "startTime": "2026-12-24T02:15:00+02:00",
+      "endTime": "2026-12-24T04:25:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:15  PM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-family-7",
       "channelId": "osn-family",
       "category": "movies",
-      "title": "Harry Potter and the Prisoner of Azkaban",
-      "year": 2004,
+      "title": "Harry Potter and the Philosopher's Stone",
+      "year": 2001,
       "genre": [
         "أفلام"
       ],
@@ -29063,7 +28160,7 @@
       "durationMinutes": 150,
       "startTime": "2026-12-24T03:00:00+02:00",
       "endTime": "2026-12-24T05:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
       "posterColor": "#4C1D95",
       "posterAccent": "#FB7185",
       "cast": [],
@@ -29084,7 +28181,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T03:00:00+02:00",
       "endTime": "2026-12-24T05:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -29105,7 +28202,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T03:00:00+02:00",
       "endTime": "2026-12-24T05:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -29126,72 +28223,9 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T03:00:00+02:00",
       "endTime": "2026-12-24T05:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-23",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Generations of Freeskiing",
-      "year": 2017,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 35,
-      "startTime": "2026-12-24T03:10:00+02:00",
-      "endTime": "2026-12-24T03:45:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:10  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-24",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Method Movie 3",
-      "year": 2018,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 35,
-      "startTime": "2026-12-24T03:45:00+02:00",
-      "endTime": "2026-12-24T04:20:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:45  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-23",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Grace of Monaco",
-      "year": 2014,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 100,
-      "startTime": "2026-12-24T03:45:00+02:00",
-      "endTime": "2026-12-24T05:25:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:45  AM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -29210,7 +28244,7 @@
       "durationMinutes": 100,
       "startTime": "2026-12-24T04:00:00+02:00",
       "endTime": "2026-12-24T05:40:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:00  PM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -29218,20 +28252,41 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-25",
-      "channelId": "osn-premiere",
+      "id": "elc-osn-hollywood-11",
+      "channelId": "osn-hollywood",
       "category": "movies",
-      "title": "Mountainhead",
-      "year": 2025,
+      "title": "The Artist",
+      "year": 2011,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 110,
-      "startTime": "2026-12-24T04:20:00+02:00",
-      "endTime": "2026-12-24T06:10:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:20  AM).",
+      "durationMinutes": 100,
+      "startTime": "2026-12-24T04:05:00+02:00",
+      "endTime": "2026-12-24T05:45:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:05  PM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-11",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "The Matrix Resurrections",
+      "year": 2021,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 145,
+      "startTime": "2026-12-24T04:25:00+02:00",
+      "endTime": "2026-12-24T06:50:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:25  PM).",
       "posterColor": "#450A0A",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -29239,11 +28294,11 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-21",
+      "id": "elc-mbc2-10",
       "channelId": "mbc2",
       "category": "movies",
-      "title": "The Butterfly Effect",
-      "year": 2004,
+      "title": "Looper",
+      "year": 2012,
       "genre": [
         "أفلام"
       ],
@@ -29252,7 +28307,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T04:30:00+02:00",
       "endTime": "2026-12-24T06:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:30  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:30  PM).",
       "posterColor": "#1E293B",
       "posterAccent": "#F59E0B",
       "cast": [],
@@ -29273,7 +28328,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T05:00:00+02:00",
       "endTime": "2026-12-24T07:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  PM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -29294,7 +28349,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T05:00:00+02:00",
       "endTime": "2026-12-24T07:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  PM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -29315,7 +28370,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T05:00:00+02:00",
       "endTime": "2026-12-24T07:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  PM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
       "cast": [],
@@ -29323,32 +28378,11 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-24",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Lay the Favorite",
-      "year": 2012,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-24T05:25:00+02:00",
-      "endTime": "2026-12-24T06:55:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:25  AM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-16",
+      "id": "elc-osn-family-8",
       "channelId": "osn-family",
       "category": "movies",
-      "title": "Harry Potter and the Goblet of Fire",
-      "year": 2005,
+      "title": "Harry Potter and the Chamber of Secrets",
+      "year": 2002,
       "genre": [
         "أفلام"
       ],
@@ -29357,7 +28391,7 @@
       "durationMinutes": 155,
       "startTime": "2026-12-24T05:30:00+02:00",
       "endTime": "2026-12-24T08:05:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:30  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:30  PM).",
       "posterColor": "#4C1D95",
       "posterAccent": "#FB7185",
       "cast": [],
@@ -29378,7 +28412,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T05:40:00+02:00",
       "endTime": "2026-12-24T07:40:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:40  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:40  PM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -29386,41 +28420,20 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-26",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Godzilla vs. Kong",
-      "year": 2021,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 115,
-      "startTime": "2026-12-24T06:10:00+02:00",
-      "endTime": "2026-12-24T08:05:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:10  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-25",
+      "id": "elc-osn-hollywood-12",
       "channelId": "osn-hollywood",
       "category": "movies",
-      "title": "Ocean's Thirteen",
-      "year": 2007,
+      "title": "Interstellar",
+      "year": 2014,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-24T06:55:00+02:00",
-      "endTime": "2026-12-24T08:55:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:55  AM).",
+      "durationMinutes": 165,
+      "startTime": "2026-12-24T05:45:00+02:00",
+      "endTime": "2026-12-24T08:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:45  PM).",
       "posterColor": "#2D0A14",
       "posterAccent": "#FF4066",
       "cast": [],
@@ -29428,22 +28441,43 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-22",
+      "id": "elc-mbc2-11",
       "channelId": "mbc2",
       "category": "movies",
-      "title": "Mile 22",
-      "year": 2018,
+      "title": "Catwoman",
+      "year": 2004,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-24T07:00:00+02:00",
+      "durationMinutes": 120,
+      "startTime": "2026-12-24T06:30:00+02:00",
       "endTime": "2026-12-24T08:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:30  PM).",
       "posterColor": "#1E293B",
       "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-12",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Mountainhead",
+      "year": 2025,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 110,
+      "startTime": "2026-12-24T06:50:00+02:00",
+      "endTime": "2026-12-24T08:40:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:50  PM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -29462,7 +28496,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T07:00:00+02:00",
       "endTime": "2026-12-24T09:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:00  AM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -29483,7 +28517,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T07:00:00+02:00",
       "endTime": "2026-12-24T09:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:00  AM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -29504,7 +28538,7 @@
       "durationMinutes": 100,
       "startTime": "2026-12-24T07:40:00+02:00",
       "endTime": "2026-12-24T09:20:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:40  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:40  AM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -29525,7 +28559,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T08:00:00+02:00",
       "endTime": "2026-12-24T10:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  AM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
       "cast": [],
@@ -29533,43 +28567,64 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-27",
-      "channelId": "osn-premiere",
+      "id": "elc-mbc2-12",
+      "channelId": "mbc2",
       "category": "movies",
-      "title": "Priscilla",
-      "year": 2023,
+      "title": "Fast & Furious 6",
+      "year": 2013,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 115,
-      "startTime": "2026-12-24T08:05:00+02:00",
-      "endTime": "2026-12-24T10:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:05  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
+      "durationMinutes": 120,
+      "startTime": "2026-12-24T08:30:00+02:00",
+      "endTime": "2026-12-24T10:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:30  AM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-26",
+      "id": "elc-osn-hollywood-13",
       "channelId": "osn-hollywood",
       "category": "movies",
-      "title": "The Chorus",
-      "year": 2004,
+      "title": "King Richard",
+      "year": 2021,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-24T08:55:00+02:00",
-      "endTime": "2026-12-24T10:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:55  AM).",
+      "durationMinutes": 140,
+      "startTime": "2026-12-24T08:30:00+02:00",
+      "endTime": "2026-12-24T10:50:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:30  AM).",
       "posterColor": "#2D0A14",
       "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-13",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Two for Tee",
+      "year": 2026,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-24T08:40:00+02:00",
+      "endTime": "2026-12-24T10:10:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:40  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -29588,7 +28643,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T09:00:00+02:00",
       "endTime": "2026-12-24T11:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:00  AM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -29609,7 +28664,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T09:00:00+02:00",
       "endTime": "2026-12-24T11:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:00  AM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -29630,50 +28685,8 @@
       "durationMinutes": 115,
       "startTime": "2026-12-24T09:20:00+02:00",
       "endTime": "2026-12-24T11:15:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:20  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:20  AM).",
       "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-23",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "Jumanji: Welcome to the Jungle",
-      "year": 2017,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-24T09:45:00+02:00",
-      "endTime": "2026-12-24T11:45:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:45  AM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-28",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Mortal Kombat",
-      "year": 2021,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 110,
-      "startTime": "2026-12-24T10:00:00+02:00",
-      "endTime": "2026-12-24T11:50:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
-      "posterColor": "#450A0A",
       "posterAccent": "#FF1744",
       "cast": [],
       "director": "elCinema Live Guide",
@@ -29693,7 +28706,7 @@
       "durationMinutes": 150,
       "startTime": "2026-12-24T10:00:00+02:00",
       "endTime": "2026-12-24T12:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  AM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
       "cast": [],
@@ -29701,22 +28714,64 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-27",
-      "channelId": "osn-hollywood",
+      "id": "elc-osn-premiere-14",
+      "channelId": "osn-premiere",
       "category": "movies",
-      "title": "Vicky Cristina Barcelona",
-      "year": 2008,
+      "title": "Dune",
+      "year": 2021,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-24T10:30:00+02:00",
-      "endTime": "2026-12-24T12:05:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:30  AM).",
+      "durationMinutes": 155,
+      "startTime": "2026-12-24T10:10:00+02:00",
+      "endTime": "2026-12-24T12:45:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:10  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-14",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Dear John",
+      "year": 2010,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 110,
+      "startTime": "2026-12-24T10:50:00+02:00",
+      "endTime": "2026-12-24T12:40:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:50  AM).",
       "posterColor": "#2D0A14",
       "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-13",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Fast Five",
+      "year": 2011,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-24T11:00:00+02:00",
+      "endTime": "2026-12-24T13:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:00  AM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -29735,7 +28790,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T11:00:00+02:00",
       "endTime": "2026-12-24T13:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:00  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:00  AM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -29756,7 +28811,7 @@
       "durationMinutes": 105,
       "startTime": "2026-12-24T11:15:00+02:00",
       "endTime": "2026-12-24T13:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:15  AM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:15  AM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -29764,64 +28819,43 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-24",
-      "channelId": "mbc2",
+      "id": "elc-osn-hollywood-15",
+      "channelId": "osn-hollywood",
       "category": "movies",
-      "title": "Monster Family 2",
-      "year": 2021,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 105,
-      "startTime": "2026-12-24T11:45:00+02:00",
-      "endTime": "2026-12-24T13:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:45  AM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-29",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Those Who Wish Me Dead",
-      "year": 2021,
+      "title": "Ghosts of Girlfriends Past",
+      "year": 2009,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
       "durationMinutes": 100,
-      "startTime": "2026-12-24T11:50:00+02:00",
-      "endTime": "2026-12-24T13:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:50  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
+      "startTime": "2026-12-24T12:40:00+02:00",
+      "endTime": "2026-12-24T14:20:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:40  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-28",
-      "channelId": "osn-hollywood",
+      "id": "elc-osn-premiere-15",
+      "channelId": "osn-premiere",
       "category": "movies",
-      "title": "Jobs",
-      "year": 2013,
+      "title": "I'll Be Seeing You",
+      "year": 2026,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 125,
-      "startTime": "2026-12-24T12:05:00+02:00",
+      "durationMinutes": 85,
+      "startTime": "2026-12-24T12:45:00+02:00",
       "endTime": "2026-12-24T14:10:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:05  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:45  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
@@ -29840,7 +28874,7 @@
       "durationMinutes": 105,
       "startTime": "2026-12-24T13:00:00+02:00",
       "endTime": "2026-12-24T14:45:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:00  AM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -29861,7 +28895,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T13:00:00+02:00",
       "endTime": "2026-12-24T15:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:00  AM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -29882,7 +28916,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T13:00:00+02:00",
       "endTime": "2026-12-24T15:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:00  AM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
       "cast": [],
@@ -29890,11 +28924,11 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-25",
+      "id": "elc-mbc2-14",
       "channelId": "mbc2",
       "category": "movies",
-      "title": "Robin Hood",
-      "year": 2018,
+      "title": "The Butterfly Effect",
+      "year": 2004,
       "genre": [
         "أفلام"
       ],
@@ -29903,7 +28937,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T13:30:00+02:00",
       "endTime": "2026-12-24T15:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:30  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:30  AM).",
       "posterColor": "#1E293B",
       "posterAccent": "#F59E0B",
       "cast": [],
@@ -29911,20 +28945,20 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-30",
+      "id": "elc-osn-premiere-16",
       "channelId": "osn-premiere",
       "category": "movies",
-      "title": "Dune",
+      "title": "Godzilla vs. Kong",
       "year": 2021,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 155,
-      "startTime": "2026-12-24T13:30:00+02:00",
+      "durationMinutes": 115,
+      "startTime": "2026-12-24T14:10:00+02:00",
       "endTime": "2026-12-24T16:05:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:30  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:10  AM).",
       "posterColor": "#450A0A",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -29932,20 +28966,20 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-29",
+      "id": "elc-osn-hollywood-16",
       "channelId": "osn-hollywood",
       "category": "movies",
-      "title": "King Richard",
-      "year": 2021,
+      "title": "Chéri",
+      "year": 2009,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 145,
-      "startTime": "2026-12-24T14:10:00+02:00",
-      "endTime": "2026-12-24T16:35:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:10  PM).",
+      "durationMinutes": 95,
+      "startTime": "2026-12-24T14:20:00+02:00",
+      "endTime": "2026-12-24T15:55:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:20  AM).",
       "posterColor": "#2D0A14",
       "posterAccent": "#FF4066",
       "cast": [],
@@ -29966,7 +29000,7 @@
       "durationMinutes": 110,
       "startTime": "2026-12-24T14:45:00+02:00",
       "endTime": "2026-12-24T16:35:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:45  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:45  AM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -29987,7 +29021,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T15:00:00+02:00",
       "endTime": "2026-12-24T17:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  AM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -30008,7 +29042,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T15:00:00+02:00",
       "endTime": "2026-12-24T17:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  AM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -30029,7 +29063,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T15:00:00+02:00",
       "endTime": "2026-12-24T17:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  AM).",
       "posterColor": "#052E16",
       "posterAccent": "#4ADE80",
       "cast": [],
@@ -30037,20 +29071,41 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-26",
-      "channelId": "mbc2",
+      "id": "elc-osn-hollywood-17",
+      "channelId": "osn-hollywood",
       "category": "movies",
-      "title": "Analyze That",
-      "year": 2002,
+      "title": "Grudge Match",
+      "year": 2013,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 90,
+      "durationMinutes": 115,
+      "startTime": "2026-12-24T15:55:00+02:00",
+      "endTime": "2026-12-24T17:50:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:55  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-15",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "The Golden Compass",
+      "year": 2007,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
       "startTime": "2026-12-24T16:00:00+02:00",
-      "endTime": "2026-12-24T17:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:00  PM).",
+      "endTime": "2026-12-24T18:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:00  AM).",
       "posterColor": "#1E293B",
       "posterAccent": "#F59E0B",
       "cast": [],
@@ -30058,20 +29113,20 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-31",
+      "id": "elc-osn-premiere-17",
       "channelId": "osn-premiere",
       "category": "movies",
-      "title": "Aftersun",
-      "year": 2022,
+      "title": "Mortal Kombat",
+      "year": 2021,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 105,
+      "durationMinutes": 110,
       "startTime": "2026-12-24T16:05:00+02:00",
-      "endTime": "2026-12-24T17:50:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:05  PM).",
+      "endTime": "2026-12-24T17:55:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:05  AM).",
       "posterColor": "#450A0A",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -30092,7 +29147,7 @@
       "durationMinutes": 90,
       "startTime": "2026-12-24T16:35:00+02:00",
       "endTime": "2026-12-24T18:05:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:35  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:35  AM).",
       "posterColor": "#7F1D1D",
       "posterAccent": "#FF1744",
       "cast": [],
@@ -30100,41 +29155,20 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-30",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Dear John",
-      "year": 2010,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 105,
-      "startTime": "2026-12-24T16:35:00+02:00",
-      "endTime": "2026-12-24T18:20:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:35  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-17",
+      "id": "elc-osn-family-9",
       "channelId": "osn-family",
       "category": "movies",
-      "title": "Mr. Peabody & Sherman",
-      "year": 2014,
+      "title": "Charlie and the Chocolate Factory",
+      "year": 2005,
       "genre": [
         "أفلام"
       ],
       "rating": 7.6,
       "ageRating": "PG-13",
-      "durationMinutes": 90,
+      "durationMinutes": 115,
       "startTime": "2026-12-24T17:00:00+02:00",
-      "endTime": "2026-12-24T18:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  PM).",
+      "endTime": "2026-12-24T18:55:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
       "posterColor": "#4C1D95",
       "posterAccent": "#FB7185",
       "cast": [],
@@ -30155,7 +29189,7 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T17:00:00+02:00",
       "endTime": "2026-12-24T19:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
       "posterColor": "#14532D",
       "posterAccent": "#22C55E",
       "cast": [],
@@ -30176,9 +29210,975 @@
       "durationMinutes": 120,
       "startTime": "2026-12-24T17:00:00+02:00",
       "endTime": "2026-12-24T19:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  PM).",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-18",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "The Prestige",
+      "year": 2006,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 130,
+      "startTime": "2026-12-24T17:50:00+02:00",
+      "endTime": "2026-12-24T20:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:50  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-18",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Judas and the Black Messiah",
+      "year": 2021,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 125,
+      "startTime": "2026-12-24T17:55:00+02:00",
+      "endTime": "2026-12-24T20:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:55  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-16",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Monster Family 2",
+      "year": 2021,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-24T18:00:00+02:00",
+      "endTime": "2026-12-24T20:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:00  AM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-family-10",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "The Lorax",
+      "year": 2012,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 85,
+      "startTime": "2026-12-24T18:55:00+02:00",
+      "endTime": "2026-12-24T20:20:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:55  AM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-17",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Jumanji: Welcome to the Jungle",
+      "year": 2017,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-24T20:00:00+02:00",
+      "endTime": "2026-12-24T22:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-19",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Black Bag",
+      "year": 2025,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 95,
+      "startTime": "2026-12-24T20:00:00+02:00",
+      "endTime": "2026-12-24T21:35:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-19",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Charlie Countryman",
+      "year": 2013,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 105,
+      "startTime": "2026-12-24T20:00:00+02:00",
+      "endTime": "2026-12-24T21:45:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-family-11",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "Megamind",
+      "year": 2010,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 95,
+      "startTime": "2026-12-24T20:20:00+02:00",
+      "endTime": "2026-12-24T21:55:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:20  PM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-20",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Weapons",
+      "year": 2025,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 125,
+      "startTime": "2026-12-24T21:35:00+02:00",
+      "endTime": "2026-12-24T23:40:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:35  PM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-20",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Amélie / Le Fabuleux Destin d'Amélie Poulain",
+      "year": 2001,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-24T21:45:00+02:00",
+      "endTime": "2026-12-24T23:45:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:45  PM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-family-12",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "Sing",
+      "year": 2016,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 105,
+      "startTime": "2026-12-24T21:55:00+02:00",
+      "endTime": "2026-12-24T23:40:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:55  PM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-18",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Robin Hood",
+      "year": 2018,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-24T22:00:00+02:00",
+      "endTime": "2026-12-25T00:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  PM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-21",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Talk to Me",
+      "year": 2022,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 95,
+      "startTime": "2026-12-24T23:40:00+02:00",
+      "endTime": "2026-12-25T01:15:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:40  PM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-family-13",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "An American Girl: Chrissa Stands Strong",
+      "year": 2009,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-24T23:40:00+02:00",
+      "endTime": "2026-12-25T01:10:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:40  PM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-21",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "The Iron Claw",
+      "year": 2023,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 135,
+      "startTime": "2026-12-24T23:45:00+02:00",
+      "endTime": "2026-12-25T02:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:45  PM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-19",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Gretel and Hansel",
+      "year": 2020,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-25T00:00:00+02:00",
+      "endTime": "2026-12-25T01:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:00  PM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-family-14",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "Antz",
+      "year": 1998,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 85,
+      "startTime": "2026-12-25T01:10:00+02:00",
+      "endTime": "2026-12-25T02:35:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:10  PM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-22",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "May December",
+      "year": 2023,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 115,
+      "startTime": "2026-12-25T01:15:00+02:00",
+      "endTime": "2026-12-25T03:10:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:15  PM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-20",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "The Equalizer",
+      "year": 2014,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 125,
+      "startTime": "2026-12-25T02:00:00+02:00",
+      "endTime": "2026-12-25T04:05:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:00  PM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-22",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Charlie Countryman",
+      "year": 2013,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 105,
+      "startTime": "2026-12-25T02:00:00+02:00",
+      "endTime": "2026-12-25T03:45:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:00  PM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-family-15",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "year": 2004,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 150,
+      "startTime": "2026-12-25T03:00:00+02:00",
+      "endTime": "2026-12-25T05:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-23",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Generations of Freeskiing",
+      "year": 2017,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 35,
+      "startTime": "2026-12-25T03:10:00+02:00",
+      "endTime": "2026-12-25T03:45:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:10  PM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-24",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Method Movie 3",
+      "year": 2018,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 35,
+      "startTime": "2026-12-25T03:45:00+02:00",
+      "endTime": "2026-12-25T04:20:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:45  PM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-23",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Grace of Monaco",
+      "year": 2014,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 100,
+      "startTime": "2026-12-25T03:45:00+02:00",
+      "endTime": "2026-12-25T05:25:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:45  PM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-25",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Mountainhead",
+      "year": 2025,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 110,
+      "startTime": "2026-12-25T04:20:00+02:00",
+      "endTime": "2026-12-25T06:10:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:20  PM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-21",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "The Butterfly Effect",
+      "year": 2004,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-25T04:30:00+02:00",
+      "endTime": "2026-12-25T06:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:30  PM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-24",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Lay the Favorite",
+      "year": 2012,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-25T05:25:00+02:00",
+      "endTime": "2026-12-25T06:55:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:25  PM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-family-16",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "Harry Potter and the Goblet of Fire",
+      "year": 2005,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 155,
+      "startTime": "2026-12-25T05:30:00+02:00",
+      "endTime": "2026-12-25T08:05:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:30  PM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-26",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Godzilla vs. Kong",
+      "year": 2021,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 115,
+      "startTime": "2026-12-25T06:10:00+02:00",
+      "endTime": "2026-12-25T08:05:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:10  PM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-25",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Ocean's Thirteen",
+      "year": 2007,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-25T06:55:00+02:00",
+      "endTime": "2026-12-25T08:55:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:55  PM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-22",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Mile 22",
+      "year": 2018,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-25T07:00:00+02:00",
+      "endTime": "2026-12-25T08:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:00  AM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-27",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Priscilla",
+      "year": 2023,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 115,
+      "startTime": "2026-12-25T08:05:00+02:00",
+      "endTime": "2026-12-25T10:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:05  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-26",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "The Chorus",
+      "year": 2004,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 95,
+      "startTime": "2026-12-25T08:55:00+02:00",
+      "endTime": "2026-12-25T10:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:55  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-23",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Jumanji: Welcome to the Jungle",
+      "year": 2017,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-25T09:45:00+02:00",
+      "endTime": "2026-12-25T11:45:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:45  AM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-28",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Mortal Kombat",
+      "year": 2021,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 110,
+      "startTime": "2026-12-25T10:00:00+02:00",
+      "endTime": "2026-12-25T11:50:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:00  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-27",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Vicky Cristina Barcelona",
+      "year": 2008,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 95,
+      "startTime": "2026-12-25T10:30:00+02:00",
+      "endTime": "2026-12-25T12:05:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (03:30  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-24",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Monster Family 2",
+      "year": 2021,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 105,
+      "startTime": "2026-12-25T11:45:00+02:00",
+      "endTime": "2026-12-25T13:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:45  AM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-29",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Those Who Wish Me Dead",
+      "year": 2021,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 100,
+      "startTime": "2026-12-25T11:50:00+02:00",
+      "endTime": "2026-12-25T13:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:50  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-28",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Jobs",
+      "year": 2013,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 125,
+      "startTime": "2026-12-25T12:05:00+02:00",
+      "endTime": "2026-12-25T14:10:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (05:05  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-25",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Robin Hood",
+      "year": 2018,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-25T13:30:00+02:00",
+      "endTime": "2026-12-25T15:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:30  AM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-30",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Dune",
+      "year": 2021,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 155,
+      "startTime": "2026-12-25T13:30:00+02:00",
+      "endTime": "2026-12-25T16:05:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:30  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-29",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "King Richard",
+      "year": 2021,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 145,
+      "startTime": "2026-12-25T14:10:00+02:00",
+      "endTime": "2026-12-25T16:35:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:10  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-26",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Analyze That",
+      "year": 2002,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-25T16:00:00+02:00",
+      "endTime": "2026-12-25T17:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:00  AM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-premiere-31",
+      "channelId": "osn-premiere",
+      "category": "movies",
+      "title": "Aftersun",
+      "year": 2022,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 105,
+      "startTime": "2026-12-25T16:05:00+02:00",
+      "endTime": "2026-12-25T17:50:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:05  AM).",
+      "posterColor": "#450A0A",
+      "posterAccent": "#FF1744",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-hollywood-30",
+      "channelId": "osn-hollywood",
+      "category": "movies",
+      "title": "Dear John",
+      "year": 2010,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 105,
+      "startTime": "2026-12-25T16:35:00+02:00",
+      "endTime": "2026-12-25T18:20:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:35  AM).",
+      "posterColor": "#2D0A14",
+      "posterAccent": "#FF4066",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-osn-family-17",
+      "channelId": "osn-family",
+      "category": "movies",
+      "title": "Mr. Peabody & Sherman",
+      "year": 2014,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-25T17:00:00+02:00",
+      "endTime": "2026-12-25T18:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
+      "posterColor": "#4C1D95",
+      "posterAccent": "#FB7185",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
