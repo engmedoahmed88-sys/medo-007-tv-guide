@@ -311,7 +311,34 @@ def fetch_sattv_epg() -> list:
     return results
 
 
-# ===================== 3. ELCINEMA (MBC 2 + OSN 5 CHANNELS) =====================
+# ===================== 3. ELCINEMA (MBC 2 + OSN + ROTANA) =====================
+_ELCINEMA_SOURCE_TZ = None
+
+
+def get_elcinema_source_tz() -> datetime.tzinfo:
+    """elcinema.com renders showtimes in the requester's GeoIP local timezone.
+    Detect our runner's GeoIP UTC offset once so GitHub Actions (US) converts
+    cleanly to Africa/Cairo (+02:00) with zero hour drift."""
+    global _ELCINEMA_SOURCE_TZ
+    if _ELCINEMA_SOURCE_TZ is not None:
+        return _ELCINEMA_SOURCE_TZ
+
+    try:
+        req = urllib.request.Request("https://ipwho.is/", headers=HEADERS)
+        data = json.loads(urllib.request.urlopen(req, timeout=8).read().decode("utf-8", "ignore"))
+        tz_obj = data.get("timezone") or {}
+        if isinstance(tz_obj, dict) and "offset" in tz_obj:
+            offset_sec = int(tz_obj["offset"])
+            _ELCINEMA_SOURCE_TZ = datetime.timezone(datetime.timedelta(seconds=offset_sec))
+            print(f"  [elCinema] Detected runner GeoIP TZ: {tz_obj.get('id')} ({tz_obj.get('utc')})")
+            return _ELCINEMA_SOURCE_TZ
+    except Exception:
+        pass
+
+    _ELCINEMA_SOURCE_TZ = CAIRO_TZ
+    return _ELCINEMA_SOURCE_TZ
+
+
 def fetch_elcinema_channel(ch: dict) -> list:
     url = f"https://elcinema.com/en/tvguide/{ch['elCinemaId']}/"
     raw_html = ""
@@ -327,12 +354,13 @@ def fetch_elcinema_channel(ch: dict) -> list:
                 print(f"  [elCinema] {ch['channelId']} error: {e}")
                 return []
 
+    elc_tz = get_elcinema_source_tz()
+    elc_now = datetime.datetime.now(elc_tz)
+    today_midnight = elc_now.replace(hour=0, minute=0, second=0, microsecond=0)
+
     blocks = raw_html.split('<div class="boxed-category-1 padded-half">')[1:]
     if not blocks:
         blocks = raw_html.split("boxed-category-1")[1:]
-
-    local_now = datetime.datetime.now(CAIRO_TZ)
-    today_midnight = local_now.replace(hour=0, minute=0, second=0, microsecond=0)
 
     items = []
     last_minutes_of_day = -1
@@ -365,9 +393,9 @@ def fetch_elcinema_channel(ch: dict) -> list:
         duration = max(25, min(240, duration))
 
         year_m = re.search(r"\((\d{4})\)", block)
-        year = int(year_m.group(1)) if year_m else local_now.year
+        year = int(year_m.group(1)) if year_m else elc_now.year
 
-        start_dt = today_midnight + datetime.timedelta(days=day_offset, hours=hour, minutes=minute)
+        start_dt = (today_midnight + datetime.timedelta(days=day_offset, hours=hour, minutes=minute)).astimezone(CAIRO_TZ)
         end_dt = start_dt + datetime.timedelta(minutes=duration)
 
         items.append(
