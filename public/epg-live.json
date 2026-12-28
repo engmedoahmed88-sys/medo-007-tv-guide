@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T01:34:02.634747+00:00",
+  "lastUpdated": "2026-12-28T09:37:55.908449+00:00",
   "channelsLiveCount": 22,
   "channelsLive": [
     "aljazeera-doc",
@@ -783,27 +783,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-natgeo-ad-d0-0",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "مصنفات العالم الأكثر دموية",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 46,
-      "startTime": "2026-12-28T01:45:00+02:00",
-      "endTime": "2026-12-28T02:31:00+02:00",
-      "synopsis": "طبيعة تزخر الطبيعة بمخلوقات مذهلة وخطيرة. يستكشف فريق ناشيونال جيوجرافيك أخطر الحيوانات الموجودة على الكوكب؛ من أسماك القرش الأبيض والأسود إلى الكوبرا السامة والعناكب.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-bein-movies-4-d0-2",
       "channelId": "bein-movies-4",
       "category": "movies",
@@ -906,69 +885,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-0",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "الملاذ الأخير (حلقة25)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T02:00:00+02:00",
-      "endTime": "2026-12-28T02:30:00+02:00",
-      "synopsis": "مغامرة 2003 رسولان جويّان يجدان نفسيهما في صراع مع منظمة ذات قوة وسلطة حين يقابلان فتاة غير عادية تغير مجرى الأحداث.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-0",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "خيوط من ذهب",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-28T02:00:00+02:00",
-      "endTime": "2026-12-28T03:00:00+02:00",
-      "synopsis": "الناس في مطاحن الجوت قرب كولكاتا، حيث تسود ظروف العمل القاسية، يتبع رحلة صناعة الجوت المهددة وتأثيرها على البيئة، وتطرح تساؤلاً حول ما إذا كان سيظهر فرصة للتغيير من رحم المعاناة.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-rotana-cinema-ksa-0",
-      "channelId": "rotana-cinema-ksa",
-      "category": "movies",
-      "title": "Halaa Housh",
-      "year": 1997,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-28T02:00:00+02:00",
-      "endTime": "2026-12-28T04:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:00  PM).",
-      "posterColor": "#15803D",
-      "posterAccent": "#22C55E",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -1161,48 +1077,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-1",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "المقاتلين الصغار (حلقة12)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T02:30:00+02:00",
-      "endTime": "2026-12-28T03:00:00+02:00",
-      "synopsis": "عمل 2011 في عالم تمتلئ فيه الساحات بروبوتات قوية، ينطلق بان في مغامرة مليئة بالتحديات ويقاتل بروبوته المميز لحماية من يحب ويكتشف الشجاعة والصداقة وسط معارك قوية ومشوقة.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-1",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "الأرجنتين البرية",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 44,
-      "startTime": "2026-12-28T02:31:00+02:00",
-      "endTime": "2026-12-28T03:15:00+02:00",
-      "synopsis": "طبيعة رحلة مذهلة في أمريكا الجنوبية لمعرفة المزيد عن الحيوانات الفريدة الجميلة التي تعيش فيها، حيث تتميز تلك البلدان بالتنوع الفريد للكائنات الحية والتي تحاول التكيف مع البيئة القاسية.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d0-12",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -1221,27 +1095,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-0",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "The Big Short",
-      "year": 2015,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 130,
-      "startTime": "2026-12-28T02:40:00+02:00",
-      "endTime": "2026-12-28T04:50:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:40  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -1392,69 +1245,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-2",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "أبطال الكرة (حلقة30)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T03:00:00+02:00",
-      "endTime": "2026-12-28T03:30:00+02:00",
-      "synopsis": "الرسوم المتحركة فريق كرة قدم لا يعرف الخوف أو الهزيمة، فأفراده يسعون للفوز بكل المباريات حتى لو قابلتهم أشد الصعاب ويهدفون دائماً لتطوير أسلوب لعبهم وأدائهم.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-1",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "خيوط من ذهب",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T03:00:00+02:00",
-      "endTime": "2026-12-28T03:30:00+02:00",
-      "synopsis": "الناس في مطاحن الجوت قرب كولكاتا، حيث تسود ظروف العمل القاسية، يتبع رحلة صناعة الجوت المهددة وتأثيرها على البيئة، وتطرح تساؤلاً حول ما إذا كان سيظهر فرصة للتغيير من رحم المعاناة.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-0",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Final Destination: Bloodlines",
-      "year": 2025,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 115,
-      "startTime": "2026-12-28T03:00:00+02:00",
-      "endTime": "2026-12-28T04:55:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:00  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoon-network-d0-3",
       "channelId": "cartoon-network",
       "category": "kids",
@@ -1518,27 +1308,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-0",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Team Hot Wheels: The Origin of Awesome!",
-      "year": 2014,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 85,
-      "startTime": "2026-12-28T03:10:00+02:00",
-      "endTime": "2026-12-28T04:35:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:10  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d0-15",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -1557,27 +1326,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-2",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "الصين القديمة من الأعلى",
-      "year": 2026,
-      "genre": [
-        "ثقافة"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T03:15:00+02:00",
-      "endTime": "2026-12-28T04:00:00+02:00",
-      "synopsis": "تاريخ يستخدم الدكتور آلان ماكا الأقمار الصناعية والتكنولوجيا لاستكشاف الأسرار الكامنة وراء بناء سور الصين العظيم، مما يقدم رؤية غير مسبوقة للمباني التاريخية.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -1644,69 +1392,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-3",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "تونبو (حلقة12)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T03:30:00+02:00",
-      "endTime": "2026-12-28T04:00:00+02:00",
-      "synopsis": "كوميديا 2024 عندما تقابل لاعبة الغولف الموهوبة تونبو أوي لاعب الجولف المحترف السابق كازويوشي إيغاراشي، الذي يبحث عن بداية جديدة على جزيرة كاجوشيما وتتغير حياتها إلى الأبد.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-2",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "رعاة حول العالم",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T03:30:00+02:00",
-      "endTime": "2026-12-28T04:00:00+02:00",
-      "synopsis": "الناس ينطلق مارك ميشيل وفريقه في رحلة عالمية، وينغمسون في حياة خمسة مجتمعات رعوية متنوعة لاستكشاف ثقافاتهم الفريدة وتحدياتهم وتقاليدهم الدائمة.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-0",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "Flushed Away",
-      "year": 2006,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-28T03:30:00+02:00",
-      "endTime": "2026-12-28T05:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:30  PM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-bein-movies-2-d0-2",
       "channelId": "bein-movies-2",
       "category": "movies",
@@ -1767,27 +1452,6 @@
       "posterAccent": "#FFFFFF",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-action-0",
-      "channelId": "osn-action",
-      "category": "movies",
-      "title": "The Final Destination",
-      "year": 2009,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 105,
-      "startTime": "2026-12-28T03:35:00+02:00",
-      "endTime": "2026-12-28T05:20:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (07:35  PM).",
-      "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -1959,132 +1623,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-4",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "أصحاب المليارات (حلقة3)",
-      "year": 2026,
-      "genre": [
-        "مسلسل"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T04:00:00+02:00",
-      "endTime": "2026-12-28T04:30:00+02:00",
-      "synopsis": "كوميديا 2018 يؤسس ماكس جراهام البالغ من العمر 12 عاماً والموهوب في الهندسة شركة ناشئة مع أصدقائه في مرآب منزله، ويعملون معاً على ابتكار منتج جديد قد يغير مجرى حياتهم. أدريانا دي لييلو, ريكاردو أورتيز",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-3",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "أربعة فصول في الغابة",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 120,
-      "startTime": "2026-12-28T04:00:00+02:00",
-      "endTime": "2026-12-28T06:00:00+02:00",
-      "synopsis": "طبيعة تتفاعل الكائنات الحية مع الطبيعة حيث يتميز كل فصل من فصول السنة بظهور بعضها واختفاء الآخر مما يعطي تنوع للحياة في الغابة.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-3",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "أوروبا من الأعلى",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T04:00:00+02:00",
-      "endTime": "2026-12-28T04:45:00+02:00",
-      "synopsis": "طبيعة رحلة جوية رائعة وغير مسبوقة في أوروبا للاستمتاع بالمناظر الطبيعية المختلفة ومعرفة المزيد عن الثقافات والتقاليد الأخرى وآخر التطورات في كل دولة أوروبية.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-rotana-cinema-eg-0",
-      "channelId": "rotana-cinema-eg",
-      "category": "movies",
-      "title": "The Diver",
-      "year": 2006,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-28T04:00:00+02:00",
-      "endTime": "2026-12-28T06:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
-      "posterColor": "#14532D",
-      "posterAccent": "#22C55E",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-rotana-cinema-ksa-1",
-      "channelId": "rotana-cinema-ksa",
-      "category": "movies",
-      "title": "Matab Sinay",
-      "year": 2006,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-28T04:00:00+02:00",
-      "endTime": "2026-12-28T06:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
-      "posterColor": "#15803D",
-      "posterAccent": "#22C55E",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-rotana-classic-0",
-      "channelId": "rotana-classic",
-      "category": "movies",
-      "title": "Wadaeaan ya huba",
-      "year": 1960,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-28T04:00:00+02:00",
-      "endTime": "2026-12-28T06:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  PM).",
-      "posterColor": "#052E16",
-      "posterAccent": "#4ADE80",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoon-network-d0-4",
       "channelId": "cartoon-network",
       "category": "kids",
@@ -2232,27 +1770,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-5",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "الحرفيين (حلقة26)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-28T04:30:00+02:00",
-      "endTime": "2026-12-28T04:45:00+02:00",
-      "synopsis": "كوميديا تقوم كائنات صغيرة جدًا لا يراها سوى الأطفال بإصلاح جميع الأجهزة والأدوات الكهربائية مع شرح كيفية عملها.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d0-22",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -2274,27 +1791,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-1",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "The Lorax",
-      "year": 2012,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 85,
-      "startTime": "2026-12-28T04:35:00+02:00",
-      "endTime": "2026-12-28T06:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:35  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d0-24",
       "channelId": "cartoonito",
       "category": "kids",
@@ -2313,48 +1809,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-6",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "أفضل أصدقاء فروي (حلقة2)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-28T04:45:00+02:00",
-      "endTime": "2026-12-28T05:00:00+02:00",
-      "synopsis": "خيال 2019 على الرغم من ميولهن المختلفة، فإن الأصدقاء الستة وحيواناتهن الناطقة المحببة قادرون على حل أي مشكلات طارئة أثناء مغامراتهم.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-4",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "الصياد والفريسة",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T04:45:00+02:00",
-      "endTime": "2026-12-28T05:30:00+02:00",
-      "synopsis": "طبيعة متابعة لقصص القتل الأكثر غموضاً، والتي لا يستطيع حتى الخبراء حلها. فبينما يسعى الصيادون إلى الإيقاع بالحيوانات، يجدون أنفسهم فريسة سائغة، حيث عثر على العديد من الجثث المغطاة بجروح مروعة.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -2400,27 +1854,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-1",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "The Chorus",
-      "year": 2004,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-28T04:50:00+02:00",
-      "endTime": "2026-12-28T06:25:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:50  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d0-25",
       "channelId": "cartoonito",
       "category": "kids",
@@ -2442,27 +1875,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-1",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Pi",
-      "year": 1998,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-28T04:55:00+02:00",
-      "endTime": "2026-12-28T06:25:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:55  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d0-24",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -2481,48 +1893,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-7",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "أطفال باكية (حلقة2)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-28T05:00:00+02:00",
-      "endTime": "2026-12-28T05:15:00+02:00",
-      "synopsis": "أسرة تخوض الفتيات الصغيرات الباكية مغامرات مثيرة في عوالم سحرية، حيث تتحول دموعهن إلى قوى سحرية تساعدهن على حل المشاكل. تتفاعل الفتيات الصغيرات ببراءة وشغف، ويستخدمن قواهن لنشر السعادة والحب في كل مكان يذهبن إليه.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-1",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "The Hangover",
-      "year": 2009,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-28T05:00:00+02:00",
-      "endTime": "2026-12-28T07:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:00  PM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -2694,27 +2064,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-8",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "ماروكو الصغيرة (حلقة52)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T05:15:00+02:00",
-      "endTime": "2026-12-28T05:45:00+02:00",
-      "synopsis": "كوميديا 1990 تستطيع ماروكو التغلب على جميع العقبات مهما بلغت درجة صعوبتها، بفضل طريقتها المبدعة فى حل المشكلات. يوكو ميزوتاني, يوساكو يارا",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-bein-movies-2-d0-3",
       "channelId": "bein-movies-2",
       "category": "movies",
@@ -2754,27 +2103,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-action-1",
-      "channelId": "osn-action",
-      "category": "movies",
-      "title": "The Lord of the Rings: The Return of the King",
-      "year": 2003,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 240,
-      "startTime": "2026-12-28T05:20:00+02:00",
-      "endTime": "2026-12-28T09:20:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:20  PM).",
-      "posterColor": "#7F1D1D",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -2838,27 +2166,6 @@
       "posterAccent": "#FFFFFF",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-5",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "جوردون رامزي: أسرار الطعام",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T05:30:00+02:00",
-      "endTime": "2026-12-28T06:15:00+02:00",
-      "synopsis": "سفر مدفوعاً بشغفه للطعام والطبخ، يسافر الطاهي جوردون رامزي حول العالم ليكتشف مكونات لذيذة واستثنائية وأطباقاً جديدة، ويتعاون مع أصحابها الأصليين لإعداد وجبات شهية. جوردون رامزي",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -2967,27 +2274,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-9",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "مكعبات الأرقام (حلقة25)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-28T05:45:00+02:00",
-      "endTime": "2026-12-28T06:00:00+02:00",
-      "synopsis": "تعليم 2019 لنكتشف معاً القيمة الحقيقية لعالم الأرقام بلمسات تعليمية مرحة من مكعبات الأرقام النابضة بالحياة والحركة، ويتمتع كل منها بسمات شخصية مميزة. بيث تشالمرز, مارسيل ماكالا",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d0-32",
       "channelId": "cartoonito",
       "category": "kids",
@@ -3048,132 +2334,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-10",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "كوكب بون بون",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T06:00:00+02:00",
-      "endTime": "2026-12-28T06:45:00+02:00",
-      "synopsis": "أسرة في كوكب بون بون، يخطو الأبطال الكبار خطوات كبيرة في نموهم، ويتعلمون العديد من الدروس القيمة التي تفيدهم في حياتهم.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-4",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "معركة البقاء في المتوسط",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-28T06:00:00+02:00",
-      "endTime": "2026-12-28T07:00:00+02:00",
-      "synopsis": "طبيعة رغم المخاطر والتهديدات اليومية التي تتعرض لها المخلوقات البحرية يومياً في البحرالمتوسط إثر مخلفات المصانع والمزارع، تكافح تلك الكائنات عن طريق التكيف والتطور البيولوجي من أجل البقاء ولكن لا يزال البعض منها مهدداً ...",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-2",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "Megamind",
-      "year": 2010,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-28T06:00:00+02:00",
-      "endTime": "2026-12-28T07:35:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-rotana-cinema-eg-1",
-      "channelId": "rotana-cinema-eg",
-      "category": "movies",
-      "title": "Raghda Motawahesha",
-      "year": 2018,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-28T06:00:00+02:00",
-      "endTime": "2026-12-28T08:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  PM).",
-      "posterColor": "#14532D",
-      "posterAccent": "#22C55E",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-rotana-cinema-ksa-2",
-      "channelId": "rotana-cinema-ksa",
-      "category": "movies",
-      "title": "Saheb El-Maqam",
-      "year": 2020,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-28T06:00:00+02:00",
-      "endTime": "2026-12-28T08:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  PM).",
-      "posterColor": "#15803D",
-      "posterAccent": "#22C55E",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-rotana-classic-1",
-      "channelId": "rotana-classic",
-      "category": "movies",
-      "title": "7 Days in Heaven",
-      "year": 1969,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-28T06:00:00+02:00",
-      "endTime": "2026-12-28T08:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  PM).",
-      "posterColor": "#052E16",
-      "posterAccent": "#4ADE80",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -3303,27 +2463,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-natgeo-ad-d0-6",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "تحقيقات حطام سفن المحيطات",
-      "year": 2026,
-      "genre": [
-        "ثقافة"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T06:15:00+02:00",
-      "endTime": "2026-12-28T07:00:00+02:00",
-      "synopsis": "تاريخ 2021 باستخدام أحدث التقنيات، تقوم مجموعة من الخبراء البحريين والمحققين وعلماء الآثار بالتنقيب في أعماق البحار؛ بحثاً عن حطام السفن واكتشاف قصص العديد من الكوارث. رود ماكدونالد, راج جاتاك",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d0-36",
       "channelId": "cartoonito",
       "category": "kids",
@@ -3363,48 +2502,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-2",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Romance Me in the Wilderness",
-      "year": 2026,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-28T06:25:00+02:00",
-      "endTime": "2026-12-28T07:55:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:25  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-2",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Vicky Cristina Barcelona",
-      "year": 2008,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-28T06:25:00+02:00",
-      "endTime": "2026-12-28T08:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:25  PM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -3597,27 +2694,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-11",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "بليبي (حلقة10)",
-      "year": 2026,
-      "genre": [
-        "ثقافة"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-28T06:45:00+02:00",
-      "endTime": "2026-12-28T07:00:00+02:00",
-      "synopsis": "أطفال 2014 يقدم بليبي للأطفال معلومات مختلفة حول العديد من الأشياء مثل المركبات والحيوانات والأرقام والأشكال. ستيفن جون, كيتلين بيكر",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d0-38",
       "channelId": "cartoonito",
       "category": "kids",
@@ -3744,69 +2820,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-12",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "العمالقة اللذيذة (حلقة20)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-28T07:00:00+02:00",
-      "endTime": "2026-12-28T07:15:00+02:00",
-      "synopsis": "مغامرة تستكشف جينجر وأصدقاؤها المرحون من حيوانات البازلاء ريكس وادي فيجيسورز، حيث يواجهون مشكلات بسيطة ويكتشفون أشياء جديدة ويساعدون بعضهم في مغامرات يومية مليئة بالمرح.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-5",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "في حب الخيول البرية",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-28T07:00:00+02:00",
-      "endTime": "2026-12-28T08:00:00+02:00",
-      "synopsis": "الناس رحلة مذهلة عبر الطبيعة الساحرة في القارة الأمريكية الشمالية حيث شعب التسولكوتين الذي يعرف باسم شعب الخيول بسبب علاقتهم الفريدة بالخيول منذ الأزل.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-7",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "مصنفات العالم الأكثر دموية",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 49,
-      "startTime": "2026-12-28T07:00:00+02:00",
-      "endTime": "2026-12-28T07:49:00+02:00",
-      "synopsis": "طبيعة تزخر الطبيعة بمخلوقات مذهلة وخطيرة. يستكشف فريق ناشيونال جيوجرافيك أخطر الحيوانات الموجودة على الكوكب؛ من أسماك القرش الأبيض والأسود إلى الكوبرا السامة والعناكب.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-bein-movies-2-d0-4",
       "channelId": "bein-movies-2",
       "category": "movies",
@@ -3909,27 +2922,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-13",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "أودبودز (حلقة20)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-28T07:15:00+02:00",
-      "endTime": "2026-12-28T07:30:00+02:00",
-      "synopsis": "كوميديا 2016 سبعة أصدقاء مرحين ومصنوعين من الفرو يحولون الحياة اليومية في أودزفيل إلى مغامرات فوضوية. تتصادم شخصياتهم المختلفة معاً لتحول المهام البسيطة إلى مواقف كوميدية. مارلون دانس هوي, نادية رملي",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -4059,48 +3051,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-14",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "مكعبات الأرقام (حلقة25)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-28T07:30:00+02:00",
-      "endTime": "2026-12-28T07:45:00+02:00",
-      "synopsis": "تعليم 2019 لنكتشف معاً القيمة الحقيقية لعالم الأرقام بلمسات تعليمية مرحة من مكعبات الأرقام النابضة بالحياة والحركة، ويتمتع كل منها بسمات شخصية مميزة. بيث تشالمرز, مارسيل ماكالا",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-2",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "Overboard",
-      "year": 2018,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-28T07:30:00+02:00",
-      "endTime": "2026-12-28T09:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:30  PM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d0-36",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -4161,27 +3111,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-3",
-      "channelId": "osn-family",
-      "category": "movies",
-      "title": "An American Girl: Chrissa Stands Strong",
-      "year": 2009,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 93,
-      "startTime": "2026-12-28T07:35:00+02:00",
-      "endTime": "2026-12-28T09:08:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:35  PM).",
-      "posterColor": "#4C1D95",
-      "posterAccent": "#FB7185",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -4269,27 +3198,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-15",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "بلوي (حلقة2526)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T07:45:00+02:00",
-      "endTime": "2026-12-28T08:15:00+02:00",
-      "synopsis": "الرسوم المتحركة 2018 يستطع بلوي وكلوي فعل أي شىء للحفاظ على حديقة ألعابهم المقدسة ومن أجل ذلك يخوضوا الكثير من المغامرات ضد الملكة جريدي. ديفيد ماكورماك, ميلان زانيتي",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d0-44",
       "channelId": "cartoonito",
       "category": "kids",
@@ -4329,27 +3237,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-8",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "مزرعة بول المذهلة",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 26,
-      "startTime": "2026-12-28T07:49:00+02:00",
-      "endTime": "2026-12-28T08:15:00+02:00",
-      "synopsis": "طبيعة ثلاثة أجيال من عائلة بول يوحدون جهودهم لبناء إمبراطوريتهم ومواجهة أكبر تحد لهم حتى الآن؛ وهو بناء مزرعة عائلية من ثلاث مئة وخمسين فداناً من الأراضي البكر.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -4413,111 +3300,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-3",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "I'll Be Seeing You",
-      "year": 2026,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-28T07:55:00+02:00",
-      "endTime": "2026-12-28T09:25:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:55  PM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-6",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "المجتمع الرقمي العربي",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-28T08:00:00+02:00",
-      "endTime": "2026-12-28T09:00:00+02:00",
-      "synopsis": "العلوم يستكشف تأثير المحتوى الرقمي على المجتمع العربي من خلال متابعة صناع المحتوى الأكثر تأثيراً وكيف يساهمون في تشكيل وعي الجمهور وأسئلته وقيمه.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-3",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "Hachi: A Dog's Tale",
-      "year": 2009,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 95,
-      "startTime": "2026-12-28T08:00:00+02:00",
-      "endTime": "2026-12-28T09:35:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:00  AM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-rotana-cinema-eg-2",
-      "channelId": "rotana-cinema-eg",
-      "category": "movies",
-      "title": "Sab'e Alboromba",
-      "year": 2019,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-28T08:00:00+02:00",
-      "endTime": "2026-12-28T10:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:00  AM).",
-      "posterColor": "#14532D",
-      "posterAccent": "#22C55E",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-rotana-cinema-ksa-3",
-      "channelId": "rotana-cinema-ksa",
-      "category": "movies",
-      "title": "Leeh Teasheha Lewahdak",
-      "year": 2024,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-28T08:00:00+02:00",
-      "endTime": "2026-12-28T10:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:00  AM).",
-      "posterColor": "#15803D",
-      "posterAccent": "#22C55E",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -4623,48 +3405,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-16",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "كوكب بون بون",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T08:15:00+02:00",
-      "endTime": "2026-12-28T08:45:00+02:00",
-      "synopsis": "أسرة في كوكب بون بون، يخطو الأبطال الكبار خطوات كبيرة في نموهم، ويتعلمون العديد من الدروس القيمة التي تفيدهم في حياتهم.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-9",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "براري منغوليا",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T08:15:00+02:00",
-      "endTime": "2026-12-28T09:00:00+02:00",
-      "synopsis": "طبيعة استكشاف للجمال المذهل لصحراء منغوليا الشاسعة، وهي أرض تزخر بالحياة البرية المتنوعة والمناظر الطبيعية المذهلة التي تترك انطباعاً دائماً.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -4857,27 +3597,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-17",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "العمالقة اللذيذة (حلقة20)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-28T08:45:00+02:00",
-      "endTime": "2026-12-28T09:00:00+02:00",
-      "synopsis": "مغامرة تستكشف جينجر وأصدقاؤها المرحون من حيوانات البازلاء ريكس وادي فيجيسورز، حيث يواجهون مشكلات بسيطة ويكتشفون أشياء جديدة ويساعدون بعضهم في مغامرات يومية مليئة بالمرح.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-baraem-d0-22",
       "channelId": "baraem",
       "category": "kids",
@@ -4917,90 +3636,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-18",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "أودبودز (حلقة20)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-28T09:00:00+02:00",
-      "endTime": "2026-12-28T09:15:00+02:00",
-      "synopsis": "كوميديا 2016 سبعة أصدقاء مرحين ومصنوعين من الفرو يحولون الحياة اليومية في أودزفيل إلى مغامرات فوضوية. تتصادم شخصياتهم المختلفة معاً لتحول المهام البسيطة إلى مواقف كوميدية. مارلون دانس هوي, نادية رملي",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-7",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "غزاة أمريكا اللاتينية",
-      "year": 2026,
-      "genre": [
-        "ثقافة"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-28T09:00:00+02:00",
-      "endTime": "2026-12-28T10:00:00+02:00",
-      "synopsis": "تاريخ نظرة شاملة ومتعمقة لكيفية تطور الغزو الإسباني لإمبراطورية الإنكا، مع تفصيل الانهيار الدراماتيكي لهذه الإمبراطورية العظيمة، أكبر حضارة في الأمريكتين.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-10",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "سكك حديد روكي ماونتن",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T09:00:00+02:00",
-      "endTime": "2026-12-28T09:45:00+02:00",
-      "synopsis": "طبيعة رغم التطورات الهندسية الحديثة، تعد مهمة العاملين في قطارات الشحن والركاب بكندا صعبة للغاية؛ حيث يواجهون مخاطر طبيعية متعددة مثل الانهيارات الجليدية والصخرية، بالإضافة إلى تهديدات الحيوانات البرية.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-rotana-classic-2",
-      "channelId": "rotana-classic",
-      "category": "movies",
-      "title": "Muhimat fi tal 'abib",
-      "year": 1992,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 120,
-      "startTime": "2026-12-28T09:00:00+02:00",
-      "endTime": "2026-12-28T11:00:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  AM).",
-      "posterColor": "#052E16",
-      "posterAccent": "#4ADE80",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -5256,27 +3891,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-19",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "مكعبات الأرقام (حلقة25)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-28T09:15:00+02:00",
-      "endTime": "2026-12-28T09:30:00+02:00",
-      "synopsis": "تعليم 2019 لنكتشف معاً القيمة الحقيقية لعالم الأرقام بلمسات تعليمية مرحة من مكعبات الأرقام النابضة بالحياة والحركة، ويتمتع كل منها بسمات شخصية مميزة. بيث تشالمرز, مارسيل ماكالا",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d0-52",
       "channelId": "cartoonito",
       "category": "kids",
@@ -5316,27 +3930,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-4",
-      "channelId": "osn-premiere",
-      "category": "movies",
-      "title": "Two for Tee",
-      "year": 2026,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-28T09:25:00+02:00",
-      "endTime": "2026-12-28T10:55:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:25  AM).",
-      "posterColor": "#450A0A",
-      "posterAccent": "#FF1744",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -5403,27 +3996,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-20",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "بلوي (حلقة2526)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T09:30:00+02:00",
-      "endTime": "2026-12-28T10:15:00+02:00",
-      "synopsis": "الرسوم المتحركة 2018 يستطع بلوي وكلوي فعل أي شىء للحفاظ على حديقة ألعابهم المقدسة ومن أجل ذلك يخوضوا الكثير من المغامرات ضد الملكة جريدي. ديفيد ماكورماك, ميلان زانيتي",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-baraem-d0-29",
       "channelId": "baraem",
       "category": "kids",
@@ -5442,27 +4014,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-4",
-      "channelId": "osn-hollywood",
-      "category": "movies",
-      "title": "The Artist",
-      "year": 2011,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 100,
-      "startTime": "2026-12-28T09:35:00+02:00",
-      "endTime": "2026-12-28T11:15:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:35  AM).",
-      "posterColor": "#2D0A14",
-      "posterAccent": "#FF4066",
-      "cast": [],
-      "director": "elCinema Live Guide",
       "source": "elcinema-live"
     },
     {
@@ -5592,27 +4143,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-natgeo-ad-d0-11",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "الدفاع عن أوروبا",
-      "year": 2026,
-      "genre": [
-        "ثقافة"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T09:45:00+02:00",
-      "endTime": "2026-12-28T10:30:00+02:00",
-      "synopsis": "تاريخ تكشف ألف عام من التاريخ عن الإستراتيجيات والدفاعات المنسية التي شكلت حدود أوروبا. وتلعب هذه القصص والهياكل، التي غالباً ما يتم تجاهلها، دوراً حاسماً في تشكيل الأمم وسعيها نحو الأمان.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-discovery-osn-d0-13",
       "channelId": "discovery-osn",
       "category": "documentaries",
@@ -5655,7 +4185,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-2",
+      "id": "elc-osn-action-0",
       "channelId": "osn-action",
       "category": "movies",
       "title": "John Wick: Chapter 2",
@@ -5718,49 +4248,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-aljazeera-doc-d0-8",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "آسيا ثقافة الشاي",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-28T10:00:00+02:00",
-      "endTime": "2026-12-28T11:00:00+02:00",
-      "synopsis": "ثقافة يستعرض نشأة الشاي بأنواعه في الصين حيث مجرد اختلافات في التربة والمناخ تؤثر على كون الشاي أخضر أو أسود، وقد ازداد انتشاره لدرجة توفره في الأماكن العامة في الصين والبيوت التقليدية في اليابان ثم كوريا.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-3",
-      "channelId": "mbc2",
-      "category": "movies",
-      "title": "Venom: Let There Be Carnage",
-      "year": 2021,
-      "genre": [
-        "أفلام"
-      ],
-      "rating": 7.6,
-      "ageRating": "PG-13",
-      "durationMinutes": 90,
-      "startTime": "2026-12-28T10:00:00+02:00",
-      "endTime": "2026-12-28T11:30:00+02:00",
-      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (02:00  AM).",
-      "posterColor": "#1E293B",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "elCinema Live Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-rotana-cinema-eg-3",
+      "id": "elc-rotana-cinema-eg-0",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "Almish Muhandis Hassan",
@@ -5781,7 +4269,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-4",
+      "id": "elc-rotana-cinema-ksa-0",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "Al-Dealer",
@@ -5883,27 +4371,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-21",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "ماروكو الصغيرة (حلقة52)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 75,
-      "startTime": "2026-12-28T10:15:00+02:00",
-      "endTime": "2026-12-28T11:30:00+02:00",
-      "synopsis": "كوميديا 1990 تستطيع ماروكو التغلب على جميع العقبات مهما بلغت درجة صعوبتها، بفضل طريقتها المبدعة فى حل المشكلات. يوكو ميزوتاني, يوساكو يارا",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -6054,27 +4521,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-natgeo-ad-d0-12",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "الصياد والفريسة",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T10:30:00+02:00",
-      "endTime": "2026-12-28T11:15:00+02:00",
-      "synopsis": "طبيعة متابعة لقصص القتل الأكثر غموضاً، والتي لا يستطيع حتى الخبراء حلها. فبينما يسعى الصيادون إلى الإيقاع بالحيوانات، يجدون أنفسهم فريسة سائغة، حيث عثر على العديد من الجثث المغطاة بجروح مروعة.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-discovery-osn-d0-14",
       "channelId": "discovery-osn",
       "category": "documentaries",
@@ -6201,7 +4647,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-5",
+      "id": "elc-osn-premiere-0",
       "channelId": "osn-premiere",
       "category": "movies",
       "title": "Mountainhead",
@@ -6285,28 +4731,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-aljazeera-doc-d0-9",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "ألغاز العلم الكبرى",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 120,
-      "startTime": "2026-12-28T11:00:00+02:00",
-      "endTime": "2026-12-28T13:00:00+02:00",
-      "synopsis": "العلوم رغم التطورات العلمية المتطردة في مجالات عديدة، يبقى العلم حائراً أمام ظواهر كونية صادمة وغير متوقعة كالعواصف الشمسية. يستمر البحث في العديد من الألغاز، ولكن على العلم أيضاً أن يكون على أهبة الاستعداد للتعامل مع ...",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-rotana-classic-3",
+      "id": "elc-rotana-classic-0",
       "channelId": "rotana-classic",
       "category": "movies",
       "title": "The Lady of the Palace",
@@ -6453,28 +4878,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-natgeo-ad-d0-13",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "جوردون رامزي: أسرار الطعام",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T11:15:00+02:00",
-      "endTime": "2026-12-28T12:00:00+02:00",
-      "synopsis": "سفر مدفوعاً بشغفه للطعام والطبخ، يسافر الطاهي جوردون رامزي حول العالم ليكتشف مكونات لذيذة واستثنائية وأطباقاً جديدة، ويتعاون مع أصحابها الأصليين لإعداد وجبات شهية. جوردون رامزي",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-hollywood-5",
+      "id": "elc-osn-hollywood-0",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "Ghosts of Girlfriends Past",
@@ -6618,27 +5022,6 @@
       "posterAccent": "#FFFFFF",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-22",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "عائلة المودة (حلقة14)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-28T11:30:00+02:00",
-      "endTime": "2026-12-28T11:45:00+02:00",
-      "synopsis": "مغامرة 2023 تعيش عائلة المودة في قرية صغيرة حيث يخوضوا مغامرات ورحلات يومية ويتعاون الأب والأم والأطفال الأذكياء مع جيرانهم وأصدقائهم لحل المشكلات الغريبة، وتعلم قيم المحبة والتعاون. هلا الحلواني, جمانة ثابت",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -6789,27 +5172,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-23",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "أطفال باكية (حلقة3)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-28T11:45:00+02:00",
-      "endTime": "2026-12-28T12:00:00+02:00",
-      "synopsis": "أسرة تخوض الفتيات الصغيرات الباكية مغامرات مثيرة في عوالم سحرية، حيث تتحول دموعهن إلى قوى سحرية تساعدهن على حل المشاكل. تتفاعل الفتيات الصغيرات ببراءة وشغف، ويستخدمن قواهن لنشر السعادة والحب في كل مكان يذهبن إليه.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-bein-movies-4-d0-8",
       "channelId": "bein-movies-4",
       "category": "movies",
@@ -6915,49 +5277,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-24",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "ذات الشعر الأحمر (حلقة1)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T12:00:00+02:00",
-      "endTime": "2026-12-28T12:30:00+02:00",
-      "synopsis": "أسرة تواجه فتاة يتيمة ذات خيال واسع تحديات الحياة والفقر وتحاول تخطي التنمر الذي تتعرض له بسبب شعرها الأحمر. وتنمو وسط عائلة جديدة مليئة بالمفاجآت فتكتشف قوة الإرادة والشجاعة في مواجهة الصعاب.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-14",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "تحقيقات حطام سفن المحيطات",
-      "year": 2026,
-      "genre": [
-        "ثقافة"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T12:00:00+02:00",
-      "endTime": "2026-12-28T12:45:00+02:00",
-      "synopsis": "تاريخ 2021 باستخدام أحدث التقنيات، تقوم مجموعة من الخبراء البحريين والمحققين وعلماء الآثار بالتنقيب في أعماق البحار؛ بحثاً عن حطام السفن واكتشاف قصص العديد من الكوارث. رود ماكدونالد, راج جاتاك",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-4",
+      "id": "elc-mbc2-0",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Nerve",
@@ -6978,7 +5298,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-3",
+      "id": "elc-osn-action-1",
       "channelId": "osn-action",
       "category": "movies",
       "title": "John Wick: Chapter 3 - Parabellum",
@@ -6999,7 +5319,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-eg-4",
+      "id": "elc-rotana-cinema-eg-1",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "El Ankaboot",
@@ -7020,7 +5340,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-5",
+      "id": "elc-rotana-cinema-ksa-1",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "Eyoun Al-Saqr",
@@ -7272,27 +5592,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-25",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "دورايمون (حلقة43)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T12:30:00+02:00",
-      "endTime": "2026-12-28T13:00:00+02:00",
-      "synopsis": "عمل 2005 يصل دورايمون، القط الآلى المسافر عبر الزمن والمسلح بأدوات مستقبلية، إلى الماضي ليرشد الفتى نوبيتا نوبي التعيس نحو الثقة والشجاعة ومستقبل أكثر إشراقًا. واسابي ميزوتا, ميجومي أوهارا",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d0-69",
       "channelId": "cartoonito",
       "category": "kids",
@@ -7377,28 +5676,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-natgeo-ad-d0-15",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "روح المحيط",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T12:45:00+02:00",
-      "endTime": "2026-12-28T13:30:00+02:00",
-      "synopsis": "الحيوانات تزدهر الحياة البحرية من خلال الروابط المعقدة المختلفة تحت الأمواج. فتكشف لقطات مذهلة تحت الماء عن التوازن الدقيق للأنظمة البيئية في المحيط ودور التنوع الحيوي في استمراريتها.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-6",
+      "id": "elc-osn-premiere-1",
       "channelId": "osn-premiere",
       "category": "movies",
       "title": "Judas and the Black Messiah",
@@ -7461,7 +5739,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-6",
+      "id": "elc-osn-hollywood-1",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "Chéri",
@@ -7542,48 +5820,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-26",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "بوليانا (حلقة45)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T13:00:00+02:00",
-      "endTime": "2026-12-28T13:45:00+02:00",
-      "synopsis": "أسرة 1986 تنقلب حياة فتاة يتيمة صغيرة رأسًا على عقب عندما تضطر إلى الانتقال للعيش في بلدة بيلفينجفيل مع أحد أقاربها بسبب وفاة والديها.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-10",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "حماية كهف سون دونج",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T13:00:00+02:00",
-      "endTime": "2026-12-28T13:30:00+02:00",
-      "synopsis": "طبيعة رحلة إلى باطن كهف فونغ نها - كي بانغ الواقع في شمال فيتنام والمدرج على قائمة التراث العالمي لليونسكو. هذا الكهف الذي يعتبر أكبر في العالم يشكل معجزة استثنائية حيث يتميز باحتوائه على بحيرة وغابة وسحب ونظام بيئي نادر.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -7818,48 +6054,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-aljazeera-doc-d0-11",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "خبايا جبل أوليمبوس",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T13:30:00+02:00",
-      "endTime": "2026-12-28T14:00:00+02:00",
-      "synopsis": "طبيعة مغامرة استكشافية مثيرة وممتعة في أحد أغرب المناطق في العالم وهو جبل أوليمبوس الذي كان يعد موطن للآلهة في الأساطير اليونانية. والآن، العلماء يعملون على قدم وساق لفهم ظواهره الغريبة.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-16",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "الصين القديمة من الأعلى",
-      "year": 2026,
-      "genre": [
-        "ثقافة"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T13:30:00+02:00",
-      "endTime": "2026-12-28T14:15:00+02:00",
-      "synopsis": "تاريخ يستخدم الدكتور آلان ماكا الأقمار الصناعية والتكنولوجيا لاستكشاف الأسرار الكامنة وراء بناء سور الصين العظيم، مما يقدم رؤية غير مسبوقة للمباني التاريخية.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-bein-movies-4-d0-9",
       "channelId": "bein-movies-4",
       "category": "movies",
@@ -7965,27 +6159,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-27",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "عائلة المودة (حلقة14)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-28T13:45:00+02:00",
-      "endTime": "2026-12-28T14:00:00+02:00",
-      "synopsis": "مغامرة 2023 تعيش عائلة المودة في قرية صغيرة حيث يخوضوا مغامرات ورحلات يومية ويتعاون الأب والأم والأطفال الأذكياء مع جيرانهم وأصدقائهم لحل المشكلات الغريبة، وتعلم قيم المحبة والتعاون. هلا الحلواني, جمانة ثابت",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d0-64",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -8070,49 +6243,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-28",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "ماروكو الصغيرة (حلقة52)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-28T14:00:00+02:00",
-      "endTime": "2026-12-28T15:00:00+02:00",
-      "synopsis": "كوميديا 1990 تستطيع ماروكو التغلب على جميع العقبات مهما بلغت درجة صعوبتها، بفضل طريقتها المبدعة فى حل المشكلات. يوكو ميزوتاني, يوساكو يارا",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-12",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "شيفرة سانتوريني",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-28T14:00:00+02:00",
-      "endTime": "2026-12-28T15:00:00+02:00",
-      "synopsis": "طبيعة ينطلق مجموعة من العلماء من عدة دول في مهمة تحبس الأنفاس للتحقيق في لغز أحد أخطر البراكين في العالم؛ وهو جزيرة سانتوريني اليونانية. يغوص العلماء في أعماق البحر لاستخراج عينات صخرية والبحث عن إجابات لأسئلة حيرت ...",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-rotana-cinema-eg-5",
+      "id": "elc-rotana-cinema-eg-2",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "Ashbah Europa",
@@ -8133,7 +6264,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-6",
+      "id": "elc-rotana-cinema-ksa-2",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "El Eskandrany",
@@ -8154,7 +6285,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-classic-4",
+      "id": "elc-rotana-classic-1",
       "channelId": "rotana-classic",
       "category": "movies",
       "title": "Ibn Hamido",
@@ -8259,7 +6390,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-4",
+      "id": "elc-osn-action-2",
       "channelId": "osn-action",
       "category": "movies",
       "title": "John Wick: Chapter 4",
@@ -8301,28 +6432,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-natgeo-ad-d0-17",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "أوروبا من الأعلى",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T14:15:00+02:00",
-      "endTime": "2026-12-28T15:00:00+02:00",
-      "synopsis": "طبيعة رحلة جوية رائعة وغير مسبوقة في أوروبا للاستمتاع بالمناظر الطبيعية المختلفة ومعرفة المزيد عن الثقافات والتقاليد الأخرى وآخر التطورات في كل دولة أوروبية.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-5",
+      "id": "elc-mbc2-1",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Venom",
@@ -8364,7 +6474,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-7",
+      "id": "elc-osn-hollywood-2",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "The Prestige",
@@ -8616,7 +6726,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-7",
+      "id": "elc-osn-premiere-2",
       "channelId": "osn-premiere",
       "category": "movies",
       "title": "Cry Macho",
@@ -8697,69 +6807,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-29",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "سحر جويلبت (حلقة25)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T15:00:00+02:00",
-      "endTime": "2026-12-28T15:30:00+02:00",
-      "synopsis": "الرسوم المتحركة 2009 يلتحق لونا وروبي وأصدقاؤهم في جويل لاند بمدرسة سحرية، ويواجهون تجارب ليصبحوا سحرة مكتملين، بينها إقتناء التعاويذ والدفاع عن عالمهم من قوى الظلام.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-13",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "بيوت سياسية",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-28T15:00:00+02:00",
-      "endTime": "2026-12-28T16:00:00+02:00",
-      "synopsis": "الناس يلقي الضوء على التأثير الكبير للعائلات اللبنانية العريقة على الحياة السياسية والاجتماعية في البلاد.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-18",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "براري منغوليا",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T15:00:00+02:00",
-      "endTime": "2026-12-28T15:45:00+02:00",
-      "synopsis": "طبيعة استكشاف للجمال المذهل لصحراء منغوليا الشاسعة، وهي أرض تزخر بالحياة البرية المتنوعة والمناظر الطبيعية المذهلة التي تترك انطباعاً دائماً.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -9057,27 +7104,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-30",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "المقاتلين الصغار (حلقة13)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T15:30:00+02:00",
-      "endTime": "2026-12-28T16:00:00+02:00",
-      "synopsis": "عمل 2011 في عالم تمتلئ فيه الساحات بروبوتات قوية، ينطلق بان في مغامرة مليئة بالتحديات ويقاتل بروبوته المميز لحماية من يحب ويكتشف الشجاعة والصداقة وسط معارك قوية ومشوقة.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d0-83",
       "channelId": "cartoonito",
       "category": "kids",
@@ -9246,27 +7272,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-natgeo-ad-d0-19",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "الصياد والفريسة",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T15:45:00+02:00",
-      "endTime": "2026-12-28T16:30:00+02:00",
-      "synopsis": "طبيعة متابعة لقصص القتل الأكثر غموضاً، والتي لا يستطيع حتى الخبراء حلها. فبينما يسعى الصيادون إلى الإيقاع بالحيوانات، يجدون أنفسهم فريسة سائغة، حيث عثر على العديد من الجثث المغطاة بجروح مروعة.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoonito-d0-85",
       "channelId": "cartoonito",
       "category": "kids",
@@ -9372,49 +7377,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-31",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "عائلة المودة (حلقة14)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 15,
-      "startTime": "2026-12-28T16:00:00+02:00",
-      "endTime": "2026-12-28T16:15:00+02:00",
-      "synopsis": "مغامرة 2023 تعيش عائلة المودة في قرية صغيرة حيث يخوضوا مغامرات ورحلات يومية ويتعاون الأب والأم والأطفال الأذكياء مع جيرانهم وأصدقائهم لحل المشكلات الغريبة، وتعلم قيم المحبة والتعاون. هلا الحلواني, جمانة ثابت",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-14",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "حكاية مسجد",
-      "year": 2026,
-      "genre": [
-        "ثقافة"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-28T16:00:00+02:00",
-      "endTime": "2026-12-28T17:00:00+02:00",
-      "synopsis": "تاريخ نسافر عبر مساجد العالم لنتعرف على حكاياتها غير المروية، ونتأمل تصاميمها وزخرفاتها، ونستكشف من خلالها التحولات الثقافية والاجتماعية التي كانت شاهدةً عليها عبر الزمن.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-rotana-cinema-eg-6",
+      "id": "elc-rotana-cinema-eg-3",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "Bear El-Khyana",
@@ -9435,7 +7398,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-7",
+      "id": "elc-rotana-cinema-ksa-3",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "Zay El Naharda",
@@ -9456,7 +7419,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-classic-5",
+      "id": "elc-rotana-classic-2",
       "channelId": "rotana-classic",
       "category": "movies",
       "title": "Kesat Hoby",
@@ -9558,27 +7521,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-32",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "تونبو (حلقة13)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T16:15:00+02:00",
-      "endTime": "2026-12-28T17:00:00+02:00",
-      "synopsis": "كوميديا 2024 عندما تقابل لاعبة الغولف الموهوبة تونبو أوي لاعب الجولف المحترف السابق كازويوشي إيغاراشي، الذي يبحث عن بداية جديدة على جزيرة كاجوشيما وتتغير حياتها إلى الأبد.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -9687,28 +7629,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-natgeo-ad-d0-20",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "الحقائق الغريبة",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 22,
-      "startTime": "2026-12-28T16:30:00+02:00",
-      "endTime": "2026-12-28T16:52:00+02:00",
-      "synopsis": "أطفال اكتشاف أغرب الحقائق وأكثرها إثارة للدهشة والضحك عن الحيوانات والطبيعة والحياة اليومية، والحصول على معلومات مفاجئة تجعل الجمهور ترى العالم من زاوية مختلفة تماماً.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-6",
+      "id": "elc-mbc2-2",
       "channelId": "mbc2",
       "category": "movies",
       "title": "The Good German",
@@ -9771,7 +7692,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-8",
+      "id": "elc-osn-premiere-3",
       "channelId": "osn-premiere",
       "category": "movies",
       "title": "The Little Things",
@@ -9792,7 +7713,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-8",
+      "id": "elc-osn-hollywood-3",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "Interstellar",
@@ -9918,27 +7839,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-natgeo-ad-d0-21",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "الحقائق الغريبة",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 21,
-      "startTime": "2026-12-28T16:52:00+02:00",
-      "endTime": "2026-12-28T17:13:00+02:00",
-      "synopsis": "أطفال اكتشاف أغرب الحقائق وأكثرها إثارة للدهشة والضحك عن الحيوانات والطبيعة والحياة اليومية، والحصول على معلومات مفاجئة تجعل الجمهور ترى العالم من زاوية مختلفة تماماً.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-baraem-d0-78",
       "channelId": "baraem",
       "category": "kids",
@@ -9960,7 +7860,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-5",
+      "id": "elc-osn-action-3",
       "channelId": "osn-action",
       "category": "movies",
       "title": "Dune: Part Two",
@@ -9999,48 +7899,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-33",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "أمير التنس (حلقة156)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-28T17:00:00+02:00",
-      "endTime": "2026-12-28T18:00:00+02:00",
-      "synopsis": "عمل 2001 ريوما إتشيزين طفل يبلغ من العمر 12 عاماً وهو أحد العباقرة في لعبة التنس. ينضم إلى فريق قوي حيث يبدأ في تطوير مهاراته للمشاركة في بطولة مهمة، كما يكتشف أهمية لعب التنس بالنسبة له. جونيتشي سووابي, إريك ديفيز",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-15",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "هلال في وجه النازية",
-      "year": 2026,
-      "genre": [
-        "ثقافة"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-28T17:00:00+02:00",
-      "endTime": "2026-12-28T18:00:00+02:00",
-      "synopsis": "تاريخ في زمن الاجتياح النازي لفرنسا، وجد مئات اليهود الأمان في جامع باريس الكبير ومؤسسات إسلامية أخرى، حيث ضحى المسلمون بحياتهم وأخفوهم من خطر الاعتقال والموت.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -10188,27 +8046,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-22",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "تحقيقات حطام سفن المحيطات",
-      "year": 2026,
-      "genre": [
-        "ثقافة"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 47,
-      "startTime": "2026-12-28T17:13:00+02:00",
-      "endTime": "2026-12-28T18:00:00+02:00",
-      "synopsis": "تاريخ 2021 باستخدام أحدث التقنيات، تقوم مجموعة من الخبراء البحريين والمحققين وعلماء الآثار بالتنقيب في أعماق البحار؛ بحثاً عن حطام السفن واكتشاف قصص العديد من الكوارث. رود ماكدونالد, راج جاتاك",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -10632,70 +8469,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-34",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "بوليانا (حلقة45)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T18:00:00+02:00",
-      "endTime": "2026-12-28T18:30:00+02:00",
-      "synopsis": "أسرة 1986 تنقلب حياة فتاة يتيمة صغيرة رأسًا على عقب عندما تضطر إلى الانتقال للعيش في بلدة بيلفينجفيل مع أحد أقاربها بسبب وفاة والديها.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-16",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "المجتمع الرقمي العربي",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-28T18:00:00+02:00",
-      "endTime": "2026-12-28T19:00:00+02:00",
-      "synopsis": "العلوم يستكشف تأثير المحتوى الرقمي على المجتمع العربي من خلال متابعة صناع المحتوى الأكثر تأثيراً وكيف يساهمون في تشكيل وعي الجمهور وأسئلته وقيمه.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-23",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "دكتور أوكلي، طبيب بيطري في يوكون",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 42,
-      "startTime": "2026-12-28T18:00:00+02:00",
-      "endTime": "2026-12-28T18:42:00+02:00",
-      "synopsis": "الحيوانات الدكتورة أوكلي هي الطبيبة البيطرية الوحيدة في منطقة يوكون، حيث تعالج جميع أنواع الحيوانات الأليفة والماشية، من الحيوانات البرية والمهددة بالانقراض إلى الحيوانات البرية. توازن بين هذه المهنة الشاقة وكونها زوجة ...",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-4",
+      "id": "elc-osn-family-0",
       "channelId": "osn-family",
       "category": "movies",
       "title": "Penguins of Madagascar",
@@ -10716,7 +8490,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-eg-7",
+      "id": "elc-rotana-cinema-eg-4",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "Farhaan Melaazem Adam",
@@ -10737,7 +8511,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-8",
+      "id": "elc-rotana-cinema-ksa-4",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "Jarimat 'iilaa rubue",
@@ -10758,7 +8532,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-classic-6",
+      "id": "elc-rotana-classic-3",
       "channelId": "rotana-classic",
       "category": "movies",
       "title": "Balagh lilraay aleami",
@@ -11031,28 +8805,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-35",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "ماروكو الصغيرة (حلقة52)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T18:30:00+02:00",
-      "endTime": "2026-12-28T19:00:00+02:00",
-      "synopsis": "كوميديا 1990 تستطيع ماروكو التغلب على جميع العقبات مهما بلغت درجة صعوبتها، بفضل طريقتها المبدعة فى حل المشكلات. يوكو ميزوتاني, يوساكو يارا",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-7",
+      "id": "elc-mbc2-3",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Argo",
@@ -11157,7 +8910,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-9",
+      "id": "elc-osn-premiere-4",
       "channelId": "osn-premiere",
       "category": "movies",
       "title": "In the Heights",
@@ -11196,27 +8949,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-24",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "مزرعة بول المذهلة",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 23,
-      "startTime": "2026-12-28T18:42:00+02:00",
-      "endTime": "2026-12-28T19:05:00+02:00",
-      "synopsis": "طبيعة ثلاثة أجيال من عائلة بول يوحدون جهودهم لبناء إمبراطوريتهم ومواجهة أكبر تحد لهم حتى الآن؛ وهو بناء مزرعة عائلية من ثلاث مئة وخمسين فداناً من الأراضي البكر.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -11367,48 +9099,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-36",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "سحر جويلبت (حلقة25)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T19:00:00+02:00",
-      "endTime": "2026-12-28T19:30:00+02:00",
-      "synopsis": "الرسوم المتحركة 2009 يلتحق لونا وروبي وأصدقاؤهم في جويل لاند بمدرسة سحرية، ويواجهون تجارب ليصبحوا سحرة مكتملين، بينها إقتناء التعاويذ والدفاع عن عالمهم من قوى الظلام.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-17",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "شاكلتون.. الرحلة المستحيلة",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-28T19:00:00+02:00",
-      "endTime": "2026-12-28T20:00:00+02:00",
-      "synopsis": "طبيعة يواجه ثمانية وعشرون مغامراً شجاعاً في قلب الجليد القاسي صراعاً مريراً من أجل البقاء على قيد الحياة بعد أن تقطعت بهم السبل. يستعرض الرحلة المستحيلة التي يعيد تيم جارفيس إحياءها في تحدي أسطوري.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-cartoon-network-d0-19",
       "channelId": "cartoon-network",
       "category": "kids",
@@ -11469,27 +9159,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-25",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "أفضل ما في العالم مع أنطوني بوروفسكي",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 55,
-      "startTime": "2026-12-28T19:05:00+02:00",
-      "endTime": "2026-12-28T20:00:00+02:00",
-      "synopsis": "سفر من شوارع باريس إلى قلب مدينة مكسيكو، ومن أحياء لندن إلى زوايا نيويورك النابضة بالحياة، ينطلق أنطوني بوروفسكي في رحلة للبحث عن المزيج المثالي من الطعام والثقافة والمغامرة.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -11577,7 +9246,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-9",
+      "id": "elc-osn-hollywood-4",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "The Chorus",
@@ -11703,28 +9372,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-37",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "تونبو (حلقة13)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T19:30:00+02:00",
-      "endTime": "2026-12-28T20:00:00+02:00",
-      "synopsis": "كوميديا 2024 عندما تقابل لاعبة الغولف الموهوبة تونبو أوي لاعب الجولف المحترف السابق كازويوشي إيغاراشي، الذي يبحث عن بداية جديدة على جزيرة كاجوشيما وتتغير حياتها إلى الأبد.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-family-5",
+      "id": "elc-osn-family-1",
       "channelId": "osn-family",
       "category": "movies",
       "title": "Mr. Peabody & Sherman",
@@ -11808,7 +9456,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-6",
+      "id": "elc-osn-action-4",
       "channelId": "osn-action",
       "category": "movies",
       "title": "Edge of Tomorrow",
@@ -11976,70 +9624,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-38",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "المقاتلين الصغار (حلقة13)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T20:00:00+02:00",
-      "endTime": "2026-12-28T20:30:00+02:00",
-      "synopsis": "عمل 2011 في عالم تمتلئ فيه الساحات بروبوتات قوية، ينطلق بان في مغامرة مليئة بالتحديات ويقاتل بروبوته المميز لحماية من يحب ويكتشف الشجاعة والصداقة وسط معارك قوية ومشوقة.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-18",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "شاكلتون.. الرحلة المستحيلة",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T20:00:00+02:00",
-      "endTime": "2026-12-28T20:30:00+02:00",
-      "synopsis": "طبيعة يواجه ثمانية وعشرون مغامراً شجاعاً في قلب الجليد القاسي صراعاً مريراً من أجل البقاء على قيد الحياة بعد أن تقطعت بهم السبل. يستعرض الرحلة المستحيلة التي يعيد تيم جارفيس إحياءها في تحدي أسطوري.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-26",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "عصر التنين",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 50,
-      "startTime": "2026-12-28T20:00:00+02:00",
-      "endTime": "2026-12-28T20:50:00+02:00",
-      "synopsis": "الحيوانات إن كونه أكبر تنين في العالم على جزيرة رينكا ليس بالأمر السهل؛ حيث أن المنافسة الشديدة على الطعام والأراضي، جنباً إلى جنب مع التحديات المتزايدة لكوكب يزداد دفئاً، تجعل البقاء على قيد الحياة صراعاً يومياً مستمراً.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-rotana-cinema-eg-8",
+      "id": "elc-rotana-cinema-eg-5",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "Ya Ana Ya Khalty",
@@ -12060,7 +9645,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-9",
+      "id": "elc-rotana-cinema-ksa-5",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "Men Agl Zeko",
@@ -12291,49 +9876,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-39",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "أمير التنس (حلقة156)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T20:30:00+02:00",
-      "endTime": "2026-12-28T21:00:00+02:00",
-      "synopsis": "عمل 2001 ريوما إتشيزين طفل يبلغ من العمر 12 عاماً وهو أحد العباقرة في لعبة التنس. ينضم إلى فريق قوي حيث يبدأ في تطوير مهاراته للمشاركة في بطولة مهمة، كما يكتشف أهمية لعب التنس بالنسبة له. جونيتشي سووابي, إريك ديفيز",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-19",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "الطهطشيون.. أبناء الغابة",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T20:30:00+02:00",
-      "endTime": "2026-12-28T21:00:00+02:00",
-      "synopsis": "طبيعة في غابات إيجه جنوبي تركيا، تمارس طائفة غريبة من الحطابين طقوسًا خاصة عند قطع الأشجار في موسمها، حيث يصلون ويقدمون القرابين لاعتقادهم أن لكل شجرة روحًا خاصة بها.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-8",
+      "id": "elc-mbc2-4",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Black Hawk Down",
@@ -12354,7 +9897,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-classic-7",
+      "id": "elc-rotana-classic-4",
       "channelId": "rotana-classic",
       "category": "movies",
       "title": "Hekayet Gawaz",
@@ -12480,27 +10023,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-natgeo-ad-d0-27",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "القراصنة: وراء الأساطير",
-      "year": 2026,
-      "genre": [
-        "ثقافة"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 44,
-      "startTime": "2026-12-28T20:50:00+02:00",
-      "endTime": "2026-12-28T21:34:00+02:00",
-      "synopsis": "تاريخ 2024 بين التاريخ والأساطير، استكشاف لحياة قراصنة مختلفين، من جون وارد الأسطوري إلى المستكشف الإنجليزي فرانسيس دريكس؛ قراصنة في نظر أعدائهم وأبطال في نظر رفاقهم.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-baraem-d0-105",
       "channelId": "baraem",
       "category": "kids",
@@ -12564,49 +10086,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-40",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "أصحاب المليارات (حلقة3)",
-      "year": 2026,
-      "genre": [
-        "مسلسل"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T21:00:00+02:00",
-      "endTime": "2026-12-28T21:30:00+02:00",
-      "synopsis": "كوميديا 2018 يؤسس ماكس جراهام البالغ من العمر 12 عاماً والموهوب في الهندسة شركة ناشئة مع أصدقائه في مرآب منزله، ويعملون معاً على ابتكار منتج جديد قد يغير مجرى حياتهم. أدريانا دي لييلو, ريكاردو أورتيز",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-20",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "أسرار في عمق الجليد",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 60,
-      "startTime": "2026-12-28T21:00:00+02:00",
-      "endTime": "2026-12-28T22:00:00+02:00",
-      "synopsis": "طبيعة ينطلق العلماء في رحلة إلى أكثر الأماكن برودة وتجمداً، حيث يكشفون عن جثث محنطة وكنوز مفقودة وفيروسات غامضة تحت طبقات الجليد باستخدام أحدث الأدوات والتقنيات تمنحنا لمحات عن الماضي.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-osn-premiere-10",
+      "id": "elc-osn-premiere-5",
       "channelId": "osn-premiere",
       "category": "movies",
       "title": "Weapons",
@@ -12627,7 +10107,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-10",
+      "id": "elc-osn-hollywood-5",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "The Notorious Bettie Page",
@@ -12648,7 +10128,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-6",
+      "id": "elc-osn-family-2",
       "channelId": "osn-family",
       "category": "movies",
       "title": "The Croods",
@@ -12900,7 +10380,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-7",
+      "id": "elc-osn-action-5",
       "channelId": "osn-action",
       "category": "movies",
       "title": "Kill Bill: Vol. 1",
@@ -12984,27 +10464,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-41",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "غانكوتسو: الكونت دي مونت كريستو (حلقة4)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T21:30:00+02:00",
-      "endTime": "2026-12-28T22:00:00+02:00",
-      "synopsis": "الرسوم المتحركة يقابل ألبرت رجل نبيل ثري جدًا يدعى كونت مونت كريستو، أثناء سفره مع صديقه فرانز هربًا من حياته الهادئة.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-baraem-d0-110",
       "channelId": "baraem",
       "category": "kids",
@@ -13044,27 +10503,6 @@
       "posterAccent": "#EC4899",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-28",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "مزرعة بول المذهلة",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 26,
-      "startTime": "2026-12-28T21:34:00+02:00",
-      "endTime": "2026-12-28T22:00:00+02:00",
-      "synopsis": "طبيعة ثلاثة أجيال من عائلة بول يوحدون جهودهم لبناء إمبراطوريتهم ومواجهة أكبر تحد لهم حتى الآن؛ وهو بناء مزرعة عائلية من ثلاث مئة وخمسين فداناً من الأراضي البكر.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -13257,70 +10695,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-42",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "شعلة ريكا (حلقة22)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T22:00:00+02:00",
-      "endTime": "2026-12-28T22:30:00+02:00",
-      "synopsis": "عمل 1997 يكتشف الفتي ريكا أنه ينحدر من قبيلة نينجا، وأنه يمتلك قدرات خارقة تمكنه من التحكم في النيران. كوسوكي اوكانو, هيكارو ميدوريكاوا",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-aljazeera-doc-d0-21",
-      "channelId": "aljazeera-doc",
-      "category": "documentaries",
-      "title": "هلال في وجه النازية",
-      "year": 2026,
-      "genre": [
-        "ثقافة"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 240,
-      "startTime": "2026-12-28T22:00:00+02:00",
-      "endTime": "2026-12-29T02:00:00+02:00",
-      "synopsis": "تاريخ في زمن الاجتياح النازي لفرنسا، وجد مئات اليهود الأمان في جامع باريس الكبير ومؤسسات إسلامية أخرى، حيث ضحى المسلمون بحياتهم وأخفوهم من خطر الاعتقال والموت.",
-      "posterColor": "#451A03",
-      "posterAccent": "#F59E0B",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-29",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "دكتور أوكلي، طبيب بيطري في يوكون",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T22:00:00+02:00",
-      "endTime": "2026-12-28T22:45:00+02:00",
-      "synopsis": "الحيوانات الدكتورة أوكلي هي الطبيبة البيطرية الوحيدة في منطقة يوكون، حيث تعالج جميع أنواع الحيوانات الأليفة والماشية، من الحيوانات البرية والمهددة بالانقراض إلى الحيوانات البرية. توازن بين هذه المهنة الشاقة وكونها زوجة ...",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-rotana-cinema-eg-9",
+      "id": "elc-rotana-cinema-eg-6",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "Farq Khebra",
@@ -13341,7 +10716,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-10",
+      "id": "elc-rotana-cinema-ksa-6",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "30 Maress",
@@ -13593,27 +10968,6 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-43",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "الملاذ الأخير (حلقة26)",
-      "year": 2026,
-      "genre": [
-        "أطفال"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T22:30:00+02:00",
-      "endTime": "2026-12-28T23:00:00+02:00",
-      "synopsis": "مغامرة 2003 رسولان جويّان يجدان نفسيهما في صراع مع منظمة ذات قوة وسلطة حين يقابلان فتاة غير عادية تغير مجرى الأحداث.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
       "id": "bein-jeem-tv-d0-107",
       "channelId": "jeem-tv",
       "category": "kids",
@@ -13656,7 +11010,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-11",
+      "id": "elc-osn-hollywood-6",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "The Big Short",
@@ -13677,7 +11031,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-7",
+      "id": "elc-osn-family-3",
       "channelId": "osn-family",
       "category": "movies",
       "title": "Trolls",
@@ -13758,27 +11112,6 @@
       "posterAccent": "#F97316",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-30",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "أفضل ما في العالم مع أنطوني بوروفسكي",
-      "year": 2026,
-      "genre": [
-        "وثائقي"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T22:45:00+02:00",
-      "endTime": "2026-12-28T23:30:00+02:00",
-      "synopsis": "سفر من شوارع باريس إلى قلب مدينة مكسيكو، ومن أحياء لندن إلى زوايا نيويورك النابضة بالحياة، ينطلق أنطوني بوروفسكي في رحلة للبحث عن المزيج المثالي من الطعام والثقافة والمغامرة.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -13887,28 +11220,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "sattv-spacetoon-d0-44",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "العصر الجديد (حلقة20)",
-      "year": 2026,
-      "genre": [
-        "مسلسل"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T23:00:00+02:00",
-      "endTime": "2026-12-28T23:30:00+02:00",
-      "synopsis": "عمل 2024 حارس معبد ميريديل الحكيم يرشد أربعة شباب من سكان الأرض لإحباط خطط اللورد جرافن الشريرة والدفاع عن عالم جورم. بإتقان مواهبهم الأساسية، سيستدعون جورميتي، العتيق والقوي.",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "elc-mbc2-9",
+      "id": "elc-mbc2-5",
       "channelId": "mbc2",
       "category": "movies",
       "title": "The Covenant",
@@ -14013,7 +11325,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-premiere-11",
+      "id": "elc-osn-premiere-6",
       "channelId": "osn-premiere",
       "category": "movies",
       "title": "Mortal Kombat",
@@ -14055,7 +11367,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-action-8",
+      "id": "elc-osn-action-6",
       "channelId": "osn-action",
       "category": "movies",
       "title": "Kill Bill: Vol. 2",
@@ -14157,48 +11469,6 @@
       "posterAccent": "#38BDF8",
       "cast": [],
       "director": "beIN Official TV Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-spacetoon-d0-45",
-      "channelId": "spacetoon",
-      "category": "kids",
-      "title": "المحقق كونان (حلقة555)",
-      "year": 2026,
-      "genre": [
-        "مسلسل"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 30,
-      "startTime": "2026-12-28T23:30:00+02:00",
-      "endTime": "2026-12-29T00:00:00+02:00",
-      "synopsis": "قصة مثيرة 1996 يكشف المحقق الصغير كونان غموض القضايا الشائكة وينجح دائمًا فى الإيقاع بالجناة مستخدمًا ذكائه وحسن تصرفه. مينامي تاكاياما, واكانا يامازاكي",
-      "posterColor": "#1E3A8A",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
-      "source": "elcinema-live"
-    },
-    {
-      "id": "sattv-natgeo-ad-d0-31",
-      "channelId": "natgeo-ad",
-      "category": "documentaries",
-      "title": "كنوز الجزيرة العربية المنسية: مدينة دادان القديمة",
-      "year": 2026,
-      "genre": [
-        "ثقافة"
-      ],
-      "rating": 8.0,
-      "ageRating": "G",
-      "durationMinutes": 45,
-      "startTime": "2026-12-28T23:30:00+02:00",
-      "endTime": "2026-12-29T00:15:00+02:00",
-      "synopsis": "تاريخ يسعى فريق من علماء الآثار جاهدين لكشف لغز مدينة دادان القديمة في شمال غرب شبه الجزيرة العربية، والمعروفة حالياً باسم المملكة العربية السعودية.",
-      "posterColor": "#422006",
-      "posterAccent": "#FACC15",
-      "cast": [],
-      "director": "sat.tv Nilesat Guide",
       "source": "elcinema-live"
     },
     {
@@ -14412,7 +11682,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-eg-10",
+      "id": "elc-rotana-cinema-eg-7",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "Laf We Dawaran",
@@ -14433,7 +11703,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-11",
+      "id": "elc-rotana-cinema-ksa-7",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "Yejaalo Amer",
@@ -14454,7 +11724,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-classic-8",
+      "id": "elc-rotana-classic-5",
       "channelId": "rotana-classic",
       "category": "movies",
       "title": "Al Horoub",
@@ -14559,7 +11829,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-family-8",
+      "id": "elc-osn-family-4",
       "channelId": "osn-family",
       "category": "movies",
       "title": "Storks",
@@ -14769,7 +12039,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-osn-hollywood-12",
+      "id": "elc-osn-hollywood-7",
       "channelId": "osn-hollywood",
       "category": "movies",
       "title": "Home",
@@ -14958,7 +12228,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-10",
+      "id": "elc-mbc2-6",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Rambo 5: Last Blood",
@@ -15378,7 +12648,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-12",
+      "id": "elc-rotana-cinema-ksa-8",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "Eyoun Al-Saqr",
@@ -15819,7 +13089,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-11",
+      "id": "elc-mbc2-7",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Before I Wake",
@@ -16323,7 +13593,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-eg-11",
+      "id": "elc-rotana-cinema-eg-8",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "Farhaan Melaazem Adam",
@@ -16344,7 +13614,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-13",
+      "id": "elc-rotana-cinema-ksa-9",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "Al-Dealer",
@@ -16365,7 +13635,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-classic-9",
+      "id": "elc-rotana-classic-6",
       "channelId": "rotana-classic",
       "category": "movies",
       "title": "Kesat Hoby",
@@ -16785,7 +14055,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-12",
+      "id": "elc-mbc2-8",
       "channelId": "mbc2",
       "category": "movies",
       "title": "The Hangover Part II",
@@ -17310,7 +14580,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-eg-12",
+      "id": "elc-rotana-cinema-eg-9",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "El Ankaboot",
@@ -17331,7 +14601,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-14",
+      "id": "elc-rotana-cinema-ksa-10",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "El Eskandrany",
@@ -17352,7 +14622,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-classic-10",
+      "id": "elc-rotana-classic-7",
       "channelId": "rotana-classic",
       "category": "movies",
       "title": "Ibn Hamido",
@@ -18192,7 +15462,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-13",
+      "id": "elc-mbc2-9",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Nerve",
@@ -18465,7 +15735,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-eg-13",
+      "id": "elc-rotana-cinema-eg-10",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "Ashbah Europa",
@@ -18486,7 +15756,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-15",
+      "id": "elc-rotana-cinema-ksa-11",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "Men Agl Zeko",
@@ -19032,7 +16302,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-14",
+      "id": "elc-mbc2-10",
       "channelId": "mbc2",
       "category": "movies",
       "title": "The Grinch",
@@ -19053,7 +16323,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-classic-11",
+      "id": "elc-rotana-classic-8",
       "channelId": "rotana-classic",
       "category": "movies",
       "title": "Balagh lilraay aleami",
@@ -19704,7 +16974,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-eg-14",
+      "id": "elc-rotana-cinema-eg-11",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "Ya Ana Ya Khalty",
@@ -19725,7 +16995,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-16",
+      "id": "elc-rotana-cinema-ksa-12",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "Zay El Naharda",
@@ -20292,7 +17562,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-classic-12",
+      "id": "elc-rotana-classic-9",
       "channelId": "rotana-classic",
       "category": "movies",
       "title": "Al Horoub",
@@ -20607,7 +17877,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-15",
+      "id": "elc-mbc2-11",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Argo",
@@ -20880,7 +18150,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-eg-15",
+      "id": "elc-rotana-cinema-eg-12",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "Farq Khebra",
@@ -20901,7 +18171,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-17",
+      "id": "elc-rotana-cinema-ksa-13",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "Jarimat 'iilaa rubue",
@@ -22035,7 +19305,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-16",
+      "id": "elc-mbc2-12",
       "channelId": "mbc2",
       "category": "movies",
       "title": "The Good German",
@@ -22056,7 +19326,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-eg-16",
+      "id": "elc-rotana-cinema-eg-13",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "Laf We Dawaran",
@@ -22077,7 +19347,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-18",
+      "id": "elc-rotana-cinema-ksa-14",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "30 Maress",
@@ -22098,7 +19368,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-classic-13",
+      "id": "elc-rotana-classic-10",
       "channelId": "rotana-classic",
       "category": "movies",
       "title": "Hekayet Gawaz",
@@ -23337,7 +20607,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-17",
+      "id": "elc-mbc2-13",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Salt",
@@ -23358,7 +20628,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-eg-17",
+      "id": "elc-rotana-cinema-eg-14",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "Intihar Saheb Al-shaqqa",
@@ -23379,7 +20649,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-19",
+      "id": "elc-rotana-cinema-ksa-15",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "Assal Eswed",
@@ -23400,7 +20670,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-classic-14",
+      "id": "elc-rotana-classic-11",
       "channelId": "rotana-classic",
       "category": "movies",
       "title": "Fa'el Kheir",
@@ -24555,7 +21825,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-18",
+      "id": "elc-mbc2-14",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Furious Seven",
@@ -24576,7 +21846,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-eg-18",
+      "id": "elc-rotana-cinema-eg-15",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "How to Get Girls to Fall for You",
@@ -24597,7 +21867,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-20",
+      "id": "elc-rotana-cinema-ksa-16",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "Ala Bab El Wazeer",
@@ -24618,7 +21888,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-classic-15",
+      "id": "elc-rotana-classic-12",
       "channelId": "rotana-classic",
       "category": "movies",
       "title": "Emra'at Zawgy",
@@ -25794,7 +23064,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-eg-19",
+      "id": "elc-rotana-cinema-eg-16",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "Karkar",
@@ -25815,7 +23085,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-21",
+      "id": "elc-rotana-cinema-ksa-17",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "Samir we Shahir we Bahir",
@@ -26088,7 +23358,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-19",
+      "id": "elc-mbc2-15",
       "channelId": "mbc2",
       "category": "movies",
       "title": "The Fate of the Furious",
@@ -26109,7 +23379,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-classic-16",
+      "id": "elc-rotana-classic-13",
       "channelId": "rotana-classic",
       "category": "movies",
       "title": "Hikayat aleumr klh",
@@ -26907,7 +24177,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-eg-20",
+      "id": "elc-rotana-cinema-eg-17",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "Kira We El Gin",
@@ -26928,7 +24198,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-22",
+      "id": "elc-rotana-cinema-ksa-18",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "Al Serb",
@@ -27516,7 +24786,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-20",
+      "id": "elc-mbc2-16",
       "channelId": "mbc2",
       "category": "movies",
       "title": "The Equalizer 2",
@@ -27894,7 +25164,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-eg-21",
+      "id": "elc-rotana-cinema-eg-18",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "El Feel El Azraq 2",
@@ -27915,7 +25185,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-23",
+      "id": "elc-rotana-cinema-ksa-19",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "The President's Chef",
@@ -27936,7 +25206,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-classic-17",
+      "id": "elc-rotana-classic-14",
       "channelId": "rotana-classic",
       "category": "movies",
       "title": "Mottarada Gharameya",
@@ -27957,7 +25227,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-21",
+      "id": "elc-mbc2-17",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Operation Fortune: Ruse de guerre",
@@ -27978,7 +25248,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-24",
+      "id": "elc-rotana-cinema-ksa-20",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "Jarimat 'iilaa rubue",
@@ -27999,7 +25269,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-22",
+      "id": "elc-mbc2-18",
       "channelId": "mbc2",
       "category": "movies",
       "title": "The Covenant",
@@ -28020,7 +25290,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-eg-22",
+      "id": "elc-rotana-cinema-eg-19",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "How to Get Girls to Fall for You",
@@ -28041,7 +25311,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-25",
+      "id": "elc-rotana-cinema-ksa-21",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "Zay El Naharda",
@@ -28062,7 +25332,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-classic-18",
+      "id": "elc-rotana-classic-15",
       "channelId": "rotana-classic",
       "category": "movies",
       "title": "Fa'el Kheir",
@@ -28083,7 +25353,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-23",
+      "id": "elc-mbc2-19",
       "channelId": "mbc2",
       "category": "movies",
       "title": "The Hangover Part III",
@@ -28104,7 +25374,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-eg-23",
+      "id": "elc-rotana-cinema-eg-20",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "Farq Khebra",
@@ -28125,7 +25395,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-26",
+      "id": "elc-rotana-cinema-ksa-22",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "30 Maress",
@@ -28146,7 +25416,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-classic-19",
+      "id": "elc-rotana-classic-16",
       "channelId": "rotana-classic",
       "category": "movies",
       "title": "Hekayet Gawaz",
@@ -28167,7 +25437,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-24",
+      "id": "elc-mbc2-20",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Argo",
@@ -28188,7 +25458,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-eg-24",
+      "id": "elc-rotana-cinema-eg-21",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "Laf We Dawaran",
@@ -28209,7 +25479,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-27",
+      "id": "elc-rotana-cinema-ksa-23",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "Samir we Shahir we Bahir",
@@ -28230,7 +25500,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-classic-20",
+      "id": "elc-rotana-classic-17",
       "channelId": "rotana-classic",
       "category": "movies",
       "title": "Emra'at Zawgy",
@@ -28251,7 +25521,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-25",
+      "id": "elc-mbc2-21",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Furious Seven",
@@ -28272,7 +25542,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-eg-25",
+      "id": "elc-rotana-cinema-eg-22",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "Karkar",
@@ -28293,7 +25563,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-28",
+      "id": "elc-rotana-cinema-ksa-24",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "Assal Eswed",
@@ -28314,7 +25584,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-classic-21",
+      "id": "elc-rotana-classic-18",
       "channelId": "rotana-classic",
       "category": "movies",
       "title": "Mottarada Gharameya",
@@ -28335,7 +25605,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-mbc2-26",
+      "id": "elc-mbc2-22",
       "channelId": "mbc2",
       "category": "movies",
       "title": "Operation Fortune: Ruse de guerre",
@@ -28356,7 +25626,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-eg-26",
+      "id": "elc-rotana-cinema-eg-23",
       "channelId": "rotana-cinema-eg",
       "category": "movies",
       "title": "Kira We El Gin",
@@ -28377,7 +25647,7 @@
       "source": "elcinema-live"
     },
     {
-      "id": "elc-rotana-cinema-ksa-29",
+      "id": "elc-rotana-cinema-ksa-25",
       "channelId": "rotana-cinema-ksa",
       "category": "movies",
       "title": "Ala Bab El Wazeer",
@@ -28393,6 +25663,342 @@
       "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (04:00  AM).",
       "posterColor": "#15803D",
       "posterAccent": "#22C55E",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-rotana-cinema-eg-24",
+      "channelId": "rotana-cinema-eg",
+      "category": "movies",
+      "title": "El Feel El Azraq 2",
+      "year": 2019,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-30T14:00:00+02:00",
+      "endTime": "2026-12-30T16:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:00  AM).",
+      "posterColor": "#14532D",
+      "posterAccent": "#22C55E",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-rotana-cinema-ksa-26",
+      "channelId": "rotana-cinema-ksa",
+      "category": "movies",
+      "title": "Al Serb",
+      "year": 2024,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-30T14:00:00+02:00",
+      "endTime": "2026-12-30T16:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:00  AM).",
+      "posterColor": "#15803D",
+      "posterAccent": "#22C55E",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-rotana-classic-19",
+      "channelId": "rotana-classic",
+      "category": "movies",
+      "title": "Hikayat aleumr klh",
+      "year": 1965,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-30T14:00:00+02:00",
+      "endTime": "2026-12-30T16:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:00  AM).",
+      "posterColor": "#052E16",
+      "posterAccent": "#4ADE80",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-23",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "The Fate of the Furious",
+      "year": 2017,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 125,
+      "startTime": "2026-12-30T14:30:00+02:00",
+      "endTime": "2026-12-30T16:35:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (06:30  AM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-rotana-cinema-eg-25",
+      "channelId": "rotana-cinema-eg",
+      "category": "movies",
+      "title": "Tayir Allayl Al Hazin",
+      "year": 1977,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-30T16:00:00+02:00",
+      "endTime": "2026-12-30T18:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  AM).",
+      "posterColor": "#14532D",
+      "posterAccent": "#22C55E",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-rotana-cinema-ksa-27",
+      "channelId": "rotana-cinema-ksa",
+      "category": "movies",
+      "title": "Al-Wa'ad",
+      "year": 2008,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-30T16:00:00+02:00",
+      "endTime": "2026-12-30T18:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  AM).",
+      "posterColor": "#15803D",
+      "posterAccent": "#22C55E",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-rotana-classic-20",
+      "channelId": "rotana-classic",
+      "category": "movies",
+      "title": "Ashour Qalb Al-Assad",
+      "year": 1961,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-30T16:00:00+02:00",
+      "endTime": "2026-12-30T18:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (08:00  AM).",
+      "posterColor": "#052E16",
+      "posterAccent": "#4ADE80",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-24",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Smurfs: The Lost Village",
+      "year": 2017,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-30T17:00:00+02:00",
+      "endTime": "2026-12-30T18:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (09:00  AM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-rotana-cinema-eg-26",
+      "channelId": "rotana-cinema-eg",
+      "category": "movies",
+      "title": "Ahla El Awqaat",
+      "year": 2004,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-30T18:00:00+02:00",
+      "endTime": "2026-12-30T20:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
+      "posterColor": "#14532D",
+      "posterAccent": "#22C55E",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-rotana-cinema-ksa-28",
+      "channelId": "rotana-cinema-ksa",
+      "category": "movies",
+      "title": "'Amirat habiun 'ana",
+      "year": 1975,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-30T18:00:00+02:00",
+      "endTime": "2026-12-30T20:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
+      "posterColor": "#15803D",
+      "posterAccent": "#22C55E",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-rotana-classic-21",
+      "channelId": "rotana-classic",
+      "category": "movies",
+      "title": "Aihtaras min alkhut",
+      "year": 1984,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-30T18:00:00+02:00",
+      "endTime": "2026-12-30T20:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (10:00  AM).",
+      "posterColor": "#052E16",
+      "posterAccent": "#4ADE80",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-25",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "Pokémon: Detective Pikachu",
+      "year": 2019,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-30T19:00:00+02:00",
+      "endTime": "2026-12-30T21:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (11:00  AM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-rotana-cinema-eg-27",
+      "channelId": "rotana-cinema-eg",
+      "category": "movies",
+      "title": "Keda Reda",
+      "year": 2007,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-30T20:00:00+02:00",
+      "endTime": "2026-12-30T22:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:00  PM).",
+      "posterColor": "#14532D",
+      "posterAccent": "#22C55E",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-rotana-cinema-ksa-29",
+      "channelId": "rotana-cinema-ksa",
+      "category": "movies",
+      "title": "Ahmed Noterdame",
+      "year": 2021,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-30T20:00:00+02:00",
+      "endTime": "2026-12-30T22:00:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:00  PM).",
+      "posterColor": "#15803D",
+      "posterAccent": "#22C55E",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-rotana-classic-22",
+      "channelId": "rotana-classic",
+      "category": "movies",
+      "title": "Elless wel Kelab",
+      "year": 1962,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 120,
+      "startTime": "2026-12-30T20:30:00+02:00",
+      "endTime": "2026-12-30T22:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (12:30  PM).",
+      "posterColor": "#052E16",
+      "posterAccent": "#4ADE80",
+      "cast": [],
+      "director": "elCinema Live Guide",
+      "source": "elcinema-live"
+    },
+    {
+      "id": "elc-mbc2-26",
+      "channelId": "mbc2",
+      "category": "movies",
+      "title": "The Losers",
+      "year": 2010,
+      "genre": [
+        "أفلام"
+      ],
+      "rating": 7.6,
+      "ageRating": "PG-13",
+      "durationMinutes": 90,
+      "startTime": "2026-12-30T21:00:00+02:00",
+      "endTime": "2026-12-30T22:30:00+02:00",
+      "synopsis": "عرض مباشر وفق جدول elCinema الرسمي (01:00  PM).",
+      "posterColor": "#1E293B",
+      "posterAccent": "#F59E0B",
       "cast": [],
       "director": "elCinema Live Guide",
       "source": "elcinema-live"
